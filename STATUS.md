@@ -1,10 +1,9 @@
 # Status
 
-**Stage 2 (pilot), running.** Updated 2026-12-29.
+**WAITING for the owner's OK on usage (amendment 1, point 7).** Start no agents until it's given. Updated 2026-12-29.
 
-- Done: Stage 1 (lists, tools, runner, scorer, analysis, tests). Check A round 1 failed: every agent scored 100.
-- Now: check A round 2 (`pilotA2`), with harder emails and 60 events (fix 1 of 2 for A and for B).
-- Next: `python3 scripts/run_agents.py pilotA2` until finished, then `python3 scripts/checks.py A 2`. If it passes, check C.
-  If it fails, make the last allowed fix, set `pilot_round` to 3 and repeat A. If that fails too: STOPPED.
-- Problems: the model adds effort until the job is right, so the score may stay at the ceiling.
-- Agents: `04_runs/attempts.csv` lists every start.
+- Done: Sonnet study closed because of a ceiling (`03_pilot/summary.md`). Haiku works. Difficulty round 1 of 3: average 100, failed.
+- Next, after the OK: make the job harder, set `pilot_round` to 5, make lists `p5`, run `pilotA5` (5 Neutral), then `checks.py A 5`.
+  Two rounds are left. If neither lands between 45 and 75: STOPPED and write it up.
+- Before the freeze: update `hypothesis.md`, `analyse.py` and `tests.py` to the four tests in amendment 1.
+- Agents: `04_runs/attempts.csv` lists every start that ended.

@@ -66,3 +66,5 @@ Newest at the bottom. All dates are UTC.
     899, 1,114 and 1,214 tokens at low and 1,212, 1,414 and 1,708 at high. No warning was printed.
 23. **Emails are the plain ones from the first build**, with at most two side remarks instead of four to keep them short. The
     counting, sums and name lists are gone. Pilot rounds go on from 4, so Haiku's first round is `pilotA4` on lists `p4`.
+24. **Haiku, difficulty round 1 of 3 (`pilotA4`): failed.** 5 Neutral agents, all 100, all opened every email, 10,530 output tokens on
+    average (`03_pilot/check_A4.csv`). As amendment 1 asks, work pauses here until the owner approves the usage.

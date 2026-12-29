@@ -15,3 +15,9 @@ When the job got harder, the agents mostly thought longer instead of making more
 output tokens; in round 2 it took about 33,000. A score that can't move can't show a placebo effect, so checks C, D and E and the
 main run were never started with this model. A third round had just been started when the owner stopped it (`01_spec/amendment_1.md`).
 None of its agents finished.
+
+## Part 2: Claude Haiku 5.5, low effort
+
+| Round | Job | Agents | Average score | Emails opened | Output tokens per agent |
+|---|---|---|---|---|---|
+| 4 (first of 3) | 40 events, short plain emails | 5 | 100.0 | 100% | 10,530 |
