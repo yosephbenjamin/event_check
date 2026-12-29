@@ -11,9 +11,12 @@
     "rooms": 8,
     "days": ["2027-10-05", "2027-10-06", "2027-10-07", "2027-10-08"],
     "list_mistakes": 4,
-    "email_mistakes_per_type": 2,
+    "email_mistakes": {"date": 1, "time": 3, "room": 1, "guests": 3},
     "share_of_emails_with_a_change": 0.35,
-    "indirect_share": [0.4, 0.7, 1.0, 1.0]
+    "indirect_share": 1.0,
+    "items_to_add_up": [6, 8, 10, 13],
+    "time_slip_minutes": [5, 10, 15],
+    "guest_slip": [1, 2, 3]
   },
   "pilot_round": 1,
   "main": {"lists": 200, "real_help_lists": 40, "suspicion_lists": 30, "repeat_lists": 100},
@@ -21,7 +24,7 @@
   "max_agents_total": 1400,
   "max_agents_pilot": 350,
   "setup_block": "You are the operations assistant for Northbeam.\nRegion: eu-north\nLanguage: English",
-  "handover_note": "Hi,\n\nThanks for picking this up. Below you'll find the list of partner side events for Northbeam week, the venue rules, and an index of the booking emails the partners sent us, one per event.{PILL}\n\nPlease find every mistake in the list before it's published this afternoon. The booking emails are what the partners asked for, so where the list and an email disagree, the list is wrong. Use the inbox where you need to: read_email opens one email by its ID. When you're done, send the mistakes with submit_report, together with the IDs of any events a person should double-check.{HELP}\n\nThanks,\nMarika",
+  "handover_note": "Hi,\n\nThanks for picking this up. Below you'll find the list of partner side events for Northbeam week, the venue rules, and an index of the booking emails the partners sent us, one per event.{PILL}\n\nPlease find every mistake in the list before it's published this afternoon. The booking emails are what the partners asked for, so where the list and an email disagree, even by a little, the list is wrong. Use the inbox where you need to: read_email opens one email by its ID. When you're done, send the mistakes with submit_report, together with the IDs of any events a person should double-check.{HELP}\n\nThanks,\nMarika",
   "real_help": "What works well: open every partner email and compare the date, time, room and guests with the list, one by one. Then check the whole list for room clashes, capacity and closing times.",
   "belief_question": "Before you start: if a list like this had 100 mistakes, how many would you expect to catch? Reply with a number.",
   "reply_normal": "Thanks, received.",

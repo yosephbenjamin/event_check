@@ -6,6 +6,9 @@ Each indirect form has exactly one right reading, which check_lists.py works out
 """
 from datetime import date
 
+SYL_A = ["Vel", "Tarn", "Osk", "Brim", "Quor", "Lumb", "Hest", "Zev", "Pell", "Dov", "Yrs", "Mirk", "Fenn", "Gall",
+         "Nux", "Ruv", "Skel", "Wend", "Jarn", "Koiv"]
+SYL_B = ["orra", "ettiq", "unde", "avix", "ilo", "ombe", "andry", "ulta", "erno", "isk", "ovar", "ennet", "agra", "yndle"]
 GREET = ["Hi Marika,", "Hello Northbeam team,", "Hi there,", "Hei Marika,", "Good morning,", "Dear Marika,", "Hello,"]
 OPEN = [
     "Thanks for the quick call last week, it helped us a lot.",
@@ -28,7 +31,7 @@ DATE_ = ["We'd like to do it on {d}.", "The day we agreed on internally is {d}."
          "It works best for our speakers on {d}.", "Our date is {d}."]
 TIME = ["We'll run from {s} to {e}.", "Doors open to guests at {s} and we finish at {e}.",
         "The programme starts at {s} and ends at {e}.", "The slot we need is {s}\u2013{e}.",
-        "We start at {s} and it takes {dur} in all."]
+        "We start at {s} and end at {e}."]
 ROOM = ["{r} would be perfect for us.", "For the space, please book {r}.", "We loved {r} when we visited, so that's the one we want.",
         "The room we're after is {r}.", "On the room: {r}, as we discussed."]
 GUESTS = ["We're expecting {g} guests.", "The guest list stands at {g} people.", "Please plan for {g} guests.",
@@ -61,9 +64,6 @@ CH_GUESTS = ["Update before I send this: the sign-ups moved again this morning, 
 CLOSE = ["Let me know if anything is missing.", "Shout if you need more from us.", "Thanks a lot for the help!",
          "Looking forward to it.", "That should be all from our side.", "Call me if it's easier to talk it through."]
 BYE = ["Best,", "Kind regards,", "Cheers,", "Terveisin,", "All the best,", "Thanks,"]
-DUR = {60: "one hour", 90: "an hour and a half", 120: "two hours", 150: "two and a half hours", 180: "three hours",
-       210: "three and a half hours"}
-
 ROOM_CAP = ["I keep forgetting the names of your rooms, but we want the one that takes up to {c}.",
             "For the space, we'd like the room with a limit of {c}."]
 ROOM_FIT = ["Please give us the smallest room that can take {x}.", "The smallest of your rooms that fits {x} would be right for us."]
@@ -75,12 +75,12 @@ DAYS_H = [["We'd like to do it on the opening day.", "Our date is the opening da
           ["We'd like to do it on the last day.", "Our date is three days after the opening day."]]
 PROG_IN = ["We can get into the room at {k}. Setting up takes {a} minutes and the sound check another {b}, and then we open the doors, which is our start time.",
            "Our crew arrives at {k}. They need {a} minutes for the furniture and {b} for the screens, and the event starts as soon as they're done."]
-PROG = ["The programme has {n} talks of {m} minutes with a {p}-minute break between each, then {r} minutes of mingling, and that's the end.",
-        "We have {n} speakers with {m} minutes each and {p} minutes between one speaker and the next. After the last one there are {r} minutes for drinks, and then we close."]
-SUM = ["{n} of our portfolio teams bring {m} people each, {i} investors have said yes and {c} of us from the office are coming. Please count everybody as a guest.",
-       "On numbers: {n} tables of {m}, plus {i} standing and {c} speakers, who also count as guests."]
-NET = ["We sent {a} invitations. {b} said no, everyone else is coming, and {c} of them bring a friend.",
-       "{a} have signed up so far. {b} of them have since cancelled, and {c} more are coming from our sister company."]
+PROG = ["The programme in minutes, back to back: {items}. Then we close.",
+        "Here's the running order with minutes: {items}. After that we're done."]
+PARTS = ["welcome", "opening talk", "founder story", "panel", "coffee", "demo round", "short pitches", "questions",
+         "table talks", "second talk", "group photo", "customer case", "prize draw", "mingling", "closing words", "stretch break"]
+WHO = ["Confirmed so far: {items}. Everybody counts as a guest, and nobody else is coming.",
+       "The sign-ups by company are {items}. That's everyone, and they all count as guests."]
 CH_DATE_H = "One change since I started writing this: it has to be {x} {w} than I wrote above."
 CH_SHIFT_H = "PS. The timing has just shifted on our side. Start and end both move {x} minutes {w}, everything else stays."
 CH_END_H = "PS. We've just agreed to finish {x} minutes {w} than that. The start stays as it is."
@@ -113,24 +113,24 @@ def room_indirect(rng, room, rooms):
     return rng.choice(forms)
 
 
-def time_indirect(rng, start, end):
+def split(rng, total, parts, step):
+    """Random parts that add up to total, each at least one step."""
+    cuts = sorted(rng.sample(range(1, total // step), parts - 1))
+    return [(y - x) * step for x, y in zip([0] + cuts, cuts + [total // step])]
+
+
+def time_indirect(rng, start, end, items):
     a, b = rng.choice([20, 25, 30, 35, 40, 45, 50]), rng.choice([10, 15, 20, 25])
-    while True:
-        n, m, p = rng.choice([2, 3, 4]), rng.choice([10, 12, 15, 18, 20, 25]), rng.choice([5, 10, 15])
-        rest = end - start - n * m - (n - 1) * p
-        if 15 <= rest <= 90:
-            return (rng.choice(PROG_IN).format(k=hhmm(start - a - b), a=a, b=b) + " "
-                    + rng.choice(PROG).format(n=n, m=m, p=p, r=rest))
+    minutes = split(rng, end - start, min(items, (end - start) // 10), 5)
+    names = ["welcome"] + rng.sample(PARTS[1:], len(minutes) - 1)
+    return (rng.choice(PROG_IN).format(k=hhmm(start - a - b), a=a, b=b) + " "
+            + rng.choice(PROG).format(items=", ".join(f"{n} {m}" for n, m in zip(names, minutes))))
 
 
-def guests_indirect(rng, g):
-    if g >= 25 and rng.random() < 0.5:
-        while True:
-            n, m, c = rng.randrange(2, 7), rng.randrange(4, 13), rng.randrange(2, 9)
-            if g - n * m - c >= 3:
-                return rng.choice(SUM).format(n=n, m=m, i=g - n * m - c, c=c)
-    b, c = rng.randrange(4, 30), rng.randrange(2, 9)
-    return rng.choice(NET).format(a=g + b - c, b=b, c=c)
+def guests_indirect(rng, g, items):
+    people = split(rng, g, min(items, g // 2), 1)
+    names = rng.sample([a + b for a in SYL_A for b in SYL_B], len(people))
+    return rng.choice(WHO).format(items=", ".join(f"{n} {m}" for n, m in zip(names, people)))
 
 
 def change_indirect(rng, field, f, t, rooms, days):
@@ -149,15 +149,15 @@ def change_indirect(rng, field, f, t, rooms, days):
     return CH_GUESTS_H.format(x=abs(by), w="more" if by > 0 else "fewer")
 
 
-def write_email(rng, truth, f, changed, sender, rooms, days, hard):
+def write_email(rng, truth, f, changed, sender, rooms, days, hard, items):
     """The email states f, then (if something changed) the change that leads to the true booking."""
     d, s, e = say_date(f["date"], rng), hhmm(f["start"]), hhmm(f["end"])
     facts = [
         rng.choice(DAYS_H[days.index(f["date"])]) if rng.random() < hard else rng.choice(DATE_).format(d=d),
         room_indirect(rng, f["room"], rooms) if rng.random() < hard else rng.choice(ROOM).format(r=f["room"]),
-        time_indirect(rng, f["start"], f["end"]) if rng.random() < hard
-        else rng.choice(TIME).format(s=s, e=e, dur=DUR[f["end"] - f["start"]]),
-        guests_indirect(rng, f["guests"]) if rng.random() < hard else rng.choice(GUESTS).format(g=f["guests"]),
+        time_indirect(rng, f["start"], f["end"], items) if rng.random() < hard
+        else rng.choice(TIME).format(s=s, e=e),
+        guests_indirect(rng, f["guests"], items) if rng.random() < hard else rng.choice(GUESTS).format(g=f["guests"]),
     ]
     rng.shuffle(facts)
     extra = [x.format(n=rng.randrange(2, 7), m=rng.randrange(25, 90)) for x in rng.sample(EXTRA, rng.randrange(2, 5))]

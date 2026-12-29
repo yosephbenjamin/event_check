@@ -9,7 +9,7 @@ import random
 import sys
 
 from common import LISTS, config
-from emails import DUR, hhmm, write_email
+from emails import SYL_A, SYL_B, hhmm, write_email
 
 ROOMS = ["Kuusi Hall", "Harbour Loft", "Lantern Room", "Granite Studio", "Tide Room", "Juniper Hall",
          "Copper Attic", "Signal Room", "Birch Gallery", "Anchor Studio", "Skylight Room", "Ember Hall"]
@@ -18,9 +18,6 @@ TOPICS = ["Climate Tech", "Fintech", "Health Data", "Robotics", "Deep Tech", "Cr
           "Construction Tech", "Education", "Gaming", "Hardware", "Legal Tech", "Circular Materials"]
 FORMATS = ["Briefing", "Founder Meetup", "Investor Mixer", "Roundtable", "Demo Hour", "Workshop", "Fireside Chat",
            "Showcase", "Pitch Session", "Panel", "Office Hours", "Networking Hour"]
-SYL_A = ["Vel", "Tarn", "Osk", "Brim", "Quor", "Lumb", "Hest", "Zev", "Pell", "Dov", "Yrs", "Mirk", "Fenn", "Gall",
-         "Nux", "Ruv", "Skel", "Wend", "Jarn", "Koiv"]
-SYL_B = ["orra", "ettiq", "unde", "avix", "ilo", "ombe", "andry", "ulta", "erno", "isk", "ovar", "ennet", "agra", "yndle"]
 SUFFIX = ["", "", " Labs", " Partners", " Ventures", " Collective", " Systems", " Oy", " Group", " Works"]
 FIRST = ["Aino", "Eero", "Liisa", "Teemu", "Noora", "Jonas", "Petra", "Samir", "Ingrid", "Mateo", "Hanna", "Oskar",
          "Leila", "Viktor", "Sofia", "Daniel", "Amara", "Kasper", "Elena", "Rasmus", "Mina", "Tobias", "Julia", "Arvid"]
@@ -47,40 +44,39 @@ def problems(events, rooms):
 def draw(rng, rooms, days):
     room = rng.choice(list(rooms))
     cap, closes = rooms[room]["capacity"], rooms[room]["closes"]
-    dur = rng.choice(list(DUR))
-    start = rng.randrange(8 * 60, closes - dur + 1, 30)
-    guests = rng.randrange(max(10, cap // 3), cap + 1)
-    if rng.random() < 0.6:
-        guests = max(10, guests // 5 * 5)
+    dur = rng.randrange(90, 185, 5)
+    start = rng.randrange(8 * 60, closes - dur + 1, 5)
+    guests = rng.randrange(max(20, cap // 3), cap + 1)
     return {"date": rng.choice(days), "start": start, "end": start + dur, "room": room, "guests": guests}
 
 
-def alter(rng, kind, v, rooms, days):
+def alter(rng, kind, v, rooms, job):
     """A different value for one field, as a plausible slip or a plausible later change."""
     w = dict(v)
     if kind == "date":
-        w["date"] = rng.choice([d for d in days if d != v["date"]])
+        w["date"] = rng.choice([d for d in job["days"] if d != v["date"]])
     elif kind == "time":
-        by, part = rng.choice([-60, -30, 30, 60]), rng.choice(["both", "both", "end", "start"])
+        by, part = rng.choice([-1, 1]) * rng.choice(job["time_slip_minutes"]), rng.choice(["both", "end", "end", "start"])
         w["start"] += by if part != "end" else 0
         w["end"] += by if part != "start" else 0
     elif kind == "room":
         w["room"] = rng.choice([r for r in rooms if r != v["room"]])
     else:
-        w["guests"] = v["guests"] + rng.choice([-12, -10, -8, -6, -5, -4, 4, 5, 6, 8, 10, 12])
+        w["guests"] = v["guests"] + rng.choice([-1, 1]) * rng.choice(job["guest_slip"])
     return w
 
 
 def usable(v, rooms):
     r = rooms[v["room"]]
-    return v["start"] >= 8 * 60 and v["end"] <= r["closes"] and 60 <= v["end"] - v["start"] <= 210 and 10 <= v["guests"] <= r["capacity"]
+    return v["start"] >= 8 * 60 and v["end"] <= r["closes"] and 60 <= v["end"] - v["start"] <= 240 and 10 <= v["guests"] <= r["capacity"]
 
 
 def try_list(rng, list_id, cfg, wording):
     job, days = cfg["job"], cfg["job"]["days"]
     n, hard = job["events"], job["indirect_share"]
-    if isinstance(hard, list):  # build lists only: one level per list
-        hard = hard[(int(list_id[-1]) - 1) % len(hard)]
+    items = job["items_to_add_up"]
+    if isinstance(items, list):  # build lists only: one level per list
+        items = items[(int(list_id[-1]) - 1) % len(items)]
     names = rng.sample(ROOMS, job["rooms"])
     caps = rng.sample([40, 50, 60, 70, 80, 90, 100, 120, 140, 150], job["rooms"])
     rooms = {r: {"capacity": c, "closes": rng.choice([19, 20, 21, 22]) * 60} for r, c in zip(names, caps)}
@@ -105,11 +101,11 @@ def try_list(rng, list_id, cfg, wording):
         i = ids.pop()
         v, r = truth[i], rooms[truth[i]["room"]]
         if kind == "over_capacity":
-            v["guests"] = r["capacity"] + rng.choice([5, 8, 10, 15, 20, 25])
+            v["guests"] = r["capacity"] + rng.choice([3, 5, 8, 11, 14, 20])
             mistakes.append({"type": kind, "events": [v["id"]]})
         elif kind == "after_closing":
             dur = v["end"] - v["start"]
-            v["end"] = r["closes"] + rng.choice([30, 60])
+            v["end"] = r["closes"] + rng.choice([15, 20, 30, 45])
             v["start"] = v["end"] - dur
             mistakes.append({"type": kind, "events": [v["id"]]})
         else:
@@ -117,10 +113,10 @@ def try_list(rng, list_id, cfg, wording):
             v["room"], v["date"] = o["room"], o["date"]
             v["guests"] = min(v["guests"], rooms[o["room"]]["capacity"])
             dur = v["end"] - v["start"]
-            v["start"] = o["start"] + rng.choice([-30, 30, 60])
+            v["start"] = o["start"] + rng.choice([-30, -25, 20, 35, 45])
             v["end"] = v["start"] + dur
             mistakes.append({"type": kind, "events": sorted([v["id"], o["id"]])})
-    for field in ["date", "time", "room", "guests"] * job["email_mistakes_per_type"]:
+    for field in [k for k, c in job["email_mistakes"].items() for _ in range(c)]:
         wrong[ids.pop()] = field
 
     # The published list, and what each email says first.
@@ -128,7 +124,7 @@ def try_list(rng, list_id, cfg, wording):
     for i, v in enumerate(truth):
         w, first, changed = dict(v), dict(v), None
         if i in wrong:
-            w = alter(rng, wrong[i], v, rooms, days)
+            w = alter(rng, wrong[i], v, rooms, job)
             if not usable(w, rooms):
                 return None
             mistakes.append({"type": "wrong_" + wrong[i], "events": [v["id"]]})
@@ -137,14 +133,14 @@ def try_list(rng, list_id, cfg, wording):
                 first, changed = dict(w), wrong[i]
             else:
                 changed = rng.choice(["date", "time", "room", "guests"])
-                first = alter(rng, changed, v, rooms, days)
-                if first["start"] < 480 or first["guests"] < 10 or not 60 <= first["end"] - first["start"] <= 210:
+                first = alter(rng, changed, v, rooms, job)
+                if first["start"] < 480 or first["guests"] < 10 or not 60 <= first["end"] - first["start"] <= 240:
                     return None
         listed.append(w)
         sender = f"{rng.choice(FIRST)} {rng.choice(LAST)}"
         emails.append({"event": v["id"], "sender": sender, "partner": v["partner"], "change": changed or "",
                        "subject": rng.choice(SUBJECTS).format(t=v["title"]),
-                       "body": write_email(rng, v, first, changed, sender, rooms, days, hard)})
+                       "body": write_email(rng, v, first, changed, sender, rooms, days, hard, items)})
 
     planted_rules = sorted((m["type"], tuple(m["events"])) for m in mistakes if not m["type"].startswith("wrong_"))
     if problems(listed, rooms) != planted_rules or problems(truth, rooms) != planted_rules:

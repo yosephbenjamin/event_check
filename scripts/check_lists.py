@@ -10,10 +10,8 @@ import sys
 
 from common import LISTS, config
 
-DUR = {"one hour": 60, "an hour and a half": 90, "two hours": 120, "two and a half hours": 150, "three hours": 180,
-       "three and a half hours": 210}
 T = r"(\d\d:\d\d)"
-TIME = re.compile(rf"from {T} to {T}|at {T} and (?:we finish|ends) at {T}|{T}\u2013{T}|start at {T} and it takes ([a-z ]+?) in all")
+TIME = re.compile(rf"from {T} to {T}|at {T} and (?:we finish|ends) at {T}|{T}\u2013{T}|start at {T} and end at {T}")
 DATE = re.compile(r"(\d{1,2}) October|day the (\d{1,2})th")
 GUESTS = re.compile(r"(\d+) (?:guests|people)")
 
@@ -23,15 +21,15 @@ def minutes(t):
 
 
 SETUP = re.compile(r"(?:into the room|crew arrives) at (\d\d:\d\d)\. (?:Setting up takes|They need) (\d+) minutes .*?(?:another|and) (\d+)[, ]")
-PROG = re.compile(r"(\d+) (?:talks of|speakers with) (\d+) minutes (?:with a|each and) (\d+)[- ]minutes? .*?(?:then|there are) (\d+) minutes")
-SUM = re.compile(r"(\d+) (?:of our portfolio teams bring|tables of) (\d+).*?, (?:plus )?(\d+) (?:investors|standing).*? and (\d+) ")
-NET = re.compile(r"(?:We sent )?(\d+) (?:invitations|have signed up so far)\. (\d+) .*? and (\d+) (?:of them|more)")
+ITEMS = r"((?:[A-Za-z ]+ \d+(?:, )?)+)\."
+PROG = re.compile(r"(?:back to back|with minutes): " + ITEMS)
+WHO = re.compile(r"(?:Confirmed so far:|by company are) " + ITEMS)
 RANK = {"biggest": 1, "second biggest": 2, "third biggest": 3, "fourth biggest": 4}
 STEPS = {"one day": 1, "two days": 2, "three days": 3}
 
 
-def nums(match):
-    return [int(x) for x in match.groups()]
+def total(match):
+    return sum(int(x) for x in re.findall(r"\d+", match[1]))
 
 
 def from_email(body, rooms, days):
@@ -52,12 +50,11 @@ def from_email(body, rooms, days):
     if m := SETUP.search(body):
         k, a, b = m.groups()
         s = minutes(k) + int(a) + int(b)
-        n, t, p, r = nums(PROG.search(body))
-        e = s + n * t + (n - 1) * p + r
+        e = s + total(PROG.search(body))
     plain = TIME.findall(body)
     if plain:
         g = [x for x in plain[-1] if x]
-        s, e = minutes(g[0]), minutes(g[1]) if ":" in g[1] else minutes(g[0]) + DUR[g[1]]
+        s, e = minutes(g[0]), minutes(g[1])
     if m := re.search(r"(both move|finish|start) (\d+) minutes (later|earlier)", body):
         by = int(m[2]) * (1 if m[3] == "later" else -1)
         s += by if m[1] != "finish" else 0
@@ -75,13 +72,9 @@ def from_email(body, rooms, days):
     if m := re.search(r"next room (up|down) in size", body):
         room = order[order.index(room) + (1 if m[1] == "up" else -1)]
     # guests
-    if m := SUM.search(body):
-        n, t, i, c = nums(m)
-        g = n * t + i + c
-    elif m := NET.search(body):
-        a, b, c = nums(m)
-        g = a - b + c
-    if plain := GUESTS.findall(SUM.sub("", body)):
+    if m := WHO.search(body):
+        g = total(m)
+    if plain := GUESTS.findall(body):
         g = int(plain[-1])
     if m := re.search(r"we'll be (\d+) (more|fewer) than", body):
         g += int(m[1]) * (1 if m[2] == "more" else -1)
@@ -107,7 +100,7 @@ def check(x, cfg):
             if (a["room"], a["date"]) == (b["room"], b["date"]) and s < minutes(b["end"]) and minutes(b["start"]) < e:
                 found.add(("room_clash", (a["id"], b["id"])))
     planted = {(m["type"], tuple(m["events"])) for m in x["mistakes"]}
-    assert len(planted) == len(x["mistakes"]) == cfg["job"]["list_mistakes"] + 4 * cfg["job"]["email_mistakes_per_type"]
+    assert len(planted) == len(x["mistakes"]) == cfg["job"]["list_mistakes"] + sum(cfg["job"]["email_mistakes"].values())
     assert found == planted, f"extra {found - planted}, missing {planted - found}"
 
 
