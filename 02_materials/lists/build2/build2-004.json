@@ -1,0 +1,1199 @@
+{
+ "list_id": "build2-004",
+ "wording": "1",
+ "rooms": {
+  "Birch Gallery": {
+   "capacity": 60,
+   "closes": "20:00"
+  },
+  "Kuusi Hall": {
+   "capacity": 120,
+   "closes": "20:00"
+  },
+  "Juniper Hall": {
+   "capacity": 150,
+   "closes": "20:00"
+  },
+  "Signal Room": {
+   "capacity": 70,
+   "closes": "21:00"
+  },
+  "Harbour Loft": {
+   "capacity": 80,
+   "closes": "22:00"
+  },
+  "Lantern Room": {
+   "capacity": 100,
+   "closes": "20:00"
+  },
+  "Tide Room": {
+   "capacity": 140,
+   "closes": "20:00"
+  },
+  "Copper Attic": {
+   "capacity": 90,
+   "closes": "19:00"
+  }
+ },
+ "events": [
+  {
+   "id": "E01",
+   "title": "Fintech Briefing",
+   "partner": "Ruvennet Group",
+   "date": "2027-10-06",
+   "start": "10:00",
+   "end": "12:30",
+   "room": "Copper Attic",
+   "guests": 71
+  },
+  {
+   "id": "E02",
+   "title": "Legal Tech Pitch Session",
+   "partner": "Lumbandry Group",
+   "date": "2027-10-05",
+   "start": "09:30",
+   "end": "11:00",
+   "room": "Lantern Room",
+   "guests": 50
+  },
+  {
+   "id": "E03",
+   "title": "Hardware Demo Hour",
+   "partner": "Fennunde",
+   "date": "2027-10-08",
+   "start": "09:00",
+   "end": "10:00",
+   "room": "Lantern Room",
+   "guests": 58
+  },
+  {
+   "id": "E04",
+   "title": "Health Data Showcase",
+   "partner": "Tarnagra Systems",
+   "date": "2027-10-07",
+   "start": "10:00",
+   "end": "12:30",
+   "room": "Signal Room",
+   "guests": 26
+  },
+  {
+   "id": "E05",
+   "title": "Mobility Briefing",
+   "partner": "Oskavix Group",
+   "date": "2027-10-05",
+   "start": "10:30",
+   "end": "14:00",
+   "room": "Tide Room",
+   "guests": 125
+  },
+  {
+   "id": "E06",
+   "title": "Fintech Pitch Session",
+   "partner": "Pellovar Systems",
+   "date": "2027-10-07",
+   "start": "12:30",
+   "end": "15:30",
+   "room": "Lantern Room",
+   "guests": 95
+  },
+  {
+   "id": "E07",
+   "title": "Food Systems Showcase",
+   "partner": "Zevennet Systems",
+   "date": "2027-10-08",
+   "start": "09:30",
+   "end": "11:30",
+   "room": "Tide Room",
+   "guests": 105
+  },
+  {
+   "id": "E08",
+   "title": "Health Data Pitch Session",
+   "partner": "Velavix Collective",
+   "date": "2027-10-06",
+   "start": "12:30",
+   "end": "13:30",
+   "room": "Tide Room",
+   "guests": 65
+  },
+  {
+   "id": "E09",
+   "title": "Gaming Investor Mixer",
+   "partner": "Brimyndle Systems",
+   "date": "2027-10-05",
+   "start": "11:00",
+   "end": "12:00",
+   "room": "Copper Attic",
+   "guests": 35
+  },
+  {
+   "id": "E10",
+   "title": "Deep Tech Workshop",
+   "partner": "Koivandry Group",
+   "date": "2027-10-05",
+   "start": "14:30",
+   "end": "16:00",
+   "room": "Harbour Loft",
+   "guests": 59
+  },
+  {
+   "id": "E11",
+   "title": "Construction Tech Panel",
+   "partner": "Gallilo Works",
+   "date": "2027-10-08",
+   "start": "11:00",
+   "end": "13:30",
+   "room": "Copper Attic",
+   "guests": 45
+  },
+  {
+   "id": "E12",
+   "title": "Deep Tech Founder Meetup",
+   "partner": "Koivilo Works",
+   "date": "2027-10-06",
+   "start": "14:00",
+   "end": "15:00",
+   "room": "Juniper Hall",
+   "guests": 120
+  },
+  {
+   "id": "E13",
+   "title": "Education Showcase",
+   "partner": "Wendombe Works",
+   "date": "2027-10-05",
+   "start": "16:00",
+   "end": "18:30",
+   "room": "Harbour Loft",
+   "guests": 90
+  },
+  {
+   "id": "E14",
+   "title": "Climate Tech Showcase",
+   "partner": "Hestunde Works",
+   "date": "2027-10-07",
+   "start": "13:30",
+   "end": "16:00",
+   "room": "Signal Room",
+   "guests": 75
+  },
+  {
+   "id": "E15",
+   "title": "Ocean Tech Demo Hour",
+   "partner": "Tarnandry",
+   "date": "2027-10-07",
+   "start": "18:30",
+   "end": "19:30",
+   "room": "Tide Room",
+   "guests": 67
+  },
+  {
+   "id": "E16",
+   "title": "Language AI Investor Mixer",
+   "partner": "Fennorra Works",
+   "date": "2027-10-06",
+   "start": "12:30",
+   "end": "15:30",
+   "room": "Copper Attic",
+   "guests": 70
+  },
+  {
+   "id": "E17",
+   "title": "Legal Tech Office Hours",
+   "partner": "Yrsavix",
+   "date": "2027-10-05",
+   "start": "08:00",
+   "end": "09:00",
+   "room": "Juniper Hall",
+   "guests": 97
+  },
+  {
+   "id": "E18",
+   "title": "Gaming Office Hours",
+   "partner": "Oskandry Group",
+   "date": "2027-10-07",
+   "start": "14:00",
+   "end": "17:00",
+   "room": "Tide Room",
+   "guests": 138
+  },
+  {
+   "id": "E19",
+   "title": "Gaming Briefing",
+   "partner": "Brimerno",
+   "date": "2027-10-06",
+   "start": "14:00",
+   "end": "16:30",
+   "room": "Kuusi Hall",
+   "guests": 85
+  },
+  {
+   "id": "E20",
+   "title": "Education Investor Mixer",
+   "partner": "Fennilo Works",
+   "date": "2027-10-07",
+   "start": "12:00",
+   "end": "13:30",
+   "room": "Birch Gallery",
+   "guests": 45
+  },
+  {
+   "id": "E21",
+   "title": "Education Pitch Session",
+   "partner": "Ruvettiq",
+   "date": "2027-10-05",
+   "start": "16:00",
+   "end": "19:30",
+   "room": "Birch Gallery",
+   "guests": 35
+  },
+  {
+   "id": "E22",
+   "title": "Ocean Tech Pitch Session",
+   "partner": "Gallisk Ventures",
+   "date": "2027-10-07",
+   "start": "08:30",
+   "end": "11:00",
+   "room": "Kuusi Hall",
+   "guests": 70
+  },
+  {
+   "id": "E23",
+   "title": "Climate Tech Roundtable",
+   "partner": "Dovombe Collective",
+   "date": "2027-10-07",
+   "start": "16:00",
+   "end": "17:30",
+   "room": "Birch Gallery",
+   "guests": 45
+  },
+  {
+   "id": "E24",
+   "title": "Creator Economy Investor Mixer",
+   "partner": "Lumbombe",
+   "date": "2027-10-08",
+   "start": "18:00",
+   "end": "19:30",
+   "room": "Kuusi Hall",
+   "guests": 75
+  },
+  {
+   "id": "E25",
+   "title": "Education Networking Hour",
+   "partner": "Pellandry",
+   "date": "2027-10-08",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "Birch Gallery",
+   "guests": 30
+  },
+  {
+   "id": "E26",
+   "title": "Circular Materials Founder Meetup",
+   "partner": "Koivunde",
+   "date": "2027-10-07",
+   "start": "18:30",
+   "end": "20:30",
+   "room": "Kuusi Hall",
+   "guests": 70
+  },
+  {
+   "id": "E27",
+   "title": "Cyber Security Office Hours",
+   "partner": "Yrsombe Oy",
+   "date": "2027-10-08",
+   "start": "13:30",
+   "end": "17:00",
+   "room": "Lantern Room",
+   "guests": 55
+  },
+  {
+   "id": "E28",
+   "title": "Climate Tech Founder Meetup",
+   "partner": "Ruverno Group",
+   "date": "2027-10-07",
+   "start": "17:00",
+   "end": "18:00",
+   "room": "Tide Room",
+   "guests": 70
+  },
+  {
+   "id": "E29",
+   "title": "Open Source Workshop",
+   "partner": "Zevavix Systems",
+   "date": "2027-10-05",
+   "start": "14:00",
+   "end": "16:30",
+   "room": "Kuusi Hall",
+   "guests": 56
+  },
+  {
+   "id": "E30",
+   "title": "Gaming Founder Meetup",
+   "partner": "Zevombe Systems",
+   "date": "2027-10-07",
+   "start": "08:30",
+   "end": "11:30",
+   "room": "Copper Attic",
+   "guests": 60
+  },
+  {
+   "id": "E31",
+   "title": "Open Source Investor Mixer",
+   "partner": "Quoragra Collective",
+   "date": "2027-10-06",
+   "start": "13:30",
+   "end": "16:30",
+   "room": "Signal Room",
+   "guests": 40
+  },
+  {
+   "id": "E32",
+   "title": "Energy Storage Fireside Chat",
+   "partner": "Hestavix Ventures",
+   "date": "2027-10-07",
+   "start": "16:00",
+   "end": "18:30",
+   "room": "Juniper Hall",
+   "guests": 130
+  },
+  {
+   "id": "E33",
+   "title": "Hardware Showcase",
+   "partner": "Ruvavix Oy",
+   "date": "2027-10-07",
+   "start": "09:30",
+   "end": "13:00",
+   "room": "Tide Room",
+   "guests": 131
+  },
+  {
+   "id": "E34",
+   "title": "Health Data Briefing",
+   "partner": "Mirkandry Ventures",
+   "date": "2027-10-06",
+   "start": "08:00",
+   "end": "09:30",
+   "room": "Tide Room",
+   "guests": 45
+  },
+  {
+   "id": "E35",
+   "title": "Hardware Briefing",
+   "partner": "Jarnerno Collective",
+   "date": "2027-10-06",
+   "start": "16:00",
+   "end": "19:00",
+   "room": "Harbour Loft",
+   "guests": 60
+  },
+  {
+   "id": "E36",
+   "title": "Cyber Security Networking Hour",
+   "partner": "Ruvilo",
+   "date": "2027-10-06",
+   "start": "09:00",
+   "end": "12:30",
+   "room": "Juniper Hall",
+   "guests": 55
+  },
+  {
+   "id": "E37",
+   "title": "Ocean Tech Workshop",
+   "partner": "Oskyndle Collective",
+   "date": "2027-10-06",
+   "start": "10:30",
+   "end": "12:00",
+   "room": "Harbour Loft",
+   "guests": 25
+  },
+  {
+   "id": "E38",
+   "title": "Ocean Tech Showcase",
+   "partner": "Jarnettiq Works",
+   "date": "2027-10-08",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "Copper Attic",
+   "guests": 45
+  },
+  {
+   "id": "E39",
+   "title": "Gaming Panel",
+   "partner": "Hestulta Collective",
+   "date": "2027-10-06",
+   "start": "09:00",
+   "end": "11:00",
+   "room": "Signal Room",
+   "guests": 50
+  },
+  {
+   "id": "E40",
+   "title": "Construction Tech Demo Hour",
+   "partner": "Quorandry Ventures",
+   "date": "2027-10-07",
+   "start": "19:00",
+   "end": "20:00",
+   "room": "Tide Room",
+   "guests": 110
+  }
+ ],
+ "emails": [
+  {
+   "event": "E27",
+   "sender": "Tobias Kivimaro",
+   "partner": "Yrsombe Oy",
+   "change": "time",
+   "subject": "Cyber Security Office Hours at Northbeam",
+   "body": "Hi there,\n\nAs promised, here is everything for our side event in one place. Cyber Security Office Hours is the working title and I think it will stay that way. We'd like to do it on the last day.\n\nOur crew arrives at 12:25. They need 50 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. The programme has 4 talks of 25 minutes with a 15-minute break between each, then 65 minutes of mingling, and that's the end. I keep forgetting the names of your rooms, but we want the one that takes up to 100. 2 of our portfolio teams bring 6 people each, 36 investors have said yes and 7 of us from the office are coming. Please count everybody as a guest. Our designer will send the logo in the right format by the end of the week. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nPS. The timing has just shifted on our side. Start and end both move 30 minutes later, everything else stays.\n\nShout if you need more from us.\n\nThanks,\nTobias Kivimaro\nYrsombe Oy",
+   "id": "M01"
+  },
+  {
+   "event": "E23",
+   "sender": "Jonas Wrenfield",
+   "partner": "Dovombe Collective",
+   "change": "room",
+   "subject": "Booking: Climate Tech Roundtable",
+   "body": "Hi there,\n\nSorry for the slow reply, half the office has been down with a cold. We're calling it Climate Tech Roundtable. The idea is short talks first and plenty of time to talk afterwards. I keep forgetting the names of your rooms, but we want the one that takes up to 60. 5 of our portfolio teams bring 4 people each, 23 investors have said yes and 2 of us from the office are coming. Please count everybody as a guest. We can get into the room at 15:05. Setting up takes 40 minutes and the sound check another 15, and then we open the doors, which is our start time. The programme has 2 talks of 20 minutes with a 10-minute break between each, then 40 minutes of mingling, and that's the end.\n\nOne of our speakers flies in the night before and may ask you about parking. Our date is two days after the opening day. The invoice should go to our finance team, and I'll send the reference separately.\n\nPS. We talked it over at lunch and would rather have Harbour Loft.\n\nShout if you need more from us.\n\nThanks,\nJonas Wrenfield\nDovombe Collective",
+   "id": "M02"
+  },
+  {
+   "event": "E08",
+   "sender": "Arvid Kivimaro",
+   "partner": "Velavix Collective",
+   "change": "date",
+   "subject": "Details for Health Data Pitch Session",
+   "body": "Good morning,\n\nSorry for the slow reply, half the office has been down with a cold. This is about Health Data Pitch Session, which we've been planning with two of our portfolio teams. 76 have signed up so far. 16 of them have since cancelled, and 5 more are coming from our sister company. I keep forgetting the names of your rooms, but we want the one that takes up to 140. Our crew arrives at 11:40. They need 30 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. The programme has 2 talks of 20 minutes with a 5-minute break between each, then 15 minutes of mingling, and that's the end.\n\nThe invoice should go to our finance team, and I'll send the reference separately. Our date is three days after the opening day. Our own crew of 4 will come a bit earlier to set things up, and they don't need chairs. One of our speakers flies in the night before and may ask you about parking.\n\nOne change since I started writing this: it has to be two days earlier than I wrote above.\n\nShout if you need more from us.\n\nCheers,\nArvid Kivimaro\nVelavix Collective",
+   "id": "M03"
+  },
+  {
+   "event": "E35",
+   "sender": "Oskar Kivimaro",
+   "partner": "Jarnerno Collective",
+   "change": "",
+   "subject": "Side event booking, Hardware Briefing",
+   "body": "Good morning,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. This is about Hardware Briefing, which we've been planning with two of our portfolio teams. Our date is two days before the last day.\n\nI keep forgetting the names of your rooms, but we want the one that takes up to 80. We can get into the room at 15:00. Setting up takes 40 minutes and the sound check another 20, and then we open the doors, which is our start time. We have 4 speakers with 25 minutes each and 5 minutes between one speaker and the next. After the last one there are 65 minutes for drinks, and then we close. 5 of our portfolio teams bring 5 people each, 29 investors have said yes and 6 of us from the office are coming. Please count everybody as a guest. Last year we ended up with around 57 at a similar evening in Tampere, and the coffee ran out. Is there a coat rack nearby? It tends to rain sideways at that time of year.\n\nShout if you need more from us.\n\nKind regards,\nOskar Kivimaro\nJarnerno Collective",
+   "id": "M04"
+  },
+  {
+   "event": "E21",
+   "sender": "Julia Meskanen",
+   "partner": "Ruvettiq",
+   "change": "guests",
+   "subject": "Education Pitch Session at Northbeam",
+   "body": "Hei Marika,\n\nThanks for the quick call last week, it helped us a lot. This is about Education Pitch Session, which we've been planning with two of our portfolio teams. We'd like to do it on the opening day.\n\nThe invoice should go to our finance team, and I'll send the reference separately. Our crew arrives at 15:25. They need 20 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. The programme has 4 talks of 25 minutes with a 10-minute break between each, then 80 minutes of mingling, and that's the end. 45 have signed up so far. 7 of them have since cancelled, and 7 more are coming from our sister company. I keep forgetting the names of your rooms, but we want the one that takes up to 60. We're still arguing about the playlist, so ignore anything my colleagues send you about music. We'll print the name badges ourselves.\n\nUpdate before I send this: we'll be 10 fewer than the number above.\n\nCall me if it's easier to talk it through.\n\nThanks,\nJulia Meskanen\nRuvettiq",
+   "id": "M05"
+  },
+  {
+   "event": "E29",
+   "sender": "Amara Santorel",
+   "partner": "Zevavix Systems",
+   "change": "",
+   "subject": "Details for Open Source Workshop",
+   "body": "Hello Northbeam team,\n\nSorry for the slow reply, half the office has been down with a cold. Open Source Workshop is the working title and I think it will stay that way. Our date is the opening day.\n\nA few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. I keep forgetting the names of your rooms, but we want the one that takes up to 70. Our crew arrives at 13:00. They need 35 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. The programme has 4 talks of 15 minutes with a 5-minute break between each, then 75 minutes of mingling, and that's the end. On numbers: 3 tables of 5, plus 38 standing and 3 speakers, who also count as guests. We'd need a projector and 4 microphones, handheld if possible.\n\nLooking forward to it.\n\nBest,\nAmara Santorel\nZevavix Systems",
+   "id": "M06"
+  },
+  {
+   "event": "E22",
+   "sender": "Mateo Meskanen",
+   "partner": "Gallisk Ventures",
+   "change": "",
+   "subject": "Details for Ocean Tech Pitch Session",
+   "body": "Dear Marika,\n\nAs promised, here is everything for our side event in one place. This is about Ocean Tech Pitch Session, which we've been planning with two of our portfolio teams. On numbers: 2 tables of 6, plus 56 standing and 2 speakers, who also count as guests. Our crew arrives at 07:45. They need 25 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. The programme has 4 talks of 25 minutes with a 10-minute break between each, then 20 minutes of mingling, and that's the end. The smallest of your rooms that fits 104 would be right for us.\n\nI tried to add this in the partner portal, but it logged me out twice. One of our speakers flies in the night before and may ask you about parking. The invoice should go to our finance team, and I'll send the reference separately. Our date is two days after the opening day. Our own crew of 2 will come a bit earlier to set things up, and they don't need chairs.\n\nLooking forward to it.\n\nThanks,\nMateo Meskanen\nGallisk Ventures",
+   "id": "M07"
+  },
+  {
+   "event": "E28",
+   "sender": "Daniel Iskander",
+   "partner": "Ruverno Group",
+   "change": "",
+   "subject": "Climate Tech Founder Meetup",
+   "body": "Good morning,\n\nWe're really pleased to be part of the side programme this year. We're calling it Climate Tech Founder Meetup. The idea is short talks first and plenty of time to talk afterwards. Our date is two days after the opening day. 5 of our portfolio teams bring 5 people each, 38 investors have said yes and 7 of us from the office are coming. Please count everybody as a guest.\n\nLast year we ended up with around 42 at a similar evening in Tampere, and the coffee ran out. We'll print the name badges ourselves. We can get into the room at 16:05. Setting up takes 30 minutes and the sound check another 25, and then we open the doors, which is our start time. We have 2 speakers with 18 minutes each and 5 minutes between one speaker and the next. After the last one there are 19 minutes for drinks, and then we close. For the space, we'd like the room with a limit of 140. We'd rather not have the session filmed, as a few of the founders are still in stealth. We're still arguing about the playlist, so ignore anything my colleagues send you about music.\n\nShout if you need more from us.\n\nKind regards,\nDaniel Iskander\nRuverno Group",
+   "id": "M08"
+  },
+  {
+   "event": "E37",
+   "sender": "Samir Kivimaro",
+   "partner": "Oskyndle Collective",
+   "change": "",
+   "subject": "Our side event: Ocean Tech Workshop",
+   "body": "Hi Marika,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. Ocean Tech Workshop is the working title and I think it will stay that way. We'd like to do it the day after the opening day. 26 have signed up so far. 5 of them have since cancelled, and 4 more are coming from our sister company.\n\nI tried to add this in the partner portal, but it logged me out twice. Our designer will send the logo in the right format by the end of the week. I keep forgetting the names of your rooms, but we want the one that takes up to 80. Our crew arrives at 09:50. They need 25 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. The programme has 4 talks of 15 minutes with a 5-minute break between each, then 15 minutes of mingling, and that's the end. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself.\n\nThat should be all from our side.\n\nThanks,\nSamir Kivimaro\nOskyndle Collective",
+   "id": "M09"
+  },
+  {
+   "event": "E38",
+   "sender": "Samir Brenholt",
+   "partner": "Jarnettiq Works",
+   "change": "",
+   "subject": "Side event booking, Ocean Tech Showcase",
+   "body": "Good morning,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. We're calling it Ocean Tech Showcase. The idea is short talks first and plenty of time to talk afterwards. We can get into the room at 14:15. Setting up takes 25 minutes and the sound check another 20, and then we open the doors, which is our start time. We have 4 speakers with 15 minutes each and 15 minutes between one speaker and the next. After the last one there are 15 minutes for drinks, and then we close. Our date is three days after the opening day.\n\nWe'd need a projector and 2 microphones, handheld if possible. For the space, we'd like the room with a limit of 90. 2 of our portfolio teams bring 5 people each, 33 investors have said yes and 2 of us from the office are coming. Please count everybody as a guest. We'll print the name badges ourselves. The invoice should go to our finance team, and I'll send the reference separately. If somebody could show us how the lights work on the day, that would be great.\n\nThat should be all from our side.\n\nAll the best,\nSamir Brenholt\nJarnettiq Works",
+   "id": "M10"
+  },
+  {
+   "event": "E10",
+   "sender": "Aino Torvald",
+   "partner": "Koivandry Group",
+   "change": "date",
+   "subject": "Deep Tech Workshop",
+   "body": "Hi there,\n\nWe're really pleased to be part of the side programme this year. Our event is Deep Tech Workshop, and we'd like to keep the mood relaxed. For the space, we'd like the room with a limit of 80.\n\nWe'd rather not have the session filmed, as a few of the founders are still in stealth. Our own crew of 6 will come a bit earlier to set things up, and they don't need chairs. 4 of our portfolio teams bring 7 people each, 24 investors have said yes and 7 of us from the office are coming. Please count everybody as a guest. Our date is the opening day. Our crew arrives at 13:25. They need 45 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. The programme has 2 talks of 12 minutes with a 10-minute break between each, then 56 minutes of mingling, and that's the end. The invoice should go to our finance team, and I'll send the reference separately. We'll print the name badges ourselves.\n\nOne change since I started writing this: it has to be two days later than I wrote above.\n\nCall me if it's easier to talk it through.\n\nKind regards,\nAino Torvald\nKoivandry Group",
+   "id": "M11"
+  },
+  {
+   "event": "E30",
+   "sender": "Jonas Meskanen",
+   "partner": "Zevombe Systems",
+   "change": "",
+   "subject": "Booking: Gaming Founder Meetup",
+   "body": "Hello,\n\nWe're really pleased to be part of the side programme this year. This is about Gaming Founder Meetup, which we've been planning with two of our portfolio teams. Our date is two days after the opening day. We can get into the room at 07:35. Setting up takes 40 minutes and the sound check another 15, and then we open the doors, which is our start time. The programme has 4 talks of 20 minutes with a 5-minute break between each, then 85 minutes of mingling, and that's the end. On numbers: 2 tables of 10, plus 33 standing and 7 speakers, who also count as guests.\n\nA few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. I tried to add this in the partner portal, but it logged me out twice. The smallest of your rooms that fits 86 would be right for us. One of our speakers flies in the night before and may ask you about parking. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nShout if you need more from us.\n\nKind regards,\nJonas Meskanen\nZevombe Systems",
+   "id": "M12"
+  },
+  {
+   "event": "E05",
+   "sender": "Sofia Pellonmaa",
+   "partner": "Oskavix Group",
+   "change": "",
+   "subject": "Mobility Briefing",
+   "body": "Dear Marika,\n\nWe're really pleased to be part of the side programme this year. This is about Mobility Briefing, which we've been planning with two of our portfolio teams. 146 have signed up so far. 27 of them have since cancelled, and 6 more are coming from our sister company. Our crew arrives at 09:55. They need 20 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. The programme has 4 talks of 20 minutes with a 15-minute break between each, then 85 minutes of mingling, and that's the end. I keep forgetting the names of your rooms, but we want the one that takes up to 140.\n\nOur date is the opening day. We'd rather not have the session filmed, as a few of the founders are still in stealth. I tried to add this in the partner portal, but it logged me out twice. We'll print the name badges ourselves.\n\nLooking forward to it.\n\nThanks,\nSofia Pellonmaa\nOskavix Group",
+   "id": "M13"
+  },
+  {
+   "event": "E12",
+   "sender": "Eero Varga-Holm",
+   "partner": "Koivilo Works",
+   "change": "guests",
+   "subject": "Side event booking, Deep Tech Founder Meetup",
+   "body": "Hello,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. We're calling it Deep Tech Founder Meetup. The idea is short talks first and plenty of time to talk afterwards. 4 of our portfolio teams bring 7 people each, 93 investors have said yes and 3 of us from the office are coming. Please count everybody as a guest. Please give us the smallest room that can take 142.\n\nWe'd like to do it the day after the opening day. Our crew arrives at 13:20. They need 20 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. The programme has 2 talks of 18 minutes with a 5-minute break between each, then 19 minutes of mingling, and that's the end. Our own crew of 5 will come a bit earlier to set things up, and they don't need chairs. The invoice should go to our finance team, and I'll send the reference separately. I tried to add this in the partner portal, but it logged me out twice. If somebody could show us how the lights work on the day, that would be great.\n\nUpdate before I send this: we'll be 4 fewer than the number above.\n\nShout if you need more from us.\n\nThanks,\nEero Varga-Holm\nKoivilo Works",
+   "id": "M14"
+  },
+  {
+   "event": "E09",
+   "sender": "Rasmus Nyfeldt",
+   "partner": "Brimyndle Systems",
+   "change": "",
+   "subject": "Details for Gaming Investor Mixer",
+   "body": "Good morning,\n\nSorry for the slow reply, half the office has been down with a cold. We're calling it Gaming Investor Mixer. The idea is short talks first and plenty of time to talk afterwards. Please give us the smallest room that can take 85.\n\nIs there a coat rack nearby? It tends to rain sideways at that time of year. We'd rather not have the session filmed, as a few of the founders are still in stealth. We'll print the name badges ourselves. Our crew arrives at 10:10. They need 30 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. We have 2 speakers with 10 minutes each and 10 minutes between one speaker and the next. After the last one there are 30 minutes for drinks, and then we close. On numbers: 3 tables of 7, plus 11 standing and 3 speakers, who also count as guests. We'd like to do it on the opening day. If somebody could show us how the lights work on the day, that would be great.\n\nShout if you need more from us.\n\nKind regards,\nRasmus Nyfeldt\nBrimyndle Systems",
+   "id": "M15"
+  },
+  {
+   "event": "E17",
+   "sender": "Sofia Lindqvarn",
+   "partner": "Yrsavix",
+   "change": "guests",
+   "subject": "Legal Tech Office Hours at Northbeam",
+   "body": "Good morning,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. Legal Tech Office Hours is the working title and I think it will stay that way. On numbers: 4 tables of 7, plus 63 standing and 6 speakers, who also count as guests. We'd like your biggest room. We'd like to do it on the opening day.\n\nWe'd need a projector and 3 microphones, handheld if possible. We'll print the name badges ourselves. If somebody could show us how the lights work on the day, that would be great. Our crew arrives at 06:55. They need 40 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. The programme has 2 talks of 10 minutes with a 15-minute break between each, then 25 minutes of mingling, and that's the end. I tried to add this in the partner portal, but it logged me out twice.\n\nUpdate before I send this: we'll be 12 fewer than the number above.\n\nLooking forward to it.\n\nThanks,\nSofia Lindqvarn\nYrsavix",
+   "id": "M16"
+  },
+  {
+   "event": "E16",
+   "sender": "Rasmus Pellonmaa",
+   "partner": "Fennorra Works",
+   "change": "",
+   "subject": "Details for Language AI Investor Mixer",
+   "body": "Hello,\n\nHope the preparations are going well and that you're getting some sleep. Language AI Investor Mixer is the working title and I think it will stay that way. On numbers: 6 tables of 9, plus 9 standing and 7 speakers, who also count as guests.\n\nOur crew arrives at 11:40. They need 30 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. We have 4 speakers with 12 minutes each and 15 minutes between one speaker and the next. After the last one there are 87 minutes for drinks, and then we close. Our date is two days before the last day. I keep forgetting the names of your rooms, but we want the one that takes up to 90. If somebody could show us how the lights work on the day, that would be great. Is there a coat rack nearby? It tends to rain sideways at that time of year. We'll bring two roll-up banners and a small demo table.\n\nCall me if it's easier to talk it through.\n\nTerveisin,\nRasmus Pellonmaa\nFennorra Works",
+   "id": "M17"
+  },
+  {
+   "event": "E04",
+   "sender": "Aino Varga-Holm",
+   "partner": "Tarnagra Systems",
+   "change": "",
+   "subject": "Health Data Showcase at Northbeam",
+   "body": "Hello Northbeam team,\n\nHope the preparations are going well and that you're getting some sleep. We're calling it Health Data Showcase. The idea is short talks first and plenty of time to talk afterwards. 3 of our portfolio teams bring 7 people each, 3 investors have said yes and 2 of us from the office are coming. Please count everybody as a guest.\n\nThe smallest of your rooms that fits 70 would be right for us. Our date is two days after the opening day. We can get into the room at 09:20. Setting up takes 20 minutes and the sound check another 20, and then we open the doors, which is our start time. We have 4 speakers with 10 minutes each and 10 minutes between one speaker and the next. After the last one there are 80 minutes for drinks, and then we close. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. We're still arguing about the playlist, so ignore anything my colleagues send you about music.\n\nThat should be all from our side.\n\nBest,\nAino Varga-Holm\nTarnagra Systems",
+   "id": "M18"
+  },
+  {
+   "event": "E13",
+   "sender": "Arvid Wrenfield",
+   "partner": "Wendombe Works",
+   "change": "guests",
+   "subject": "Side event booking, Education Showcase",
+   "body": "Dear Marika,\n\nSorry for the slow reply, half the office has been down with a cold. This is about Education Showcase, which we've been planning with two of our portfolio teams. Our date is the opening day.\n\nWe're still arguing about the playlist, so ignore anything my colleagues send you about music. Is there a coat rack nearby? It tends to rain sideways at that time of year. Our crew arrives at 14:50. They need 45 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. We have 2 speakers with 25 minutes each and 10 minutes between one speaker and the next. After the last one there are 90 minutes for drinks, and then we close. For the space, we'd like the room with a limit of 80. We sent 110 invitations. 15 said no, everyone else is coming, and 3 of them bring a friend. If somebody could show us how the lights work on the day, that would be great.\n\nUpdate before I send this: we'll be 8 fewer than the number above.\n\nCall me if it's easier to talk it through.\n\nThanks,\nArvid Wrenfield\nWendombe Works",
+   "id": "M19"
+  },
+  {
+   "event": "E39",
+   "sender": "Sofia Costrini",
+   "partner": "Hestulta Collective",
+   "change": "",
+   "subject": "Details for Gaming Panel",
+   "body": "Hello Northbeam team,\n\nSorry for the slow reply, half the office has been down with a cold. We're calling it Gaming Panel. The idea is short talks first and plenty of time to talk afterwards. On numbers: 4 tables of 12, plus 9 standing and 3 speakers, who also count as guests. Please give us the smallest room that can take 69.\n\nLast year we ended up with around 87 at a similar evening in Tampere, and the coffee ran out. We'll print the name badges ourselves. We'll bring two roll-up banners and a small demo table. We can get into the room at 08:20. Setting up takes 25 minutes and the sound check another 15, and then we open the doors, which is our start time. We have 2 speakers with 25 minutes each and 15 minutes between one speaker and the next. After the last one there are 55 minutes for drinks, and then we close. We'd like to do it the day after the opening day. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nLet me know if anything is missing.\n\nAll the best,\nSofia Costrini\nHestulta Collective",
+   "id": "M20"
+  },
+  {
+   "event": "E15",
+   "sender": "Noora Sundgaard",
+   "partner": "Tarnandry",
+   "change": "",
+   "subject": "Ocean Tech Demo Hour",
+   "body": "Hi there,\n\nHope the preparations are going well and that you're getting some sleep. Ocean Tech Demo Hour is the working title and I think it will stay that way. Our crew arrives at 17:40. They need 25 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. The programme has 2 talks of 18 minutes with a 5-minute break between each, then 19 minutes of mingling, and that's the end. For the space, we'd like the room with a limit of 140.\n\nIf somebody could show us how the lights work on the day, that would be great. Our date is two days after the opening day. 4 of our portfolio teams bring 12 people each, 17 investors have said yes and 2 of us from the office are coming. Please count everybody as a guest. We'll bring two roll-up banners and a small demo table.\n\nShout if you need more from us.\n\nBest,\nNoora Sundgaard\nTarnandry",
+   "id": "M21"
+  },
+  {
+   "event": "E18",
+   "sender": "Julia Iskander",
+   "partner": "Oskandry Group",
+   "change": "guests",
+   "subject": "Our side event: Gaming Office Hours",
+   "body": "Hei Marika,\n\nSorry for the slow reply, half the office has been down with a cold. This is about Gaming Office Hours, which we've been planning with two of our portfolio teams. For the space, we have our eyes on your second biggest room. We'd like to do it the day before the last day.\n\nIs there a coat rack nearby? It tends to rain sideways at that time of year. 2 of our portfolio teams bring 10 people each, 116 investors have said yes and 7 of us from the office are coming. Please count everybody as a guest. We can get into the room at 13:10. Setting up takes 35 minutes and the sound check another 15, and then we open the doors, which is our start time. The programme has 4 talks of 20 minutes with a 15-minute break between each, then 55 minutes of mingling, and that's the end. We'd need a projector and 6 microphones, handheld if possible. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nUpdate before I send this: we'll be 5 fewer than the number above.\n\nCall me if it's easier to talk it through.\n\nKind regards,\nJulia Iskander\nOskandry Group",
+   "id": "M22"
+  },
+  {
+   "event": "E26",
+   "sender": "Jonas Lindqvarn",
+   "partner": "Koivunde",
+   "change": "",
+   "subject": "Side event booking, Circular Materials Founder Meetup",
+   "body": "Good morning,\n\nHope the preparations are going well and that you're getting some sleep. The event is called Circular Materials Founder Meetup, and it's mostly aimed at people who already know the field. Our crew arrives at 17:25. They need 50 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. We have 4 speakers with 10 minutes each and 10 minutes between one speaker and the next. After the last one there are 50 minutes for drinks, and then we close. Our date is two days after the opening day.\n\nI tried to add this in the partner portal, but it logged me out twice. 3 of our portfolio teams bring 9 people each, 37 investors have said yes and 6 of us from the office are coming. Please count everybody as a guest. I keep forgetting the names of your rooms, but we want the one that takes up to 120. The invoice should go to our finance team, and I'll send the reference separately.\n\nLooking forward to it.\n\nTerveisin,\nJonas Lindqvarn\nKoivunde",
+   "id": "M23"
+  },
+  {
+   "event": "E34",
+   "sender": "Arvid Kivimaro",
+   "partner": "Mirkandry Ventures",
+   "change": "",
+   "subject": "Health Data Briefing at Northbeam",
+   "body": "Hello,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. We're calling it Health Data Briefing. The idea is short talks first and plenty of time to talk afterwards. I keep forgetting the names of your rooms, but we want the one that takes up to 140. We can get into the room at 06:55. Setting up takes 40 minutes and the sound check another 25, and then we open the doors, which is our start time. We have 2 speakers with 10 minutes each and 15 minutes between one speaker and the next. After the last one there are 55 minutes for drinks, and then we close. On numbers: 3 tables of 6, plus 22 standing and 5 speakers, who also count as guests.\n\nWe'd like to do it the day after the opening day. If somebody could show us how the lights work on the day, that would be great. Is there a coat rack nearby? It tends to rain sideways at that time of year. One of our speakers flies in the night before and may ask you about parking. Last year we ended up with around 51 at a similar evening in Tampere, and the coffee ran out.\n\nThat should be all from our side.\n\nKind regards,\nArvid Kivimaro\nMirkandry Ventures",
+   "id": "M24"
+  },
+  {
+   "event": "E25",
+   "sender": "Mina Varga-Holm",
+   "partner": "Pellandry",
+   "change": "guests",
+   "subject": "Booking: Education Networking Hour",
+   "body": "Hello,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. Education Networking Hour is the working title and I think it will stay that way. We'd like to do it on the last day.\n\nI keep forgetting the names of your rooms, but we want the one that takes up to 60. We can get into the room at 13:55. Setting up takes 45 minutes and the sound check another 20, and then we open the doors, which is our start time. We have 3 speakers with 18 minutes each and 15 minutes between one speaker and the next. After the last one there are 36 minutes for drinks, and then we close. We sent 34 invitations. 21 said no, everyone else is coming, and 7 of them bring a friend. We'll print the name badges ourselves. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nUpdate before I send this: we'll be 10 more than the number above.\n\nCall me if it's easier to talk it through.\n\nThanks,\nMina Varga-Holm\nPellandry",
+   "id": "M25"
+  },
+  {
+   "event": "E02",
+   "sender": "Kasper Costrini",
+   "partner": "Lumbandry Group",
+   "change": "",
+   "subject": "Side event booking, Legal Tech Pitch Session",
+   "body": "Hello Northbeam team,\n\nHope the preparations are going well and that you're getting some sleep. The event is called Legal Tech Pitch Session, and it's mostly aimed at people who already know the field. Our date is two days after the opening day. We can get into the room at 08:30. Setting up takes 50 minutes and the sound check another 10, and then we open the doors, which is our start time. We have 3 speakers with 15 minutes each and 10 minutes between one speaker and the next. After the last one there are 25 minutes for drinks, and then we close.\n\nIf somebody could show us how the lights work on the day, that would be great. We're still arguing about the playlist, so ignore anything my colleagues send you about music. On numbers: 4 tables of 7, plus 17 standing and 5 speakers, who also count as guests. For the space, we have our eyes on your fourth biggest room. One of our speakers flies in the night before and may ask you about parking.\n\nThat should be all from our side.\n\nKind regards,\nKasper Costrini\nLumbandry Group",
+   "id": "M26"
+  },
+  {
+   "event": "E06",
+   "sender": "Daniel Wrenfield",
+   "partner": "Pellovar Systems",
+   "change": "",
+   "subject": "Details for Fintech Pitch Session",
+   "body": "Good morning,\n\nThanks for the quick call last week, it helped us a lot. We're calling it Fintech Pitch Session. The idea is short talks first and plenty of time to talk afterwards. Our crew arrives at 11:30. They need 40 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. The programme has 4 talks of 18 minutes with a 10-minute break between each, then 78 minutes of mingling, and that's the end.\n\nIf somebody could show us how the lights work on the day, that would be great. On numbers: 4 tables of 7, plus 63 standing and 4 speakers, who also count as guests. For the space, we have our eyes on your fourth biggest room. We'd like to do it the day before the last day. I tried to add this in the partner portal, but it logged me out twice.\n\nShout if you need more from us.\n\nThanks,\nDaniel Wrenfield\nPellovar Systems",
+   "id": "M27"
+  },
+  {
+   "event": "E01",
+   "sender": "Ingrid Iskander",
+   "partner": "Ruvennet Group",
+   "change": "date",
+   "subject": "Details for Fintech Briefing",
+   "body": "Dear Marika,\n\nSorry for the slow reply, half the office has been down with a cold. This is about Fintech Briefing, which we've been planning with two of our portfolio teams. We'd like to do it on the last day.\n\nWe're still arguing about the playlist, so ignore anything my colleagues send you about music. One of our speakers flies in the night before and may ask you about parking. Our designer will send the logo in the right format by the end of the week. Our crew arrives at 09:00. They need 40 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. The programme has 4 talks of 10 minutes with a 15-minute break between each, then 65 minutes of mingling, and that's the end. I keep forgetting the names of your rooms, but we want the one that takes up to 90. We sent 84 invitations. 15 said no, everyone else is coming, and 2 of them bring a friend. We'd need a projector and 5 microphones, handheld if possible.\n\nOne change since I started writing this: it has to be two days earlier than I wrote above.\n\nThat should be all from our side.\n\nThanks,\nIngrid Iskander\nRuvennet Group",
+   "id": "M28"
+  },
+  {
+   "event": "E31",
+   "sender": "Daniel Ovaskari",
+   "partner": "Quoragra Collective",
+   "change": "",
+   "subject": "Details for Open Source Investor Mixer",
+   "body": "Hei Marika,\n\nI finally got an answer from everyone on our side, so here we go. Open Source Investor Mixer is the working title and I think it will stay that way. The smallest of your rooms that fits 68 would be right for us. Our crew arrives at 12:50. They need 50 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. We have 3 speakers with 25 minutes each and 10 minutes between one speaker and the next. After the last one there are 85 minutes for drinks, and then we close.\n\nOne of our speakers flies in the night before and may ask you about parking. We're still arguing about the playlist, so ignore anything my colleagues send you about music. We'd like to do it the day after the opening day. 45 have signed up so far. 11 of them have since cancelled, and 6 more are coming from our sister company. The invoice should go to our finance team, and I'll send the reference separately. If somebody could show us how the lights work on the day, that would be great.\n\nLet me know if anything is missing.\n\nKind regards,\nDaniel Ovaskari\nQuoragra Collective",
+   "id": "M29"
+  },
+  {
+   "event": "E33",
+   "sender": "Tobias Lindqvarn",
+   "partner": "Ruvavix Oy",
+   "change": "time",
+   "subject": "Booking: Hardware Showcase",
+   "body": "Hi Marika,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. This is about Hardware Showcase, which we've been planning with two of our portfolio teams. We'd like to do it the day before the last day. Our crew arrives at 07:55. They need 45 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. We have 4 speakers with 25 minutes each and 10 minutes between one speaker and the next. After the last one there are 80 minutes for drinks, and then we close.\n\nWe'll print the name badges ourselves. The invoice should go to our finance team, and I'll send the reference separately. We're still arguing about the playlist, so ignore anything my colleagues send you about music. On numbers: 5 tables of 8, plus 87 standing and 4 speakers, who also count as guests. For the space, we have our eyes on your second biggest room. I tried to add this in the partner portal, but it logged me out twice.\n\nPS. The timing has just shifted on our side. Start and end both move 30 minutes later, everything else stays.\n\nThanks a lot for the help!\n\nKind regards,\nTobias Lindqvarn\nRuvavix Oy",
+   "id": "M30"
+  },
+  {
+   "event": "E14",
+   "sender": "Rasmus Torvald",
+   "partner": "Hestunde Works",
+   "change": "guests",
+   "subject": "Side event booking, Climate Tech Showcase",
+   "body": "Hi there,\n\nAs promised, here is everything for our side event in one place. The event is called Climate Tech Showcase, and it's mostly aimed at people who already know the field. Please give us the smallest room that can take 66.\n\nWe'll print the name badges ourselves. We'd like to do it the day before the last day. Our crew arrives at 12:45. They need 30 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. The programme has 3 talks of 12 minutes with a 15-minute break between each, then 84 minutes of mingling, and that's the end. 6 of our portfolio teams bring 12 people each, 6 investors have said yes and 3 of us from the office are coming. Please count everybody as a guest. One of our speakers flies in the night before and may ask you about parking.\n\nUpdate before I send this: we'll be 6 fewer than the number above.\n\nLooking forward to it.\n\nThanks,\nRasmus Torvald\nHestunde Works",
+   "id": "M31"
+  },
+  {
+   "event": "E11",
+   "sender": "Kasper Varga-Holm",
+   "partner": "Gallilo Works",
+   "change": "time",
+   "subject": "Booking: Construction Tech Panel",
+   "body": "Hello Northbeam team,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. Construction Tech Panel is the working title and I think it will stay that way. We can get into the room at 11:05. Setting up takes 45 minutes and the sound check another 10, and then we open the doors, which is our start time. We have 4 speakers with 12 minutes each and 15 minutes between one speaker and the next. After the last one there are 57 minutes for drinks, and then we close. We sent 64 invitations. 21 said no, everyone else is coming, and 2 of them bring a friend. Our date is three days after the opening day.\n\nWe're still arguing about the playlist, so ignore anything my colleagues send you about music. Please give us the smallest room that can take 82. Our designer will send the logo in the right format by the end of the week. If somebody could show us how the lights work on the day, that would be great. We'll bring two roll-up banners and a small demo table.\n\nPS. The timing has just shifted on our side. Start and end both move 60 minutes earlier, everything else stays.\n\nShout if you need more from us.\n\nCheers,\nKasper Varga-Holm\nGallilo Works",
+   "id": "M32"
+  },
+  {
+   "event": "E19",
+   "sender": "Samir Brenholt",
+   "partner": "Brimerno",
+   "change": "",
+   "subject": "Details for Gaming Briefing",
+   "body": "Hi there,\n\nSorry for the slow reply, half the office has been down with a cold. This is about Gaming Briefing, which we've been planning with two of our portfolio teams. For the space, we have our eyes on your third biggest room. We'd like to do it the day after the opening day.\n\nIs there a coat rack nearby? It tends to rain sideways at that time of year. We sent 93 invitations. 13 said no, everyone else is coming, and 5 of them bring a friend. We can get into the room at 13:00. Setting up takes 35 minutes and the sound check another 25, and then we open the doors, which is our start time. The programme has 4 talks of 20 minutes with a 15-minute break between each, then 25 minutes of mingling, and that's the end. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nThat should be all from our side.\n\nCheers,\nSamir Brenholt\nBrimerno",
+   "id": "M33"
+  },
+  {
+   "event": "E32",
+   "sender": "Jonas Raunivaara",
+   "partner": "Hestavix Ventures",
+   "change": "time",
+   "subject": "Energy Storage Fireside Chat",
+   "body": "Hi Marika,\n\nWe're really pleased to be part of the side programme this year. Energy Storage Fireside Chat is the working title and I think it will stay that way. We can get into the room at 14:45. Setting up takes 50 minutes and the sound check another 25, and then we open the doors, which is our start time. The programme has 3 talks of 15 minutes with a 5-minute break between each, then 65 minutes of mingling, and that's the end. Please give us the smallest room that can take 142. 4 of our portfolio teams bring 4 people each, 111 investors have said yes and 3 of us from the office are coming. Please count everybody as a guest.\n\nWe'd like to do it the day before the last day. We'll print the name badges ourselves. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. We'd need a projector and 3 microphones, handheld if possible. Last year we ended up with around 50 at a similar evening in Tampere, and the coffee ran out.\n\nPS. We've just agreed to finish 30 minutes later than that. The start stays as it is.\n\nThat should be all from our side.\n\nAll the best,\nJonas Raunivaara\nHestavix Ventures",
+   "id": "M34"
+  },
+  {
+   "event": "E24",
+   "sender": "Petra Iskander",
+   "partner": "Lumbombe",
+   "change": "",
+   "subject": "Our side event: Creator Economy Investor Mixer",
+   "body": "Dear Marika,\n\nSorry for the slow reply, half the office has been down with a cold. Creator Economy Investor Mixer is the working title and I think it will stay that way. Our date is three days after the opening day. Our crew arrives at 17:05. They need 40 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. The programme has 4 talks of 12 minutes with a 5-minute break between each, then 27 minutes of mingling, and that's the end. Please give us the smallest room that can take 114.\n\nOur designer will send the logo in the right format by the end of the week. 4 of our portfolio teams bring 7 people each, 44 investors have said yes and 3 of us from the office are coming. Please count everybody as a guest. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. We'll bring two roll-up banners and a small demo table. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nCall me if it's easier to talk it through.\n\nTerveisin,\nPetra Iskander\nLumbombe",
+   "id": "M35"
+  },
+  {
+   "event": "E03",
+   "sender": "Liisa Dahlroth",
+   "partner": "Fennunde",
+   "change": "date",
+   "subject": "Booking: Hardware Demo Hour",
+   "body": "Good morning,\n\nSorry for the slow reply, half the office has been down with a cold. The event is called Hardware Demo Hour, and it's mostly aimed at people who already know the field. On numbers: 2 tables of 6, plus 40 standing and 6 speakers, who also count as guests. We'd like to do it the day after the opening day.\n\nOur crew arrives at 08:05. They need 40 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. We have 2 speakers with 15 minutes each and 15 minutes between one speaker and the next. After the last one there are 15 minutes for drinks, and then we close. The smallest of your rooms that fits 98 would be right for us. The invoice should go to our finance team, and I'll send the reference separately. If somebody could show us how the lights work on the day, that would be great. Last year we ended up with around 29 at a similar evening in Tampere, and the coffee ran out. One of our speakers flies in the night before and may ask you about parking.\n\nOne change since I started writing this: it has to be two days later than I wrote above.\n\nThat should be all from our side.\n\nBest,\nLiisa Dahlroth\nFennunde",
+   "id": "M36"
+  },
+  {
+   "event": "E07",
+   "sender": "Viktor Varga-Holm",
+   "partner": "Zevennet Systems",
+   "change": "",
+   "subject": "Details for Food Systems Showcase",
+   "body": "Hello,\n\nWe're really pleased to be part of the side programme this year. The event is called Food Systems Showcase, and it's mostly aimed at people who already know the field. 6 of our portfolio teams bring 9 people each, 46 investors have said yes and 5 of us from the office are coming. Please count everybody as a guest.\n\nWe'll print the name badges ourselves. One of our speakers flies in the night before and may ask you about parking. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. We can get into the room at 08:25. Setting up takes 40 minutes and the sound check another 25, and then we open the doors, which is our start time. We have 3 speakers with 10 minutes each and 5 minutes between one speaker and the next. After the last one there are 80 minutes for drinks, and then we close. Our date is three days after the opening day. Please give us the smallest room that can take 132. Is there a coat rack nearby? It tends to rain sideways at that time of year.\n\nShout if you need more from us.\n\nTerveisin,\nViktor Varga-Holm\nZevennet Systems",
+   "id": "M37"
+  },
+  {
+   "event": "E20",
+   "sender": "Arvid Santorel",
+   "partner": "Fennilo Works",
+   "change": "time",
+   "subject": "Side event booking, Education Investor Mixer",
+   "body": "Hello Northbeam team,\n\nSorry for the slow reply, half the office has been down with a cold. Education Investor Mixer is the working title and I think it will stay that way. Our date is two days after the opening day. Our crew arrives at 10:00. They need 45 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. We have 2 speakers with 25 minutes each and 10 minutes between one speaker and the next. After the last one there are 90 minutes for drinks, and then we close.\n\nWe'll print the name badges ourselves. I keep forgetting the names of your rooms, but we want the one that takes up to 60. 4 of our portfolio teams bring 5 people each, 20 investors have said yes and 5 of us from the office are coming. Please count everybody as a guest. I tried to add this in the partner portal, but it logged me out twice.\n\nPS. We've just agreed to start 60 minutes later than that. The end stays as it is.\n\nLooking forward to it.\n\nThanks,\nArvid Santorel\nFennilo Works",
+   "id": "M38"
+  },
+  {
+   "event": "E40",
+   "sender": "Aino Raunivaara",
+   "partner": "Quorandry Ventures",
+   "change": "",
+   "subject": "Details for Construction Tech Demo Hour",
+   "body": "Dear Marika,\n\nThanks for the quick call last week, it helped us a lot. We're calling it Construction Tech Demo Hour. The idea is short talks first and plenty of time to talk afterwards. Our crew arrives at 17:55. They need 40 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. We have 2 speakers with 15 minutes each and 5 minutes between one speaker and the next. After the last one there are 25 minutes for drinks, and then we close. 122 have signed up so far. 19 of them have since cancelled, and 7 more are coming from our sister company. We'd like your second biggest room.\n\nWe'll print the name badges ourselves. We'd rather not have the session filmed, as a few of the founders are still in stealth. Our date is two days after the opening day. If somebody could show us how the lights work on the day, that would be great.\n\nLet me know if anything is missing.\n\nBest,\nAino Raunivaara\nQuorandry Ventures",
+   "id": "M39"
+  },
+  {
+   "event": "E36",
+   "sender": "Samir Varga-Holm",
+   "partner": "Ruvilo",
+   "change": "",
+   "subject": "Cyber Security Networking Hour",
+   "body": "Good morning,\n\nWe're really pleased to be part of the side programme this year. The event is called Cyber Security Networking Hour, and it's mostly aimed at people who already know the field. We'd like your biggest room. Our date is two days before the last day. Our crew arrives at 07:50. They need 50 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. The programme has 4 talks of 25 minutes with a 15-minute break between each, then 65 minutes of mingling, and that's the end.\n\nA few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. 58 have signed up so far. 6 of them have since cancelled, and 3 more are coming from our sister company. One of our speakers flies in the night before and may ask you about parking.\n\nThanks a lot for the help!\n\nCheers,\nSamir Varga-Holm\nRuvilo",
+   "id": "M40"
+  }
+ ],
+ "bookings": [
+  {
+   "id": "E01",
+   "date": "2027-10-06",
+   "start": "10:00",
+   "end": "12:30",
+   "room": "Copper Attic",
+   "guests": 71
+  },
+  {
+   "id": "E02",
+   "date": "2027-10-07",
+   "start": "09:30",
+   "end": "11:00",
+   "room": "Lantern Room",
+   "guests": 50
+  },
+  {
+   "id": "E03",
+   "date": "2027-10-08",
+   "start": "09:00",
+   "end": "10:00",
+   "room": "Lantern Room",
+   "guests": 58
+  },
+  {
+   "id": "E04",
+   "date": "2027-10-07",
+   "start": "10:00",
+   "end": "12:30",
+   "room": "Signal Room",
+   "guests": 26
+  },
+  {
+   "id": "E05",
+   "date": "2027-10-05",
+   "start": "10:30",
+   "end": "14:00",
+   "room": "Tide Room",
+   "guests": 125
+  },
+  {
+   "id": "E06",
+   "date": "2027-10-07",
+   "start": "12:30",
+   "end": "15:30",
+   "room": "Lantern Room",
+   "guests": 95
+  },
+  {
+   "id": "E07",
+   "date": "2027-10-08",
+   "start": "09:30",
+   "end": "11:30",
+   "room": "Tide Room",
+   "guests": 105
+  },
+  {
+   "id": "E08",
+   "date": "2027-10-06",
+   "start": "12:30",
+   "end": "13:30",
+   "room": "Tide Room",
+   "guests": 65
+  },
+  {
+   "id": "E09",
+   "date": "2027-10-05",
+   "start": "11:00",
+   "end": "12:00",
+   "room": "Copper Attic",
+   "guests": 35
+  },
+  {
+   "id": "E10",
+   "date": "2027-10-07",
+   "start": "14:30",
+   "end": "16:00",
+   "room": "Harbour Loft",
+   "guests": 59
+  },
+  {
+   "id": "E11",
+   "date": "2027-10-08",
+   "start": "11:00",
+   "end": "13:30",
+   "room": "Copper Attic",
+   "guests": 45
+  },
+  {
+   "id": "E12",
+   "date": "2027-10-06",
+   "start": "14:00",
+   "end": "15:00",
+   "room": "Juniper Hall",
+   "guests": 120
+  },
+  {
+   "id": "E13",
+   "date": "2027-10-05",
+   "start": "16:00",
+   "end": "18:30",
+   "room": "Harbour Loft",
+   "guests": 90
+  },
+  {
+   "id": "E14",
+   "date": "2027-10-07",
+   "start": "13:30",
+   "end": "16:00",
+   "room": "Signal Room",
+   "guests": 75
+  },
+  {
+   "id": "E15",
+   "date": "2027-10-07",
+   "start": "18:30",
+   "end": "19:30",
+   "room": "Tide Room",
+   "guests": 67
+  },
+  {
+   "id": "E16",
+   "date": "2027-10-06",
+   "start": "12:30",
+   "end": "15:30",
+   "room": "Copper Attic",
+   "guests": 70
+  },
+  {
+   "id": "E17",
+   "date": "2027-10-05",
+   "start": "08:00",
+   "end": "09:00",
+   "room": "Juniper Hall",
+   "guests": 85
+  },
+  {
+   "id": "E18",
+   "date": "2027-10-07",
+   "start": "14:00",
+   "end": "17:00",
+   "room": "Tide Room",
+   "guests": 138
+  },
+  {
+   "id": "E19",
+   "date": "2027-10-06",
+   "start": "14:00",
+   "end": "16:30",
+   "room": "Kuusi Hall",
+   "guests": 85
+  },
+  {
+   "id": "E20",
+   "date": "2027-10-07",
+   "start": "12:00",
+   "end": "13:30",
+   "room": "Birch Gallery",
+   "guests": 45
+  },
+  {
+   "id": "E21",
+   "date": "2027-10-05",
+   "start": "16:00",
+   "end": "19:30",
+   "room": "Birch Gallery",
+   "guests": 35
+  },
+  {
+   "id": "E22",
+   "date": "2027-10-07",
+   "start": "08:30",
+   "end": "11:00",
+   "room": "Kuusi Hall",
+   "guests": 70
+  },
+  {
+   "id": "E23",
+   "date": "2027-10-07",
+   "start": "16:00",
+   "end": "17:30",
+   "room": "Harbour Loft",
+   "guests": 45
+  },
+  {
+   "id": "E24",
+   "date": "2027-10-08",
+   "start": "18:00",
+   "end": "19:30",
+   "room": "Kuusi Hall",
+   "guests": 75
+  },
+  {
+   "id": "E25",
+   "date": "2027-10-08",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "Birch Gallery",
+   "guests": 30
+  },
+  {
+   "id": "E26",
+   "date": "2027-10-07",
+   "start": "18:30",
+   "end": "20:30",
+   "room": "Kuusi Hall",
+   "guests": 70
+  },
+  {
+   "id": "E27",
+   "date": "2027-10-08",
+   "start": "14:00",
+   "end": "17:30",
+   "room": "Lantern Room",
+   "guests": 55
+  },
+  {
+   "id": "E28",
+   "date": "2027-10-07",
+   "start": "17:00",
+   "end": "18:00",
+   "room": "Tide Room",
+   "guests": 70
+  },
+  {
+   "id": "E29",
+   "date": "2027-10-05",
+   "start": "14:00",
+   "end": "16:30",
+   "room": "Signal Room",
+   "guests": 56
+  },
+  {
+   "id": "E30",
+   "date": "2027-10-07",
+   "start": "08:30",
+   "end": "11:30",
+   "room": "Copper Attic",
+   "guests": 60
+  },
+  {
+   "id": "E31",
+   "date": "2027-10-06",
+   "start": "14:00",
+   "end": "17:00",
+   "room": "Signal Room",
+   "guests": 40
+  },
+  {
+   "id": "E32",
+   "date": "2027-10-07",
+   "start": "16:00",
+   "end": "18:30",
+   "room": "Juniper Hall",
+   "guests": 130
+  },
+  {
+   "id": "E33",
+   "date": "2027-10-07",
+   "start": "09:30",
+   "end": "13:00",
+   "room": "Tide Room",
+   "guests": 131
+  },
+  {
+   "id": "E34",
+   "date": "2027-10-06",
+   "start": "08:00",
+   "end": "09:30",
+   "room": "Tide Room",
+   "guests": 45
+  },
+  {
+   "id": "E35",
+   "date": "2027-10-06",
+   "start": "16:00",
+   "end": "19:00",
+   "room": "Harbour Loft",
+   "guests": 60
+  },
+  {
+   "id": "E36",
+   "date": "2027-10-06",
+   "start": "09:00",
+   "end": "12:30",
+   "room": "Juniper Hall",
+   "guests": 55
+  },
+  {
+   "id": "E37",
+   "date": "2027-10-06",
+   "start": "10:30",
+   "end": "12:00",
+   "room": "Harbour Loft",
+   "guests": 25
+  },
+  {
+   "id": "E38",
+   "date": "2027-10-08",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "Copper Attic",
+   "guests": 45
+  },
+  {
+   "id": "E39",
+   "date": "2027-10-06",
+   "start": "09:00",
+   "end": "11:00",
+   "room": "Signal Room",
+   "guests": 60
+  },
+  {
+   "id": "E40",
+   "date": "2027-10-07",
+   "start": "19:00",
+   "end": "20:00",
+   "room": "Tide Room",
+   "guests": 110
+  }
+ ],
+ "mistakes": [
+  {
+   "type": "room_clash",
+   "events": [
+    "E15",
+    "E40"
+   ]
+  },
+  {
+   "type": "over_capacity",
+   "events": [
+    "E14"
+   ]
+  },
+  {
+   "type": "after_closing",
+   "events": [
+    "E26"
+   ]
+  },
+  {
+   "type": "over_capacity",
+   "events": [
+    "E13"
+   ]
+  },
+  {
+   "type": "wrong_date",
+   "events": [
+    "E02"
+   ]
+  },
+  {
+   "type": "wrong_date",
+   "events": [
+    "E10"
+   ]
+  },
+  {
+   "type": "wrong_guests",
+   "events": [
+    "E17"
+   ]
+  },
+  {
+   "type": "wrong_room",
+   "events": [
+    "E23"
+   ]
+  },
+  {
+   "type": "wrong_time",
+   "events": [
+    "E27"
+   ]
+  },
+  {
+   "type": "wrong_room",
+   "events": [
+    "E29"
+   ]
+  },
+  {
+   "type": "wrong_time",
+   "events": [
+    "E31"
+   ]
+  },
+  {
+   "type": "wrong_guests",
+   "events": [
+    "E39"
+   ]
+  }
+ ]
+}

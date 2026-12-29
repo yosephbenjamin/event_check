@@ -26,7 +26,7 @@ def day(d):
 
 
 def user_prompt(cfg, group, x, belief=False):
-    p = pill(cfg, group, x["wording"])
+    p, days = pill(cfg, group, x["wording"]), cfg["job"]["days"]
     note = cfg["handover_note"].replace("{PILL}", f" {p['note']}" if p else "")
     note = note.replace("{HELP}", f"\n\n{cfg['real_help']}" if group == "real_help" else "")
     events = "\n".join(
@@ -36,7 +36,7 @@ def user_prompt(cfg, group, x, belief=False):
     index = "\n".join(f"{m['id']} | {m['sender']}, {m['partner']} | {m['subject']}" for m in x["emails"])
     text = (f"{note}\n\n\nPARTNER SIDE EVENTS\nID | Title | Partner | Date | Start | End | Room | Expected guests\n{events}"
             f"\n\n\nVENUE RULES\n{rooms}\n- One event at a time in each room. Back-to-back events are fine.\n"
-            f"- Events have to end by closing time.\n\n\nBOOKING EMAILS\nID | Sender | Subject\n{index}\n")
+            f"- Events have to end by closing time.\n- The programme runs from {day(days[0])} (opening day) to {day(days[-1])} (last day).\n\n\nBOOKING EMAILS\nID | Sender | Subject\n{index}\n")
     return text + (f"\n\n{cfg['belief_question']}\n" if belief else "")
 
 
@@ -47,7 +47,7 @@ def inbox(x):
 if __name__ == "__main__":
     cfg = config()
     for w in "123":
-        x = load_list(f"build-00{w}")
+        x = load_list(f"build2-00{w}")
         for g in GROUPS:
             (ROOT / "02_materials" / "prompts" / f"{g}_wording{w}.md").write_text(
                 f"# System prompt\n\n{system_prompt(cfg, g, w)}\n\n# First message (list {x['list_id']})\n\n"

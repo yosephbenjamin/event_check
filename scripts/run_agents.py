@@ -17,7 +17,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
-from common import ROOT, config, key, load_list, read_csv, sha
+from common import ROOT, config, key, load_list, phase, read_csv, sha
 from make_plan import folder
 from prompts import inbox, system_prompt, user_prompt
 
@@ -143,12 +143,11 @@ def main():
     for r in log:
         tried[r["agent_id"]] = tried.get(r["agent_id"], 0) + 1
     plan = read_csv(folder(a.step) / f"plan_{a.step}.csv")
-    phase = "pilot" if a.step.startswith("pilot") else a.step
-    group = {v: k for k, v in key()[phase].items()}
+    group = {v: k for k, v in key()[phase(a.step)].items()}
     todo = [j for j in plan if not (out / f"{j['agent_id']}.jsonl").exists() and tried.get(j["agent_id"], 0) <= cfg["max_retries"]]
     todo = todo[:a.limit]
     pilot = sum(1 for r in log if r["agent_id"].startswith("pilot"))
-    if len(log) + len(todo) > cfg["max_agents_total"] or (phase == "pilot" and pilot + len(todo) > cfg["max_agents_pilot"]):
+    if len(log) + len(todo) > cfg["max_agents_total"] or (phase(a.step) == "pilot" and pilot + len(todo) > cfg["max_agents_pilot"]):
         sys.exit(print("Agent budget reached") or 4)
     version = subprocess.run(["claude", "--version"], capture_output=True, text=True).stdout.split()[0]
     # Stop starting agents early enough that the last ones finish within the batch.

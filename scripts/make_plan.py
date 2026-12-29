@@ -7,7 +7,7 @@ An existing plan is never overwritten.
 import random
 import sys
 
-from common import KEY, ROOT, config, key, write_csv
+from common import KEY, ROOT, config, key, phase, write_csv
 from prompts import GROUPS
 
 
@@ -19,8 +19,8 @@ def blocks(step, cfg):
     """[(list_id, [(kind, group), ...]), ...]"""
     r, m = f"p{cfg['pilot_round']}", cfg["main"]
     three = ["neutral", "placebo", "bad_pill"]
-    if step == "build":
-        return [(f"build-00{i + 1}", [("work", g)]) for i, g in enumerate(GROUPS[:4])]
+    if step.startswith("build"):
+        return [(f"{step}-00{i + 1}", [("work", g)]) for i, g in enumerate(GROUPS[:4])]
     if step.startswith("pilotA"):
         return [(x, [("work", "neutral")]) for x in ids(r, 1, 20)]
     if step.startswith("pilotC"):
@@ -47,8 +47,7 @@ if __name__ == "__main__":
     path = folder(step) / f"plan_{step}.csv"
     if path.exists():
         sys.exit(f"{path} exists already, nothing changed")
-    codes = key()[step.rstrip("0123456789").replace("pilotA", "pilot").replace("pilotC", "pilot")
-                  .replace("pilotD", "pilot").replace("pilotE", "pilot")]
+    codes = key()[phase(step)]
     rng, rows = random.Random(f"{cfg['seed']}/plan/{step}"), []
     todo = blocks(step, cfg)
     rng.shuffle(todo)

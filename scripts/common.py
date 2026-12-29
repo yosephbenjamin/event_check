@@ -21,6 +21,10 @@ def key():
     return json.loads(KEY.read_text(encoding="utf-8"))
 
 
+def phase(step):
+    return "pilot" if step.startswith("pilot") else "build" if step.startswith("build") else step
+
+
 def sha(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
