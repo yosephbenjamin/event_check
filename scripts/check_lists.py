@@ -21,8 +21,8 @@ def minutes(t):
 
 
 SETUP = re.compile(r"(?:into the room|crew arrives) at (\d\d:\d\d)\. (?:Setting up takes|They need) (\d+) minutes .*?(?:another|and) (\d+)[, ]")
-PROG = re.compile(r"(\d+) minutes (?:on stage|for each).*?: (.+?)\. .*?(\d+) minutes (?:of mingling|for drinks)")
-LISTS_ = re.compile(r"(?:Mine|From the web form|From our partner manager): (.+?)\.")
+PROG = re.compile(r"(\d+) minutes (?:on stage|for each team).*?First list: (.+?)\. Second list: (.+?)\. .*?(\d+) minutes (?:of mingling|for drinks)")
+LISTS_ = re.compile(r"(?:Mine|From the web form|From our partner manager|From the newsletter|From the community team): (.+?)\.")
 OUT = re.compile(r"These people have since cancelled: (.+?)\.")
 GONE = re.compile(r"Since then (.+?) have pulled out")
 RANK = {"biggest": 1, "second biggest": 2, "third biggest": 3, "fourth biggest": 4}
@@ -47,8 +47,9 @@ def from_email(body, rooms, days):
     if m := SETUP.search(body):
         k, a, b = m.groups()
         s = minutes(k) + int(a) + int(b)
-        each, teams, rest = PROG.search(body).groups()
-        left = set(teams.split(", ")) - set(re.split(", | and ", GONE.search(body)[1]))
+        each, one, two, rest = PROG.search(body).groups()
+        left = set(one.split(", ")) | set(two.split(", "))
+        left -= set(re.split(", | and ", GONE.search(body)[1]))
         e = s + int(each) * len(left) + int(rest)
     plain = TIME.findall(body)
     if plain:

@@ -75,10 +75,11 @@ DAYS_H = [["We'd like to do it on the opening day.", "Our date is the opening da
           ["We'd like to do it on the last day.", "Our date is three days after the opening day."]]
 PROG_IN = ["We can get into the room at {k}. Setting up takes {a} minutes and the sound check another {b}, and then we open the doors, which is our start time.",
            "Our crew arrives at {k}. They need {a} minutes for the furniture and {b} for the screens, and the event starts as soon as they're done."]
-PROG = ["Each startup gets {m} minutes on stage, changeover included, in this order: {items}. After the last one there are {r} minutes of mingling, and then we close.",
-        "The line-up, with {m} minutes for each team and no breaks: {items}. We finish with {r} minutes for drinks."]
-WHO = "Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. {lists} {out}"
-OWN = ["Mine: {items}.", "From the web form: {items}.", "From our partner manager: {items}."]
+PROG = ["Each startup gets {m} minutes on stage, changeover included. Two of us took applications, so some are on both lists, but each pitches once. First list: {one}. Second list: {two}. After the last one there are {r} minutes of mingling, and then we close.",
+        "The line-up has {m} minutes for each team and no breaks. It comes from two lists with some overlap, and nobody goes on twice. First list: {one}. Second list: {two}. We finish with {r} minutes for drinks."]
+WHO = "Five of us collected sign-ups, so some people are on more than one list, but each person is one guest. {lists} {out}"
+OWN = ["Mine: {items}.", "From the web form: {items}.", "From our partner manager: {items}.", "From the newsletter: {items}.",
+       "From the community team: {items}."]
 OUT = "These people have since cancelled: {items}. Everyone else is coming, and nobody new."
 GONE = " Since then {items} have pulled out of the line-up, so their slots fall away."
 GUEST_NAMES = """Aino Eero Liisa Teemu Noora Jonas Petra Samir Ingrid Mateo Hanna Oskar Leila Viktor Sofia Daniel Amara Kasper
@@ -119,23 +120,27 @@ def room_indirect(rng, room, rooms):
 
 def time_indirect(rng, start, end):
     a, b = rng.choice([20, 25, 30, 35, 40, 45, 50]), rng.choice([10, 15, 20, 25])
-    m = rng.choice([5, 5, 5, 10])
+    m = 5
     rest = rng.choice([r for r in range(15, 65, 5) if (end - start - r) % m == 0 and end - start - r >= 4 * m])
-    gone = rng.randrange(2, 5)
+    gone = rng.randrange(4, 9)
     teams = rng.sample([x + y for x in SYL_A for y in SYL_B], (end - start - rest) // m + gone)
     out = rng.sample(teams, gone)
+    both, half = rng.sample(teams, len(teams) * 2 // 5), len(teams) // 2
+    one, two = teams[:half] + [t for t in both if t in teams[half:]], teams[half:] + [t for t in both if t in teams[:half]]
+    rng.shuffle(one)
+    rng.shuffle(two)
     return (rng.choice(PROG_IN).format(k=hhmm(start - a - b), a=a, b=b) + " "
-            + rng.choice(PROG).format(m=m, items=", ".join(teams), r=rest)
+            + rng.choice(PROG).format(m=m, one=", ".join(one), two=", ".join(two), r=rest)
             + GONE.format(items=", ".join(out[:-1]) + " and " + out[-1]))
 
 
 def guests_indirect(rng, g, on_two_lists):
-    """Three overlapping sign-up lists and a list of cancellations. The guests are the people left."""
-    out = rng.randrange(3, 9)
+    """Five overlapping sign-up lists and a list of cancellations. The guests are the people left."""
+    out = rng.randrange(8, 20)
     people = rng.sample([f"{n} {c}" for n in GUEST_NAMES for c in "ABDEFGHJKLMNPRSTV"], g + out)
-    lists = [[], [], []]
+    lists = [[] for _ in OWN]
     for i, name in enumerate(people):
-        for k in rng.sample(range(3), 2 if i < on_two_lists * len(people) else 1):
+        for k in rng.sample(range(len(OWN)), rng.choice([2, 2, 3]) if i < on_two_lists * len(people) else 1):
             lists[k].append(name)
     for x in lists:
         rng.shuffle(x)

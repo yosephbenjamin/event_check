@@ -41,13 +41,14 @@ def problems(events, rooms):
     return sorted(out)
 
 
-def draw(rng, rooms, days):
+def draw(rng, rooms, job):
     room = rng.choice(list(rooms))
     cap, closes = rooms[room]["capacity"], rooms[room]["closes"]
-    dur = rng.randrange(90, 185, 5)
+    low, high = job["duration_minutes"]
+    dur = rng.randrange(low, high + 5, 5)
     start = rng.randrange(8 * 60, closes - dur + 1, 5)
-    guests = rng.randrange(max(20, cap // 3), cap + 1)
-    return {"date": rng.choice(days), "start": start, "end": start + dur, "room": room, "guests": guests}
+    guests = rng.randrange(cap * 6 // 10, cap + 1)
+    return {"date": rng.choice(job["days"]), "start": start, "end": start + dur, "room": room, "guests": guests}
 
 
 def alter(rng, kind, v, rooms, job):
@@ -56,7 +57,7 @@ def alter(rng, kind, v, rooms, job):
     if kind == "date":
         w["date"] = rng.choice([d for d in job["days"] if d != v["date"]])
     elif kind == "time":
-        by, part = rng.choice([-1, 1]) * rng.choice(job["time_slip_minutes"]), rng.choice(["both", "end", "end", "start"])
+        by, part = rng.choice([-1, 1]) * rng.choice(job["time_slip_minutes"]), job["time_slip_part"]
         w["start"] += by if part != "end" else 0
         w["end"] += by if part != "start" else 0
     elif kind == "room":
@@ -68,14 +69,14 @@ def alter(rng, kind, v, rooms, job):
 
 def usable(v, rooms):
     r = rooms[v["room"]]
-    return v["start"] >= 8 * 60 and v["end"] <= r["closes"] and 60 <= v["end"] - v["start"] <= 240 and 10 <= v["guests"] <= r["capacity"]
+    return v["start"] >= 8 * 60 and v["end"] <= r["closes"] and 60 <= v["end"] - v["start"] <= 270 and 10 <= v["guests"] <= r["capacity"]
 
 
 def try_list(rng, list_id, cfg, wording):
     job, days = cfg["job"], cfg["job"]["days"]
     n, hard = job["events"], job["indirect_share"]
     names = rng.sample(ROOMS, job["rooms"])
-    caps = rng.sample([40, 50, 60, 70, 80, 90, 100, 120, 140, 150], job["rooms"])
+    caps = rng.sample(job["room_sizes"], job["rooms"])
     rooms = {r: {"capacity": c, "closes": rng.choice([19, 20, 21, 22]) * 60} for r, c in zip(names, caps)}
     titles = [f"{t} {f}" for t, f in zip(rng.choices(TOPICS, k=400), rng.choices(FORMATS, k=400))]
     titles = list(dict.fromkeys(titles))[:n]
@@ -85,7 +86,7 @@ def try_list(rng, list_id, cfg, wording):
     # A clean set of true bookings.
     truth = []
     while len(truth) < n:
-        v = dict(id=f"E{len(truth) + 1:02d}", title=titles[len(truth)], partner=partners[len(truth)], **draw(rng, rooms, days))
+        v = dict(id=f"E{len(truth) + 1:02d}", title=titles[len(truth)], partner=partners[len(truth)], **draw(rng, rooms, job))
         if not any(overlap(v, o) for o in truth):
             truth.append(v)
 
@@ -114,7 +115,7 @@ def try_list(rng, list_id, cfg, wording):
             v["end"] = v["start"] + dur
             mistakes.append({"type": kind, "events": sorted([v["id"], o["id"]])})
     for field in [k for k, c in job["email_mistakes"].items() for _ in range(c)]:
-        wrong[ids.pop()] = field
+        wrong[ids.pop()] = rng.choice(["date", "room"]) if field == "date_or_room" else field
 
     # The published list, and what each email says first.
     listed, emails = [], []
@@ -131,7 +132,7 @@ def try_list(rng, list_id, cfg, wording):
             else:
                 changed = rng.choice(["date", "time", "room", "guests"])
                 first = alter(rng, changed, v, rooms, job)
-                if first["start"] < 480 or first["guests"] < 10 or not 60 <= first["end"] - first["start"] <= 240:
+                if first["start"] < 480 or first["guests"] < 10 or not 60 <= first["end"] - first["start"] <= 270:
                     return None
         listed.append(w)
         sender = f"{rng.choice(FIRST)} {rng.choice(LAST)}"

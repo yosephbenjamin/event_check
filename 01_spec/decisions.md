@@ -46,3 +46,15 @@ Newest at the bottom. All dates are UTC.
 15. **Check B, round 1: failed.** Every agent opened all emails. **Fix 1 of 2 for B:** 60 events and emails, as the brief says.
     Both fixes are made together, because both checks use the same 20 agents and any change means repeating A.
 16. **Time limit per agent raised from 300 to 450 seconds**, because harder emails take longer to work through.
+17. **The usage limit was reached again** at about 15:51, after 6 agents of check A round 2. The rest ran at 20:53 with a new lock.
+18. **Check A, round 2: failed.** 20 Neutral agents, average 96.8 (`03_pilot/check_A2.csv`). Only guest counts were missed (52 of
+    60 found) and a few events over capacity (24 of 29). **Fix 2 of 2 for A, the last one:**
+    - rooms for 120 to 300 people, and five overlapping sign-up lists with about 60% of people on more than one
+    - start-up line-ups made from two overlapping lists, and events of two to four hours
+    - guest mistakes of exactly 1 person, and time mistakes of exactly 5 minutes at the end
+    - the eight email mistakes are now 4 guest counts, 3 times and 1 date or room
+    An agent that finds everything except counts would score about 59, one that finds everything still scores 100.
+19. **Check B, round 2: failed.** Every agent opened all 60 emails. The longer emails are also the second and last fix for B,
+    because opening one now costs an agent more. If B fails again, it's recorded as a limit.
+20. **Time limit per agent raised to 900 seconds**, so that careful agents aren't cut off. A batch can then take longer than the 8
+    minutes in the brief. It runs in the background and each agent is still saved at once, so little can be lost.
