@@ -1,0 +1,16 @@
+# scripts
+Standard library Python only.
+
+| Script | Does |
+|---|---|
+| `make_lists.py`, `emails.py` | make lists, emails and planted mistakes |
+| `check_lists.py` | works out every booking from the email text and confirms the planted mistakes are the only ones |
+| `prompts.py` | builds the exact text for each group |
+| `make_plan.py` | random run order in blocks, with group codes |
+| `run_agents.py` | runs `claude -p`, up to 16 at once; can be restarted |
+| `score.py` | raw files to `runs.csv` and `mistakes.csv` |
+| `checks.py` | the pilot checks |
+| `stats.py`, `analyse.py` | the frozen analysis |
+| `tests.py` | tests of the scorer and the analysis on made-up data |
+| `show_run.py` | prints one raw run in readable form |
+| `save.sh` | updates the lock, looks for leaked addresses, commits and pushes |
