@@ -73,3 +73,5 @@ Newest at the bottom. All dates are UTC.
     half of them on more than one, 4 to 8 cancellations, line-ups from two lists, dates and rooms described instead of named. Guest
     mistakes are 1 person and time mistakes 5 minutes. The email mistakes are 4 guest counts, 3 times and 1 date or room. Much
     shorter than the stopped Sonnet round 3.
+27. **Time limit back up to 900 seconds.** Three of the five round 2 agents were still thinking at almost 300 seconds. Cutting off
+    the most careful agents would bias the score, so they were stopped and started again with the longer limit. The two finished agents are kept.
