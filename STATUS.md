@@ -1,9 +1,9 @@
 # Status
 
-**WAITING for the owner's OK on the new usage estimate.** Start no agents until it's given. Updated 2026-12-29.
+**Stage 2 (pilot, Haiku), running.** Usage approved by the owner for all remaining stages. Updated 2026-12-29.
 
-- Done: Haiku passed check A in the last difficulty round (average 65.7). The analysis is set up for the four tests.
-- Next, after the OK: `make_plan.py` and `run_agents.py` (with `--minutes 14`) for `pilotC6`, then `pilotD6`, then `pilotE6`, each followed by
-  `checks.py`. Then freeze, make lists `main` (60) and run `main`.
+- Now: check C (`pilotC6`, 15 Real help and 15 Neutral).
+- Next: `python3 scripts/run_agents.py pilotC6 --minutes 14` until finished, then `python3 scripts/checks.py C 6`. Then D and E the
+  same way, freeze, make lists `main` (60), run `main`. If C or D still fails after two fixes: STOPPED.
 - Limits so far: check B fails, because every agent opens every email.
 - Agents: `04_runs/attempts.csv` lists every start that ended.

@@ -85,3 +85,5 @@ Newest at the bottom. All dates are UTC.
 31. **Usage is far above the estimate the owner approved:** about 121,000 output tokens per agent instead of 10,500. Work pauses again
     until the owner approves the new total.
 32. **Analysis changed to the four tests of amendment 1** before any data from Placebo or Bad pill agents on this job.
+33. **The owner approved the new usage estimate** (about 250 full-job agents, 30 million output tokens) for all remaining stages, and asked for
+    the work to go on by itself after usage limits. An hourly check-in now wakes this session.
