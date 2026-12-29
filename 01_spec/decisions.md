@@ -80,3 +80,8 @@ Newest at the bottom. All dates are UTC.
 29. **Round 3 of 3, the last (`pilotA6`, lists `p6`).** Only the mix of mistakes changes: 7 guest counts and 1 date, time or room, instead of 4,
     3 and 1. The emails stay the same, because shorter ones could make every agent careful and bring the ceiling back. Expected
     average from round 2: about 66.
+30. **Haiku, difficulty round 3: passed.** 5 Neutral agents, average 65.7, scores 44 to 92 (`03_pilot/check_A6.csv`). With only 5 agents the 95%
+    interval is wide (48 to 83), so the true average may lie outside 45 to 75. Check B still fails (every email opened): a limit.
+31. **Usage is far above the estimate the owner approved:** about 121,000 output tokens per agent instead of 10,500. Work pauses again
+    until the owner approves the new total.
+32. **Analysis changed to the four tests of amendment 1** before any data from Placebo or Bad pill agents on this job.

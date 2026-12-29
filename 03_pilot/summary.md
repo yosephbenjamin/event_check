@@ -21,3 +21,5 @@ None of its agents finished.
 | Round | Job | Agents | Average score | Emails opened | Output tokens per agent |
 |---|---|---|---|---|---|
 | 4 (first of 3) | 40 events, short plain emails | 5 | 100.0 | 100% | 10,530 |
+| 5 (second of 3) | short overlapping sign-up lists, mistakes off by one | 5 | 76.9 | 100% | 70,984 |
+| 6 (last of 3) | same emails, 7 guest counts and 1 other mistake | 5 | 65.7, passed | 100% | 121,378 |

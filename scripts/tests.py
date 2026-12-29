@@ -36,14 +36,16 @@ def fake(effect, seed, lists=200):
         for g in ("neutral", "placebo", "bad_pill"):
             s = min(100, max(0, base + rng.gauss(0, 12) + (effect if g == "placebo" else 0)))
             rows.append({"group": g, "kind": "work", "list_id": str(i), "wording": str(i % 3 + 1), "score": s, "share_found": s,
-                         "false_alarms": 1, "emails_opened": 20, "output_tokens": 900, "double_checks": 2, "score_ids_only": s})
+                         "false_alarms": 1, "emails_opened": 20, "output_tokens": 90000 + 1000 * rng.gauss(0, 20) + 2000 * (effect if g == "placebo" else 0), "double_checks": 2, "score_ids_only": s})
     return rows
 
 
 none = analyse(fake(0, 5), CFG)["main_comparisons"]
 real = analyse(fake(6, 5), CFG)["main_comparisons"]
-assert all(r["reading"] == "evidence that any effect is small" for r in none), none
-assert all(r["reading"] == "effect" and 3 < r["difference"] < 9 for r in real), real
+assert len(none) == len(real) == 4, "two measures times two comparisons"
+assert all(r["reading"] == "evidence that any effect is small" for r in none if r["measure"] == "score"), none
+assert not any(r["reading"] == "effect" for r in none), none
+assert all(r["reading"] == "effect" and r["difference"] > 0 for r in real), real
 false = sum(any(r["p_holm"] < 0.05 for r in analyse(fake(0, 100 + s, 60), CFG)["main_comparisons"]) for s in range(20))
 assert false <= 4, f"{false} of 20 fake null studies came out significant"
 print(f"all tests passed ({false} of 20 fake studies without an effect came out significant)")

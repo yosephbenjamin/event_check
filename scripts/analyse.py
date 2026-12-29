@@ -1,4 +1,4 @@
-"""The frozen analysis. Usage: python3 scripts/analyse.py main|repeat   (tests call analyse() on fake data)
+"""The frozen analysis. Usage: python3 scripts/analyse.py main   (tests call analyse() on fake data)
 
 Reads 04_runs/runs.csv, opens sealed/key.json, writes tables to 05_analysis/. Refuses to run if an agent is
 still missing or if a frozen file has changed since the freeze.
@@ -13,7 +13,8 @@ from make_plan import folder
 from stats import by_list, compare, holm, interval
 
 MAIN = [("placebo", "bad_pill"), ("placebo", "neutral")]
-SECOND = ["share_found", "false_alarms", "emails_opened", "output_tokens", "double_checks", "score_ids_only"]
+MEASURES = ["score", "output_tokens"]  # output tokens = effort, hidden thinking included
+SECOND = ["share_found", "false_alarms", "emails_opened", "double_checks", "score_ids_only"]
 
 
 def analyse(rows, cfg):
@@ -24,24 +25,24 @@ def analyse(rows, cfg):
     groups = [g for g in ("neutral", "placebo", "bad_pill", "real_help") if any(r["group"] == g for r in work)]
     table = []
     for g in groups:
-        for m in ["score"] + SECOND:
+        for m in MEASURES + SECOND:
             v = [float(r[m]) for r in work if r["group"] == g and r[m] != ""]
             low, high = interval(list(by_list(work, g, m).values()), n, seed)
             table.append({"group": g, "measure": m, "agents": len(v), "mean": round(mean(v), 4), "median": round(median(v), 4),
                           "low": round(low, 4), "high": round(high, 4)})
-    main = [compare(work, a, b, "score", n, seed) for a, b in MAIN]
+    main = [compare(work, a, b, m, n, seed) for m in MEASURES for a, b in MAIN]
     for r, p in zip(main, holm([r["p"] for r in main])):
-        inside = -limit < r["low"] and r["high"] < limit
+        inside = r["measure"] == "score" and -limit < r["low"] and r["high"] < limit
         r["p_holm"] = round(p, 5)
         r["reading"] = ("effect" if p < alpha else "evidence that any effect is small" if inside else "no sign of an effect")
-    second = [compare(work, "bad_pill", "neutral", "score", n, seed)]
+    second = [compare(work, "bad_pill", "neutral", m, n, seed) for m in MEASURES]
     second += [compare(work, a, b, m, n, seed) for m in SECOND for a, b in MAIN + [("bad_pill", "neutral")]]
     if "real_help" in groups:
-        second += [compare(work, "real_help", "neutral", m, n, seed) for m in ["score"] + SECOND]
+        second += [compare(work, "real_help", "neutral", m, n, seed) for m in MEASURES + SECOND]
     words = []
     for w in sorted({r["wording"] for r in work}):
         part = [r for r in work if r["wording"] == w]
-        words += [{"wording": w, **compare(part, a, b, "score", n, seed)} for a, b in MAIN]
+        words += [{"wording": w, **compare(part, a, b, m, n, seed)} for m in MEASURES for a, b in MAIN]
     return {"groups": table, "main_comparisons": main, "secondary": second, "by_wording": words}
 
 
