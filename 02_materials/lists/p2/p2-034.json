@@ -1,0 +1,1740 @@
+{
+ "list_id": "p2-034",
+ "wording": "1",
+ "rooms": {
+  "Skylight Room": {
+   "capacity": 90,
+   "closes": "21:00"
+  },
+  "Tide Room": {
+   "capacity": 60,
+   "closes": "21:00"
+  },
+  "Signal Room": {
+   "capacity": 140,
+   "closes": "20:00"
+  },
+  "Birch Gallery": {
+   "capacity": 80,
+   "closes": "20:00"
+  },
+  "Kuusi Hall": {
+   "capacity": 40,
+   "closes": "20:00"
+  },
+  "Granite Studio": {
+   "capacity": 150,
+   "closes": "19:00"
+  },
+  "Harbour Loft": {
+   "capacity": 50,
+   "closes": "21:00"
+  },
+  "Lantern Room": {
+   "capacity": 100,
+   "closes": "21:00"
+  }
+ },
+ "events": [
+  {
+   "id": "E01",
+   "title": "Robotics Office Hours",
+   "partner": "Hestovar Works",
+   "date": "2027-10-08",
+   "start": "09:55",
+   "end": "11:30",
+   "room": "Harbour Loft",
+   "guests": 37
+  },
+  {
+   "id": "E02",
+   "title": "Food Systems Panel",
+   "partner": "Dovettiq Group",
+   "date": "2027-10-07",
+   "start": "19:20",
+   "end": "21:00",
+   "room": "Skylight Room",
+   "guests": 75
+  },
+  {
+   "id": "E03",
+   "title": "Language AI Investor Mixer",
+   "partner": "Mirkilo Systems",
+   "date": "2027-10-08",
+   "start": "11:40",
+   "end": "13:50",
+   "room": "Kuusi Hall",
+   "guests": 29
+  },
+  {
+   "id": "E04",
+   "title": "Fintech Panel",
+   "partner": "Wendulta",
+   "date": "2027-10-07",
+   "start": "14:50",
+   "end": "16:20",
+   "room": "Kuusi Hall",
+   "guests": 40
+  },
+  {
+   "id": "E05",
+   "title": "Language AI Pitch Session",
+   "partner": "Ruvandry Group",
+   "date": "2027-10-08",
+   "start": "13:35",
+   "end": "15:25",
+   "room": "Skylight Room",
+   "guests": 73
+  },
+  {
+   "id": "E06",
+   "title": "Construction Tech Fireside Chat",
+   "partner": "Tarnunde Systems",
+   "date": "2027-10-06",
+   "start": "14:35",
+   "end": "16:10",
+   "room": "Tide Room",
+   "guests": 19
+  },
+  {
+   "id": "E07",
+   "title": "Mobility Networking Hour",
+   "partner": "Lumbovar Systems",
+   "date": "2027-10-07",
+   "start": "18:45",
+   "end": "21:00",
+   "room": "Tide Room",
+   "guests": 48
+  },
+  {
+   "id": "E08",
+   "title": "Health Data Workshop",
+   "partner": "Lumbandry Works",
+   "date": "2027-10-07",
+   "start": "10:15",
+   "end": "13:05",
+   "room": "Kuusi Hall",
+   "guests": 39
+  },
+  {
+   "id": "E09",
+   "title": "Open Source Panel",
+   "partner": "Lumbunde Works",
+   "date": "2027-10-05",
+   "start": "16:55",
+   "end": "19:30",
+   "room": "Kuusi Hall",
+   "guests": 30
+  },
+  {
+   "id": "E10",
+   "title": "Mobility Pitch Session",
+   "partner": "Oskettiq Ventures",
+   "date": "2027-10-08",
+   "start": "13:30",
+   "end": "15:20",
+   "room": "Signal Room",
+   "guests": 120
+  },
+  {
+   "id": "E11",
+   "title": "Open Source Office Hours",
+   "partner": "Velombe",
+   "date": "2027-10-05",
+   "start": "14:45",
+   "end": "16:30",
+   "room": "Kuusi Hall",
+   "guests": 54
+  },
+  {
+   "id": "E12",
+   "title": "Construction Tech Roundtable",
+   "partner": "Dovilo Oy",
+   "date": "2027-10-07",
+   "start": "13:50",
+   "end": "15:30",
+   "room": "Granite Studio",
+   "guests": 117
+  },
+  {
+   "id": "E13",
+   "title": "Ocean Tech Demo Hour",
+   "partner": "Pellorra Collective",
+   "date": "2027-10-08",
+   "start": "16:15",
+   "end": "19:10",
+   "room": "Signal Room",
+   "guests": 64
+  },
+  {
+   "id": "E14",
+   "title": "Mobility Investor Mixer",
+   "partner": "Yrsyndle Works",
+   "date": "2027-10-08",
+   "start": "18:35",
+   "end": "21:20",
+   "room": "Tide Room",
+   "guests": 40
+  },
+  {
+   "id": "E15",
+   "title": "Open Source Networking Hour",
+   "partner": "Nuxavix Partners",
+   "date": "2027-10-08",
+   "start": "09:45",
+   "end": "12:15",
+   "room": "Tide Room",
+   "guests": 31
+  },
+  {
+   "id": "E16",
+   "title": "Food Systems Roundtable",
+   "partner": "Dovunde Oy",
+   "date": "2027-10-07",
+   "start": "12:30",
+   "end": "14:30",
+   "room": "Harbour Loft",
+   "guests": 31
+  },
+  {
+   "id": "E17",
+   "title": "Robotics Fireside Chat",
+   "partner": "Lumbettiq Collective",
+   "date": "2027-10-05",
+   "start": "10:40",
+   "end": "12:35",
+   "room": "Tide Room",
+   "guests": 35
+  },
+  {
+   "id": "E18",
+   "title": "Education Showcase",
+   "partner": "Dovisk Labs",
+   "date": "2027-10-07",
+   "start": "10:35",
+   "end": "12:25",
+   "room": "Tide Room",
+   "guests": 48
+  },
+  {
+   "id": "E19",
+   "title": "Food Systems Founder Meetup",
+   "partner": "Oskennet Works",
+   "date": "2027-10-06",
+   "start": "08:20",
+   "end": "09:50",
+   "room": "Harbour Loft",
+   "guests": 48
+  },
+  {
+   "id": "E20",
+   "title": "Construction Tech Networking Hour",
+   "partner": "Nuxilo Ventures",
+   "date": "2027-10-07",
+   "start": "10:10",
+   "end": "13:00",
+   "room": "Granite Studio",
+   "guests": 124
+  },
+  {
+   "id": "E21",
+   "title": "Creator Economy Fireside Chat",
+   "partner": "Koivunde Group",
+   "date": "2027-10-06",
+   "start": "17:30",
+   "end": "19:25",
+   "room": "Harbour Loft",
+   "guests": 44
+  },
+  {
+   "id": "E22",
+   "title": "Food Systems Workshop",
+   "partner": "Ruvettiq",
+   "date": "2027-10-05",
+   "start": "10:00",
+   "end": "13:00",
+   "room": "Kuusi Hall",
+   "guests": 40
+  },
+  {
+   "id": "E23",
+   "title": "Education Briefing",
+   "partner": "Jarnerno Labs",
+   "date": "2027-10-05",
+   "start": "10:30",
+   "end": "12:00",
+   "room": "Kuusi Hall",
+   "guests": 35
+  },
+  {
+   "id": "E24",
+   "title": "Ocean Tech Fireside Chat",
+   "partner": "Tarnavix Systems",
+   "date": "2027-10-07",
+   "start": "10:00",
+   "end": "13:00",
+   "room": "Signal Room",
+   "guests": 126
+  },
+  {
+   "id": "E25",
+   "title": "Food Systems Fireside Chat",
+   "partner": "Skelisk Collective",
+   "date": "2027-10-06",
+   "start": "08:35",
+   "end": "10:30",
+   "room": "Granite Studio",
+   "guests": 54
+  },
+  {
+   "id": "E26",
+   "title": "Climate Tech Pitch Session",
+   "partner": "Doverno Oy",
+   "date": "2027-10-06",
+   "start": "16:50",
+   "end": "18:45",
+   "room": "Signal Room",
+   "guests": 47
+  },
+  {
+   "id": "E27",
+   "title": "Deep Tech Pitch Session",
+   "partner": "Mirkombe Ventures",
+   "date": "2027-10-07",
+   "start": "12:45",
+   "end": "15:10",
+   "room": "Skylight Room",
+   "guests": 59
+  },
+  {
+   "id": "E28",
+   "title": "Gaming Office Hours",
+   "partner": "Fennyndle Works",
+   "date": "2027-10-05",
+   "start": "12:55",
+   "end": "15:25",
+   "room": "Birch Gallery",
+   "guests": 76
+  },
+  {
+   "id": "E29",
+   "title": "Climate Tech Briefing",
+   "partner": "Velettiq Group",
+   "date": "2027-10-07",
+   "start": "09:30",
+   "end": "11:25",
+   "room": "Lantern Room",
+   "guests": 61
+  },
+  {
+   "id": "E30",
+   "title": "Ocean Tech Showcase",
+   "partner": "Mirkandry Works",
+   "date": "2027-10-05",
+   "start": "13:20",
+   "end": "14:55",
+   "room": "Tide Room",
+   "guests": 49
+  },
+  {
+   "id": "E31",
+   "title": "Open Source Briefing",
+   "partner": "Velisk Ventures",
+   "date": "2027-10-06",
+   "start": "11:45",
+   "end": "14:05",
+   "room": "Signal Room",
+   "guests": 46
+  },
+  {
+   "id": "E32",
+   "title": "Food Systems Showcase",
+   "partner": "Ruvovar Collective",
+   "date": "2027-10-07",
+   "start": "14:15",
+   "end": "16:40",
+   "room": "Kuusi Hall",
+   "guests": 27
+  },
+  {
+   "id": "E33",
+   "title": "Gaming Workshop",
+   "partner": "Skelombe Labs",
+   "date": "2027-10-06",
+   "start": "11:05",
+   "end": "13:25",
+   "room": "Granite Studio",
+   "guests": 92
+  },
+  {
+   "id": "E34",
+   "title": "Cyber Security Workshop",
+   "partner": "Mirkulta",
+   "date": "2027-10-08",
+   "start": "13:05",
+   "end": "15:40",
+   "room": "Birch Gallery",
+   "guests": 47
+  },
+  {
+   "id": "E35",
+   "title": "Open Source Fireside Chat",
+   "partner": "Zevavix Oy",
+   "date": "2027-10-05",
+   "start": "14:20",
+   "end": "16:20",
+   "room": "Granite Studio",
+   "guests": 69
+  },
+  {
+   "id": "E36",
+   "title": "Legal Tech Fireside Chat",
+   "partner": "Koivulta",
+   "date": "2027-10-05",
+   "start": "15:05",
+   "end": "18:05",
+   "room": "Lantern Room",
+   "guests": 44
+  },
+  {
+   "id": "E37",
+   "title": "Legal Tech Showcase",
+   "partner": "Lumbennet Labs",
+   "date": "2027-10-08",
+   "start": "16:10",
+   "end": "19:10",
+   "room": "Kuusi Hall",
+   "guests": 23
+  },
+  {
+   "id": "E38",
+   "title": "Hardware Founder Meetup",
+   "partner": "Yrsagra Systems",
+   "date": "2027-10-05",
+   "start": "17:15",
+   "end": "19:10",
+   "room": "Harbour Loft",
+   "guests": 26
+  },
+  {
+   "id": "E39",
+   "title": "Language AI Showcase",
+   "partner": "Quoryndle",
+   "date": "2027-10-06",
+   "start": "14:55",
+   "end": "17:00",
+   "room": "Kuusi Hall",
+   "guests": 33
+  },
+  {
+   "id": "E40",
+   "title": "Construction Tech Workshop",
+   "partner": "Yrsavix Oy",
+   "date": "2027-10-05",
+   "start": "09:15",
+   "end": "11:15",
+   "room": "Harbour Loft",
+   "guests": 20
+  },
+  {
+   "id": "E41",
+   "title": "Education Roundtable",
+   "partner": "Fennovar Collective",
+   "date": "2027-10-05",
+   "start": "11:20",
+   "end": "13:50",
+   "room": "Harbour Loft",
+   "guests": 34
+  },
+  {
+   "id": "E42",
+   "title": "Health Data Fireside Chat",
+   "partner": "Velunde Partners",
+   "date": "2027-10-08",
+   "start": "08:10",
+   "end": "10:35",
+   "room": "Birch Gallery",
+   "guests": 39
+  },
+  {
+   "id": "E43",
+   "title": "Fintech Investor Mixer",
+   "partner": "Mirkisk Group",
+   "date": "2027-10-08",
+   "start": "16:55",
+   "end": "19:15",
+   "room": "Skylight Room",
+   "guests": 77
+  },
+  {
+   "id": "E44",
+   "title": "Gaming Pitch Session",
+   "partner": "Jarnennet Ventures",
+   "date": "2027-10-06",
+   "start": "10:00",
+   "end": "12:30",
+   "room": "Lantern Room",
+   "guests": 39
+  },
+  {
+   "id": "E45",
+   "title": "Climate Tech Fireside Chat",
+   "partner": "Brimandry Labs",
+   "date": "2027-10-06",
+   "start": "09:35",
+   "end": "11:45",
+   "room": "Signal Room",
+   "guests": 135
+  },
+  {
+   "id": "E46",
+   "title": "Creator Economy Panel",
+   "partner": "Brimennet Works",
+   "date": "2027-10-06",
+   "start": "15:55",
+   "end": "17:40",
+   "room": "Lantern Room",
+   "guests": 54
+  },
+  {
+   "id": "E47",
+   "title": "Open Source Demo Hour",
+   "partner": "Gallombe Partners",
+   "date": "2027-10-07",
+   "start": "15:40",
+   "end": "18:20",
+   "room": "Tide Room",
+   "guests": 32
+  },
+  {
+   "id": "E48",
+   "title": "Robotics Showcase",
+   "partner": "Koivagra",
+   "date": "2027-10-07",
+   "start": "16:15",
+   "end": "18:15",
+   "room": "Signal Room",
+   "guests": 93
+  },
+  {
+   "id": "E49",
+   "title": "Deep Tech Founder Meetup",
+   "partner": "Oskilo Labs",
+   "date": "2027-10-07",
+   "start": "15:30",
+   "end": "17:25",
+   "room": "Birch Gallery",
+   "guests": 78
+  },
+  {
+   "id": "E50",
+   "title": "Ocean Tech Pitch Session",
+   "partner": "Gallulta Works",
+   "date": "2027-10-06",
+   "start": "14:25",
+   "end": "16:55",
+   "room": "Birch Gallery",
+   "guests": 38
+  },
+  {
+   "id": "E51",
+   "title": "Climate Tech Founder Meetup",
+   "partner": "Hestorra Systems",
+   "date": "2027-10-05",
+   "start": "16:50",
+   "end": "18:50",
+   "room": "Granite Studio",
+   "guests": 113
+  },
+  {
+   "id": "E52",
+   "title": "Hardware Networking Hour",
+   "partner": "Oskovar Collective",
+   "date": "2027-10-07",
+   "start": "18:20",
+   "end": "20:40",
+   "room": "Harbour Loft",
+   "guests": 41
+  },
+  {
+   "id": "E53",
+   "title": "Legal Tech Workshop",
+   "partner": "Fennunde Systems",
+   "date": "2027-10-08",
+   "start": "08:30",
+   "end": "10:05",
+   "room": "Kuusi Hall",
+   "guests": 28
+  },
+  {
+   "id": "E54",
+   "title": "Education Workshop",
+   "partner": "Wendandry",
+   "date": "2027-10-08",
+   "start": "14:35",
+   "end": "16:50",
+   "room": "Lantern Room",
+   "guests": 88
+  },
+  {
+   "id": "E55",
+   "title": "Robotics Investor Mixer",
+   "partner": "Hestisk Oy",
+   "date": "2027-10-05",
+   "start": "09:05",
+   "end": "11:00",
+   "room": "Lantern Room",
+   "guests": 41
+  },
+  {
+   "id": "E56",
+   "title": "Construction Tech Panel",
+   "partner": "Gallettiq Oy",
+   "date": "2027-10-05",
+   "start": "17:55",
+   "end": "20:50",
+   "room": "Tide Room",
+   "guests": 56
+  },
+  {
+   "id": "E57",
+   "title": "Robotics Pitch Session",
+   "partner": "Koivennet Collective",
+   "date": "2027-10-08",
+   "start": "11:45",
+   "end": "13:25",
+   "room": "Granite Studio",
+   "guests": 86
+  },
+  {
+   "id": "E58",
+   "title": "Creator Economy Investor Mixer",
+   "partner": "Pellavix Systems",
+   "date": "2027-10-06",
+   "start": "17:00",
+   "end": "19:30",
+   "room": "Tide Room",
+   "guests": 50
+  },
+  {
+   "id": "E59",
+   "title": "Ocean Tech Investor Mixer",
+   "partner": "Zevunde",
+   "date": "2027-10-06",
+   "start": "16:10",
+   "end": "19:10",
+   "room": "Skylight Room",
+   "guests": 84
+  },
+  {
+   "id": "E60",
+   "title": "Hardware Panel",
+   "partner": "Zevyndle",
+   "date": "2027-10-08",
+   "start": "10:15",
+   "end": "12:55",
+   "room": "Skylight Room",
+   "guests": 34
+  }
+ ],
+ "emails": [
+  {
+   "event": "E03",
+   "sender": "Petra Brenholt",
+   "partner": "Mirkilo Systems",
+   "change": "date",
+   "subject": "Booking: Language AI Investor Mixer",
+   "body": "Hi Marika,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. The event is called Language AI Investor Mixer, and it's mostly aimed at people who already know the field. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Daniel E, Samir L, Freja F, Omar V, Chloe J, Aino D, Aino B, Oskar N, Olivia G, Noora J, Noah D, Priya V, Ville E, Magnus S, Lukas J, Carmen L, Hugo V, Ethan E. From the web form: Freja F, Andrei T, Maria L, Magnus S, Mina F, Yusuf J, Hugo V, Noah D, Hugo A, Fatima R, Daniel E, Mateo T. From our partner manager: Teemu E, Outi E, Lucia T, Aino D, Ethan K, Karim S, Rafael H, Hugo G, Amara L, Ethan E, Fatima R, Carmen L, Chloe J, Chen M, Jonas M, Maria L, Samir L, Omar V. These people have since cancelled: Karim S, Aino D, Noora J, Samir L, Magnus S, Daniel E. Everyone else is coming, and nobody new.\n\nWe can get into the room at 10:40. Setting up takes 50 minutes and the sound check another 10, and then we open the doors, which is our start time. Each startup gets 5 minutes on stage, changeover included, in this order: Velagra, Ruvunde, Koivunde, Tarnandry, Wendilo, Tarnavix, Jarnisk, Velulta, Gallavix, Tarnombe, Nuxyndle, Mirkerno, Gallombe, Ruvorra, Brimunde, Ruvisk, Lumbagra, Gallerno. After the last one there are 50 minutes of mingling, and then we close. Since then Brimunde and Lumbagra have pulled out of the line-up, so their slots fall away. Our date is the opening day. For the space, we'd like the room with a limit of 40. Our own crew of 2 will come a bit earlier to set things up, and they don't need chairs. We'd rather not have the session filmed, as a few of the founders are still in stealth. I tried to add this in the partner portal, but it logged me out twice. We're still arguing about the playlist, so ignore anything my colleagues send you about music.\n\nOne change since I started writing this: it has to be three days later than I wrote above.\n\nShout if you need more from us.\n\nCheers,\nPetra Brenholt\nMirkilo Systems",
+   "id": "M01"
+  },
+  {
+   "event": "E21",
+   "sender": "Kasper Brenholt",
+   "partner": "Koivunde Group",
+   "change": "",
+   "subject": "Creator Economy Fireside Chat at Northbeam",
+   "body": "Hello,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. This is about Creator Economy Fireside Chat, which we've been planning with two of our portfolio teams. Our date is two days before the last day.\n\nWe'll print the name badges ourselves. We can get into the room at 16:30. Setting up takes 45 minutes and the sound check another 15, and then we open the doors, which is our start time. Each startup gets 5 minutes on stage, changeover included, in this order: Mirkyndle, Gallovar, Oskulta, Lumbagra, Yrsennet, Jarnavix, Zevunde, Lumbettiq, Tarnorra, Dovennet, Jarnennet, Doverno, Dovandry, Jarnorra, Quoravix, Gallisk, Gallavix, Lumbennet, Yrsyndle, Gallilo. After the last one there are 25 minutes of mingling, and then we close. Since then Lumbennet and Mirkyndle have pulled out of the line-up, so their slots fall away. I keep forgetting the names of your rooms, but we want the one that takes up to 50. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Sofia V, Rafael T, Amara T, Janne R, Olivia B, Leila J, Lukas P, Outi A, Clara L, Janne L, Lukas F, Yusuf F, Emilia N, Julia B, Liam F, Tobias K, Eero T, Olivia K, Magnus G, Tobias S, Noah T, Andrei F, Ethan M, Magnus R, Naomi T. From the web form: Tobias S, Pekka A, Outi A, Liam T, Mateo F, Fatima M, Leila J, Hugo H, Clara L, Olivia P, Liam J, Amara T, Janne R, Eero K, Mateo J, Yusuf H, Chen N, Nadia V, Magnus G, Jonas F, Ethan M, Rafael T, Tobias N, Zofia R, Amara D. From our partner manager: Mateo F, Liisa A, Liam J, Olivia B, Arvid V, Viktor L, Liam F, Julia B, Arvid B, Kofi G, Outi V, Tobias K, Andrei F, Tobias N, Yusuf F, Andrei K, Elena H, Teemu P, Leila S. These people have since cancelled: Magnus R, Amara D, Naomi T, Lukas F, Jonas F, Arvid B, Rafael T. Everyone else is coming, and nobody new. We'll bring two roll-up banners and a small demo table. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nCall me if it's easier to talk it through.\n\nTerveisin,\nKasper Brenholt\nKoivunde Group",
+   "id": "M02"
+  },
+  {
+   "event": "E09",
+   "sender": "Eero Brenholt",
+   "partner": "Lumbunde Works",
+   "change": "",
+   "subject": "Open Source Panel at Northbeam",
+   "body": "Hi Marika,\n\nSorry for the slow reply, half the office has been down with a cold. We're calling it Open Source Panel. The idea is short talks first and plenty of time to talk afterwards. Our date is the opening day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Mina D, Janne G, Noah A, Priya D, Irina G, Pavel L, Kofi V, Naomi S, Zofia L, Amara V, Clara R, Diego F, Sofia J, Clara H. From the web form: Zofia L, Diego B, Amara B, Leila N, Kofi V, Nadia H, Samir H, Aino E, Fatima M, Liisa D, Priya D, Clara D, Daniel B, Diego F, Omar K, Grace T, Ville H, Riikka M. From our partner manager: Naomi G, Viktor S, Hanna K, Omar K, Riikka D, Naomi S, Liisa D, Nadia M, Nadia H, Amara V, Pavel L, Ville H, Grace K, Irina G. These people have since cancelled: Nadia M, Fatima M, Samir H, Ville H. Everyone else is coming, and nobody new.\n\nWe'd rather not have the session filmed, as a few of the founders are still in stealth. Our crew arrives at 15:40. They need 50 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Ruvombe, Hestorra, Mirkilo, Yrsombe, Gallettiq, Mirkyndle, Skelandry, Velandry, Dovandry, Velisk, Pellisk, Brimagra, Mirkulta, Skelulta, Nuxerno, Nuxyndle, Zevorra, Oskulta, Skelettiq, Oskovar, Zevombe, Skelunde, Ruvunde. We finish with 55 minutes for drinks. Since then Mirkilo, Hestorra and Brimagra have pulled out of the line-up, so their slots fall away. I keep forgetting the names of your rooms, but we want the one that takes up to 40. I tried to add this in the partner portal, but it logged me out twice. Is there a coat rack nearby? It tends to rain sideways at that time of year. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself.\n\nThat should be all from our side.\n\nThanks,\nEero Brenholt\nLumbunde Works",
+   "id": "M03"
+  },
+  {
+   "event": "E19",
+   "sender": "Daniel Nyfeldt",
+   "partner": "Oskennet Works",
+   "change": "time",
+   "subject": "Food Systems Founder Meetup",
+   "body": "Hei Marika,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. This is about Food Systems Founder Meetup, which we've been planning with two of our portfolio teams. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Oskar V, Priya F, Aino E, Freja A, Magnus H, Hanna D, Chen D, Arvid T, Emilia F, Marek K, Nadia B, Oskar A, Hugo P, Karim J, Irina V, Riikka J, Noah P, Jonas F, Teemu D, Nadia N, Aino A, Riikka G. From the web form: Sofia N, Rasmus R, Hanna J, Arvid T, Jonas N, Karim M, Hanna D, Nadia N, Tobias V, Mateo F, Nadia B, Mina L, Ville M, Andrei F, Jonas H, Oskar V, Ethan G, Pavel F, Karim J, Nils B, Aino E. From our partner manager: Hugo R, Riikka J, Ville M, Zofia N, Ethan G, Rasmus R, Carmen V, Rafael K, Ingrid D, Arvid G, Pavel J, Jonas L, Karim M, Arvid H, Lukas R, Noah P, Pavel F, Tobias P, Yusuf B, Aino A, Hanna S, Oskar A, Ville B, Hugo P, Priya F, Jonas F, Rasmus D, Mina T, Yusuf H, Elena R. These people have since cancelled: Mina L, Sofia N, Zofia N, Rasmus D, Jonas F, Tobias V. Everyone else is coming, and nobody new.\n\nOur own crew of 3 will come a bit earlier to set things up, and they don't need chairs. Our date is two days before the last day. Please give us the smallest room that can take 50. Our crew arrives at 07:20. They need 45 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Jarnovar, Nuxennet, Wendisk, Wendunde, Yrsulta, Hestombe, Skelorra. We finish with 60 minutes for drinks. Since then Skelorra, Wendisk and Yrsulta have pulled out of the line-up, so their slots fall away. We'll bring two roll-up banners and a small demo table. The invoice should go to our finance team, and I'll send the reference separately. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nPS. We've just agreed to start 10 minutes earlier than that. The end stays as it is.\n\nCall me if it's easier to talk it through.\n\nThanks,\nDaniel Nyfeldt\nOskennet Works",
+   "id": "M04"
+  },
+  {
+   "event": "E28",
+   "sender": "Kasper Dahlroth",
+   "partner": "Fennyndle Works",
+   "change": "",
+   "subject": "Side event booking, Gaming Office Hours",
+   "body": "Dear Marika,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. This is about Gaming Office Hours, which we've been planning with two of our portfolio teams. For the space, we'd like the room with a limit of 80.\n\nOur own crew of 5 will come a bit earlier to set things up, and they don't need chairs. Our date is the opening day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Nils D, Ingrid K, Hanna F, Carmen D, Rafael J, Hugo H, Ville M, Rafael N, Hanna T, Arvid T, Daniel B, Kasper F, Jonas G, Zofia S, Lucia B, Zofia V, Rafael A, Liisa V, Elena P, Aino S, Noah V, Marek E, Outi R, Yasmin D, Irina P, Karim M, Kofi D, Maria E, Hanna H, Noora F, Ethan L, Nadia R, Elena H, Irina B. From the web form: Rafael A, Irina R, Freja K, Viktor A, Fatima B, Lukas N, Teemu K, Hugo A, Hugo G, Nadia V, Carmen D, Teemu S, Arvid F, Samir E, Carmen R, Sofia L, Grace E, Zofia S, Aino B, Maria P, Olivia N, Ville M, Daniel B, Noah T, Kasper B, Leila A, Carmen B, Kofi P, Elena H, Carmen L, Olivia K, Zofia M, Maria G, Pavel S, Teemu E, Kasper F, Noah V, Kasper A, Maria A, Pavel B, Chen E, Rasmus D. From our partner manager: Zofia K, Yasmin H, Noah T, Samir D, Yusuf J, Ethan L, Lucia B, Pavel K, Arvid T, Sofia L, Samir E, Julia S, Irina R, Janne H, Arvid F, Irina D, Fatima D, Marek N, Petra M, Outi R, Hugo A, Olivia K, Irina B, Maria A, Zofia M, Fatima B, Liisa V, Rafael J, Hanna F, Janne K, Chen E, Magnus P, Hugo G, Elena P, Mina G. These people have since cancelled: Ingrid K, Fatima B, Aino B, Pavel K, Arvid F, Maria A. Everyone else is coming, and nobody new. Our crew arrives at 12:15. They need 30 minutes for the furniture and 10 for the screens, and the event starts as soon as they're done. Each startup gets 5 minutes on stage, changeover included, in this order: Ruvavix, Pellisk, Lumbavix, Dovettiq, Brimagra, Jarnilo, Mirkisk, Tarnettiq, Wendombe, Nuxagra, Velombe, Dovennet, Nuxandry, Velisk, Skelulta, Fennunde, Jarnandry, Hestulta, Fennagra, Lumbennet, Fennandry, Hestennet, Koivovar, Velettiq, Brimulta, Wendulta, Dovovar, Brimyndle, Gallombe, Brimovar. After the last one there are 20 minutes of mingling, and then we close. Since then Nuxandry, Velisk, Tarnettiq and Nuxagra have pulled out of the line-up, so their slots fall away. I tried to add this in the partner portal, but it logged me out twice. If somebody could show us how the lights work on the day, that would be great. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself.\n\nLet me know if anything is missing.\n\nBest,\nKasper Dahlroth\nFennyndle Works",
+   "id": "M05"
+  },
+  {
+   "event": "E04",
+   "sender": "Sofia Meskanen",
+   "partner": "Wendulta",
+   "change": "time",
+   "subject": "Details for Fintech Panel",
+   "body": "Hei Marika,\n\nAs promised, here is everything for our side event in one place. This is about Fintech Panel, which we've been planning with two of our portfolio teams. I keep forgetting the names of your rooms, but we want the one that takes up to 40. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Emilia V, Noah D, Carmen P, Grace K, Rasmus K, Pavel P, Carmen H, Carmen L, Chen T, Rasmus B, Samir S, Samir H, Irina F, Hanna P, Hugo G, Nadia L, Ingrid S, Marta S, Diego E, Maria V, Priya L, Olivia E, Astrid M. From the web form: Leila M, Carmen P, Priya E, Freja R, Lucia M, Ingrid S, Grace K, Daniel P, Emilia D, Liisa H, Yusuf V, Ville M, Pavel P, Chen T, Mateo S, Carmen T, Carmen H, Hanna P. From our partner manager: Nadia L, Amara G, Lucia M, Rafael V, Carmen L, Maria V, Mina G, Noah P, Emilia E, Zofia J, Sofia D, Maria A, Noah D, Omar B, Samir S, Samir H, Rasmus K, Pekka G, Marta S, Petra S, Hugo G, Aino E, Naomi V, Teemu L. These people have since cancelled: Zofia J, Olivia E, Priya E, Daniel P, Rasmus B, Sofia D, Irina F, Aino E. Everyone else is coming, and nobody new. We can get into the room at 13:55. Setting up takes 50 minutes and the sound check another 15, and then we open the doors, which is our start time. Each startup gets 10 minutes on stage, changeover included, in this order: Jarnisk, Zevunde, Lumbilo, Quorisk, Jarnombe, Brimagra, Skelerno, Dovovar, Skelennet, Gallyndle. After the last one there are 20 minutes of mingling, and then we close. Since then Skelerno, Skelennet, Gallyndle and Brimagra have pulled out of the line-up, so their slots fall away.\n\nWe'd like to do it the day before the last day. I tried to add this in the partner portal, but it logged me out twice. Our designer will send the logo in the right format by the end of the week.\n\nPS. We've just agreed to start 10 minutes earlier than that. The end stays as it is.\n\nLet me know if anything is missing.\n\nThanks,\nSofia Meskanen\nWendulta",
+   "id": "M06"
+  },
+  {
+   "event": "E14",
+   "sender": "Mina Wrenfield",
+   "partner": "Yrsyndle Works",
+   "change": "",
+   "subject": "Booking: Mobility Investor Mixer",
+   "body": "Good morning,\n\nThanks for the quick call last week, it helped us a lot. Mobility Investor Mixer is the working title and I think it will stay that way. For the space, we'd like the room with a limit of 60.\n\nOur date is three days after the opening day. Our crew arrives at 17:40. They need 40 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. Each startup gets 5 minutes on stage, changeover included, in this order: Jarnunde, Dovulta, Oskennet, Koivovar, Zevyndle, Wendettiq, Mirkyndle, Nuxagra, Velorra, Hestorra, Nuxyndle, Lumbulta, Hestunde, Wendisk, Mirkennet, Brimavix, Brimombe, Dovavix, Nuxennet, Gallunde, Quoravix, Ruvisk, Mirkettiq, Skelorra, Koivavix, Lumbandry, Zevulta, Koivulta. After the last one there are 35 minutes of mingling, and then we close. Since then Mirkettiq and Mirkennet have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Liam H, Fatima N, Freja V, Omar B, Emilia N, Petra R, Pavel K, Naomi D, Nils F, Rafael L, Omar E, Noah A, Pavel H, Zofia A, Tobias V, Lucia S, Mina P, Ingrid P, Mateo J, Petra G, Clara N, Andrei S. From the web form: Samir S, Clara N, Andrei L, Kofi R, Viktor F, Samir H, Ethan F, Emilia N, Rafael N, Clara J, Chloe F, Liisa T, Naomi R, Viktor N, Astrid N, Amara H, Noah A, Karim K, Mateo J, Aino S. From our partner manager: Fatima N, Priya V, Pavel K, Zofia A, Samir H, Viktor F, Leila R, Viktor N, Noah D, Sofia M, Marek S, Andrei L, Nils F, Lucia S, Andrei S, Janne B, Rasmus D, Liam L, Lucia B, Petra R, Pavel H, Kofi R, Ingrid R. These people have since cancelled: Andrei L, Petra G, Sofia M, Tobias V, Rafael N, Mateo J, Lucia B, Rafael L. Everyone else is coming, and nobody new. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. If somebody could show us how the lights work on the day, that would be great.\n\nCall me if it's easier to talk it through.\n\nTerveisin,\nMina Wrenfield\nYrsyndle Works",
+   "id": "M07"
+  },
+  {
+   "event": "E38",
+   "sender": "Viktor Costrini",
+   "partner": "Yrsagra Systems",
+   "change": "",
+   "subject": "Booking: Hardware Founder Meetup",
+   "body": "Hi there,\n\nAs promised, here is everything for our side event in one place. We're calling it Hardware Founder Meetup. The idea is short talks first and plenty of time to talk afterwards. We'd like to do it on the opening day. For the space, we'd like the room with a limit of 50. We can get into the room at 16:05. Setting up takes 45 minutes and the sound check another 25, and then we open the doors, which is our start time. Each startup gets 5 minutes on stage, changeover included, in this order: Fennisk, Ruvombe, Yrsyndle, Wendisk, Ruvagra, Lumbulta, Nuxavix, Fennulta, Gallavix, Wendennet, Pellunde, Brimulta, Oskunde, Brimagra, Tarnilo, Oskulta, Tarnorra, Yrsisk, Hestennet, Ruvovar, Wendovar, Gallennet, Skelilo, Ruvorra. After the last one there are 15 minutes of mingling, and then we close. Since then Ruvagra, Pellunde, Ruvorra and Nuxavix have pulled out of the line-up, so their slots fall away.\n\nIs there a coat rack nearby? It tends to rain sideways at that time of year. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Leila T, Lucia R, Irina P, Lucia V, Arvid N, Elena P, Tobias S, Priya G, Priya M, Mateo G, Ville L, Freja F, Riikka B, Hanna S, Eero N, Magnus H, Chloe E. From the web form: Aino F, Eero N, Petra K, Lucia R, Arvid N, Nadia S, Lucia N, Amara F, Naomi A, Elena P, Pekka A, Chloe T, Nadia H, Priya M. From our partner manager: Petra K, Irina P, Leila A, Nils J, Ville L, Oskar J, Pekka A, Freja F, Petra N, Nadia S, Yusuf R, Chloe V, Priya G. These people have since cancelled: Leila T, Mateo G, Chloe T, Eero N, Lucia N, Petra N. Everyone else is coming, and nobody new. Our designer will send the logo in the right format by the end of the week.\n\nShout if you need more from us.\n\nBest,\nViktor Costrini\nYrsagra Systems",
+   "id": "M08"
+  },
+  {
+   "event": "E20",
+   "sender": "Rasmus Raunivaara",
+   "partner": "Nuxilo Ventures",
+   "change": "",
+   "subject": "Construction Tech Networking Hour at Northbeam",
+   "body": "Hello Northbeam team,\n\nHope the preparations are going well and that you're getting some sleep. The event is called Construction Tech Networking Hour, and it's mostly aimed at people who already know the field. Our crew arrives at 09:05. They need 40 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Hestunde, Dovettiq, Nuxulta, Brimilo, Zevyndle, Ruvennet, Skelerno, Ruvagra, Jarnilo, Brimulta, Ruvunde, Lumbennet, Hestorra, Hestandry, Skelennet, Pellisk, Tarnagra, Jarnavix, Tarnandry, Fennettiq, Skelovar, Velennet, Quorilo, Gallettiq, Nuxerno, Quorandry. We finish with 50 minutes for drinks. Since then Pellisk and Jarnilo have pulled out of the line-up, so their slots fall away. Our date is two days after the opening day. For the space, we have our eyes on your biggest room.\n\nOur own crew of 5 will come a bit earlier to set things up, and they don't need chairs. I tried to add this in the partner portal, but it logged me out twice. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Elena N, Kasper T, Noah J, Oskar D, Mina M, Pekka A, Astrid M, Karim N, Noora S, Olivia D, Ethan G, Emilia E, Elena P, Lukas G, Teemu E, Zofia D, Viktor T, Astrid P, Yasmin E, Pekka V, Elena M, Elena R, Hugo S, Petra K, Jonas A, Andrei B, Arvid L, Fatima R, Teemu L, Eero B, Leila T, Maria P, Karim D, Nadia A, Yusuf F, Diego D, Magnus T, Marek J, Aino B, Nils D, Lucia H, Lukas M, Kofi P, Mateo D, Ethan V, Teemu A, Marta N, Mina G, Ingrid H, Yusuf S, Pekka K, Noora F, Nils N, Eero K, Fatima D, Chloe T, Janne G, Liam A. From the web form: Lucia K, Sofia E, Magnus D, Clara T, Pekka A, Yasmin K, Yasmin D, Fatima R, Clara N, Yusuf J, Noah J, Karim D, Elena R, Arvid L, Leila K, Diego D, Clara L, Yusuf S, Ingrid J, Olivia D, Lukas T, Hugo J, Lucia G, Lucia H, Lucia D, Maria S, Julia G, Chloe F, Chen H, Julia A, Riikka B, Lukas V, Marta N, Emilia E, Astrid P, Yusuf E, Janne G, Pavel F, Chloe S, Magnus P, Mina G, Kasper E, Ville L, Teemu A, Kasper M, Kofi B, Astrid A, Nadia A, Amara B, Leila P, Noora S, Daniel J, Yusuf K, Ingrid K, Eero R, Oskar T, Clara V, Ville A, Diego S, Nils N, Kofi P, Ethan J, Riikka J, Zofia D, Samir B, Leila T, Liam A. From our partner manager: Janne H, Olivia L, Outi D, Kasper E, Noora F, Andrei B, Clara H, Chen E, Amara B, Yusuf A, Leila D, Yusuf J, Clara N, Kasper T, Chloe S, Kofi G, Maria S, Hugo J, Arvid P, Teemu L, Lukas G, Liam V, Hugo S, Janne J, Andrei D, Oskar D, Chloe T, Yusuf E, Ingrid N, Carmen P, Yasmin L, Jonas B, Diego H, Freja S, Ethan J, Julia A, Ingrid K, Yasmin M, Nils S, Julia V, Daniel L, Noora T, Lukas T, Arvid B, Sofia A, Julia G, Yasmin K. These people have since cancelled: Magnus P, Fatima R, Petra K. Everyone else is coming, and nobody new. We're still arguing about the playlist, so ignore anything my colleagues send you about music.\n\nLooking forward to it.\n\nKind regards,\nRasmus Raunivaara\nNuxilo Ventures",
+   "id": "M09"
+  },
+  {
+   "event": "E31",
+   "sender": "Daniel Torvald",
+   "partner": "Velisk Ventures",
+   "change": "",
+   "subject": "Our side event: Open Source Briefing",
+   "body": "Hi Marika,\n\nThanks for the quick call last week, it helped us a lot. Our event is Open Source Briefing, and we'd like to keep the mood relaxed. For the space, we'd like the room with a limit of 140. We can get into the room at 11:05. Setting up takes 30 minutes and the sound check another 10, and then we open the doors, which is our start time. Each startup gets 5 minutes on stage, changeover included, in this order: Doverno, Yrsulta, Quoragra, Wendombe, Hestombe, Jarnandry, Zevandry, Hestagra, Mirkennet, Skelavix, Dovunde, Oskunde, Wendunde, Oskyndle, Skelettiq, Lumbilo, Pellisk, Gallavix, Pellilo, Jarnombe, Velovar, Brimilo, Velerno, Oskandry, Mirkilo, Jarnyndle, Jarnorra, Oskerno, Nuxombe. After the last one there are 15 minutes of mingling, and then we close. Since then Doverno, Hestagra, Velerno and Zevandry have pulled out of the line-up, so their slots fall away.\n\nI tried to add this in the partner portal, but it logged me out twice. We'll bring two roll-up banners and a small demo table. Our date is two days before the last day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Hugo K, Teemu L, Oskar V, Teemu F, Nils B, Chen S, Arvid E, Kofi B, Marek T, Hugo P, Naomi H, Oskar D, Kofi P, Pekka H, Daniel P, Liisa D, Aino S, Emilia D, Noora N, Marek V, Nils R, Outi J, Samir N. From the web form: Elena R, Freja M, Chen S, Nils B, Zofia M, Elena K, Irina P, Grace D, Omar P, Clara N, Chloe V, Noora N, Nils R, Oskar D, Riikka F, Magnus R, Pekka H, Kofi F, Kofi H, Karim J, Noora K, Pavel K, Ethan B, Liisa D. From our partner manager: Emilia D, Irina P, Ville V, Marek J, Arvid E, Marek V, Liisa T, Karim J, Noora E, Priya V, Daniel P, Fatima D, Rasmus A, Omar P, Zofia M, Clara J, Hugo K, Olivia G, Samir N, Liam L, Ethan B, Karim A, Chloe V, Aino V. These people have since cancelled: Outi J, Kofi B, Grace D, Liam L, Ville V, Noora E. Everyone else is coming, and nobody new. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself.\n\nCall me if it's easier to talk it through.\n\nTerveisin,\nDaniel Torvald\nVelisk Ventures",
+   "id": "M10"
+  },
+  {
+   "event": "E37",
+   "sender": "Oskar Dahlroth",
+   "partner": "Lumbennet Labs",
+   "change": "",
+   "subject": "Our side event: Legal Tech Showcase",
+   "body": "Hei Marika,\n\nThanks for the quick call last week, it helped us a lot. Our event is Legal Tech Showcase, and we'd like to keep the mood relaxed. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Chloe F, Clara D, Riikka A, Noora G, Liisa V, Irina S, Diego N, Ville V, Freja H, Carmen F, Omar E, Carmen A, Samir G, Teemu R, Hugo S, Leila E, Fatima H. From the web form: Teemu P, Rasmus L, Mina A, Chloe F, Liisa V, Riikka A, Daniel P, Zofia P, Hanna F, Noah A, Fatima F, Leila E, Freja H. From our partner manager: Irina S, Outi S, Omar E, Ville V, Noora G, Liisa A, Teemu R, Naomi P, Ethan J, Samir G, Janne V, Sofia J. These people have since cancelled: Rasmus L, Omar E, Sofia J, Riikka A, Fatima H, Hugo S, Leila E, Liisa V. Everyone else is coming, and nobody new.\n\nWe'll print the name badges ourselves. If somebody could show us how the lights work on the day, that would be great. I keep forgetting the names of your rooms, but we want the one that takes up to 40. Our date is three days after the opening day. We can get into the room at 15:25. Setting up takes 35 minutes and the sound check another 10, and then we open the doors, which is our start time. The line-up, with 5 minutes for each team and no breaks: Zevovar, Oskulta, Ruvombe, Fennavix, Skelyndle, Oskunde, Lumbulta, Quoryndle, Brimyndle, Pellisk, Fennagra, Koivunde, Lumbettiq, Nuxilo, Tarnerno, Yrsyndle, Zevulta, Hestyndle, Zevettiq, Quorilo, Mirkagra, Oskandry, Skelisk, Oskovar, Hestunde, Jarnettiq, Mirkyndle, Jarnavix, Skelennet, Wendandry, Velerno. We finish with 45 minutes for drinks. Since then Oskulta, Jarnettiq, Hestunde and Ruvombe have pulled out of the line-up, so their slots fall away. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself.\n\nShout if you need more from us.\n\nKind regards,\nOskar Dahlroth\nLumbennet Labs",
+   "id": "M11"
+  },
+  {
+   "event": "E30",
+   "sender": "Rasmus Brenholt",
+   "partner": "Mirkandry Works",
+   "change": "date",
+   "subject": "Our side event: Ocean Tech Showcase",
+   "body": "Hi there,\n\nI finally got an answer from everyone on our side, so here we go. Ocean Tech Showcase is the working title and I think it will stay that way. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Liam F, Oskar M, Chloe T, Olivia D, Clara A, Yasmin A, Chen R, Petra B, Emilia R, Yasmin K, Noora B, Janne M, Teemu E, Chloe J, Teemu P, Ville S, Omar F, Noora E, Outi L, Magnus P, Lucia G, Pavel J, Nadia N, Freja A. From the web form: Jonas G, Chloe J, Kasper S, Eero D, Zofia A, Elena J, Jonas L, Magnus P, Oskar S, Oskar M, Outi D, Nadia B, Yusuf J, Lucia A, Outi L, Yasmin A, Kasper G, Elena F, Teemu P, Elena L, Elena V, Marek R, Nadia N, Aino R, Arvid H, Elena P, Petra L, Teemu R, Chen J, Chen R. From our partner manager: Liam F, Yasmin K, Lucia L, Clara A, Chen T, Omar F, Naomi N, Jonas L, Freja A, Hugo T, Nadia B, Leila B, Kasper D, Ville S, Chloe T, Zofia G, Kasper S, Diego N, Arvid H, Elena V, Lukas F. These people have since cancelled: Teemu P, Aino R, Yasmin A, Lucia G, Marek R, Pavel J. Everyone else is coming, and nobody new. We can get into the room at 12:30. Setting up takes 30 minutes and the sound check another 20, and then we open the doors, which is our start time. The line-up, with 5 minutes for each team and no breaks: Gallagra, Velunde, Hestettiq, Oskombe, Zevisk, Wendovar, Yrsandry, Oskyndle, Dovovar, Brimettiq, Fennovar, Koivombe, Wendulta, Fennunde, Oskerno. We finish with 40 minutes for drinks. Since then Velunde, Oskerno, Fennunde and Yrsandry have pulled out of the line-up, so their slots fall away.\n\nWe'd like to do it on the last day. Please give us the smallest room that can take 58. We're still arguing about the playlist, so ignore anything my colleagues send you about music. One of our speakers flies in the night before and may ask you about parking. If somebody could show us how the lights work on the day, that would be great. We'll bring two roll-up banners and a small demo table.\n\nOne change since I started writing this: it has to be three days earlier than I wrote above.\n\nShout if you need more from us.\n\nThanks,\nRasmus Brenholt\nMirkandry Works",
+   "id": "M12"
+  },
+  {
+   "event": "E11",
+   "sender": "Julia Santorel",
+   "partner": "Velombe",
+   "change": "date",
+   "subject": "Booking: Open Source Office Hours",
+   "body": "Hei Marika,\n\nWe're really pleased to be part of the side programme this year. Our event is Open Source Office Hours, and we'd like to keep the mood relaxed. We'd like to do it the day after the opening day. Our crew arrives at 13:45. They need 40 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. Each startup gets 10 minutes on stage, changeover included, in this order: Wendisk, Ruvyndle, Velagra, Jarnennet, Wendavix, Koivavix, Wendorra, Zevunde, Fennulta, Koivettiq, Tarnerno. After the last one there are 15 minutes of mingling, and then we close. Since then Zevunde and Wendisk have pulled out of the line-up, so their slots fall away.\n\nThree of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Chloe M, Ethan M, Kofi V, Daniel L, Sofia B, Viktor S, Amara M, Daniel A, Zofia P, Pekka P, Julia R, Yusuf S, Arvid M, Lukas M, Clara B, Aino F, Rasmus M, Arvid G, Rasmus D, Aino A, Karim J, Ingrid D, Liam B, Teemu L, Riikka R, Noora N, Yasmin K, Outi H. From the web form: Fatima F, Pekka P, Ethan M, Yusuf S, Irina E, Naomi T, Daniel N, Ingrid D, Diego P, Yasmin D, Clara E, Oskar N, Nils M, Irina G, Lucia K, Yusuf F, Daniel A, Arvid G, Daniel H, Riikka R, Liam B, Nadia J, Diego T, Clara G, Noah K, Ingrid P. From our partner manager: Lucia K, Noah K, Julia H, Arvid M, Oskar N, Diego T, Yasmin D, Rafael E, Amara M, Omar A, Noora N, Liisa J, Viktor T, Naomi P, Noora A, Kasper T, Liisa N, Olivia P, Kofi V, Daniel H, Karim J, Irina E, Magnus R. These people have since cancelled: Olivia P, Julia R, Oskar N. Everyone else is coming, and nobody new. I keep forgetting the names of your rooms, but we want the one that takes up to 40. Our designer will send the logo in the right format by the end of the week. We'll print the name badges ourselves. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nOne change since I started writing this: it has to be one day earlier than I wrote above.\n\nLooking forward to it.\n\nKind regards,\nJulia Santorel\nVelombe",
+   "id": "M13"
+  },
+  {
+   "event": "E10",
+   "sender": "Rasmus Pellonmaa",
+   "partner": "Oskettiq Ventures",
+   "change": "",
+   "subject": "Details for Mobility Pitch Session",
+   "body": "Hello,\n\nWe're really pleased to be part of the side programme this year. Mobility Pitch Session is the working title and I think it will stay that way. We'd like to do it on the last day.\n\nFor the space, we'd like the room with a limit of 140. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Chen A, Mateo H, Priya T, Diego E, Samir V, Kofi T, Olivia R, Kasper D, Pekka P, Oskar G, Magnus S, Oskar M, Ville M, Ville R, Clara F, Zofia K, Lukas F, Fatima K, Nadia A, Sofia F, Daniel S, Liisa H, Ingrid E, Carmen H, Nils D, Emilia R, Freja K, Ville B, Oskar A, Zofia S, Ville F, Tobias T, Andrei K, Rasmus L, Liisa N, Carmen S, Sofia D, Noora M, Ethan P, Eero L, Petra T, Carmen F, Petra S, Omar H, Hugo H, Viktor G, Kasper V, Diego G, Diego S, Nadia B, Olivia K, Yasmin K, Mateo V, Yusuf D, Fatima D, Grace B, Diego R, Rasmus P, Samir A, Kofi S, Eero K, Julia T, Yasmin E. From the web form: Julia N, Eero H, Omar V, Petra M, Lukas S, Pekka M, Janne E, Clara G, Viktor L, Emilia R, Hanna M, Riikka B, Olivia N, Priya L, Ville F, Chloe S, Kofi S, Maria V, Tobias P, Rasmus L, Leila E, Kofi P, Noora M, Maria H, Liisa N, Julia L, Naomi B, Magnus S, Kofi T, Mina D, Kofi K, Tobias G, Tobias B, Elena B, Hugo E, Viktor G, Olivia M, Hugo L, Omar S, Noora L, Lucia B, Chloe K, Aino A. From our partner manager: Tobias P, Noora L, Hugo E, Kofi N, Noah P, Kasper V, Leila D, Yusuf D, Rafael S, Omar V, Petra T, Yasmin R, Samir R, Mateo H, Omar H, Ethan P, Eero K, Tobias G, Yasmin E, Diego S, Chen A, Pekka M, Ville S, Elena B, Hugo L, Freja D, Clara F, Hanna M, Eero T, Marek F, Naomi L, Tobias K, Lucia B, Diego E, Elena K, Lukas F, Pekka P, Pavel J, Marta R, Daniel S, Irina V, Lukas R, Noora D, Petra S, Chen L, Oskar A, Lukas N, Maria H, Samir A, Liam P, Janne L, Teemu R, Ethan N, Sofia F, Eero L, Grace B, Maria T, Lukas B, Olivia M, Julia L, Nadia B, Magnus D. These people have since cancelled: Olivia N, Yasmin R, Yusuf D, Emilia R. Everyone else is coming, and nobody new. Our crew arrives at 12:35. They need 30 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Jarnombe, Oskisk, Pellandry, Tarnettiq, Skelulta, Jarnyndle, Zeverno, Velorra, Nuxerno, Wendunde, Yrsulta, Mirkerno, Brimombe, Gallulta, Hestunde, Lumbandry, Brimovar. We finish with 45 minutes for drinks. Since then Velorra, Oskisk, Brimovar and Hestunde have pulled out of the line-up, so their slots fall away. The invoice should go to our finance team, and I'll send the reference separately. Last year we ended up with around 80 at a similar evening in Tampere, and the coffee ran out.\n\nLet me know if anything is missing.\n\nCheers,\nRasmus Pellonmaa\nOskettiq Ventures",
+   "id": "M14"
+  },
+  {
+   "event": "E41",
+   "sender": "Jonas Raunivaara",
+   "partner": "Fennovar Collective",
+   "change": "",
+   "subject": "Education Roundtable",
+   "body": "Hello,\n\nI finally got an answer from everyone on our side, so here we go. This is about Education Roundtable, which we've been planning with two of our portfolio teams. Our crew arrives at 10:15. They need 50 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. Each startup gets 5 minutes on stage, changeover included, in this order: Tarnettiq, Fennunde, Jarnerno, Brimorra, Oskisk, Nuxisk, Wendulta, Ruvisk, Ruvennet, Jarnovar, Fennombe, Zevulta, Wendyndle, Jarnennet, Pellilo, Skelavix, Wenderno, Ruvilo, Fennagra, Brimombe, Jarnavix, Fennavix, Koivilo, Nuxovar. After the last one there are 45 minutes of mingling, and then we close. Since then Ruvisk, Oskisk and Fennagra have pulled out of the line-up, so their slots fall away. We'd like to do it on the opening day.\n\nThe invoice should go to our finance team, and I'll send the reference separately. We'll print the name badges ourselves. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Arvid H, Karim S, Pavel F, Oskar N, Elena A, Ingrid K, Carmen F, Yusuf A, Diego J, Liisa M, Mina A, Rafael D, Priya B, Petra P, Tobias T, Mina L, Lucia B, Lucia S. From the web form: Janne R, Pavel M, Arvid K, Karim K, Ingrid K, Liisa M, Tobias A, Outi P, Janne T, Mina A, Zofia J, Teemu L, Noah K, Fatima F, Emilia S, Elena A. From our partner manager: Fatima S, Karim J, Karim S, Hugo T, Lucia S, Priya B, Emilia M, Emilia S, Pavel F, Tobias H, Diego J, Arvid H, Noah G, Kasper J, Yasmin B, Petra P, Liam A, Pavel M, Rafael D, Mateo J. These people have since cancelled: Lucia S, Fatima S, Ingrid K, Arvid K, Janne T, Hugo T. Everyone else is coming, and nobody new. Please give us the smallest room that can take 48. If somebody could show us how the lights work on the day, that would be great. One of our speakers flies in the night before and may ask you about parking.\n\nCall me if it's easier to talk it through.\n\nThanks,\nJonas Raunivaara\nFennovar Collective",
+   "id": "M15"
+  },
+  {
+   "event": "E12",
+   "sender": "Ingrid Iskander",
+   "partner": "Dovilo Oy",
+   "change": "time",
+   "subject": "Construction Tech Roundtable",
+   "body": "Dear Marika,\n\nSorry for the slow reply, half the office has been down with a cold. The event is called Construction Tech Roundtable, and it's mostly aimed at people who already know the field. Our date is two days after the opening day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Diego V, Maria F, Lukas P, Pavel N, Oskar G, Kasper B, Ethan H, Arvid K, Chloe J, Ville L, Freja V, Marek N, Sofia J, Riikka D, Ethan J, Chen G, Ethan E, Andrei A, Mina A, Mateo G, Clara V, Aino F, Olivia B, Riikka H, Carmen L, Olivia T, Diego N, Nadia H, Magnus M, Amara B, Liam M, Julia P, Priya E, Sofia V, Ville E, Lucia M, Naomi J, Diego K, Omar E, Daniel N, Julia V, Clara M, Clara A, Amara R, Mina H, Yusuf G, Eero N, Chloe M, Grace M, Hugo N, Zofia S, Teemu J, Andrei E, Fatima J, Marek M. From the web form: Kasper B, Magnus L, Julia S, Andrei A, Arvid K, Eero S, Andrei V, Diego E, Eero R, Amara T, Daniel T, Ethan E, Daniel F, Clara A, Maria F, Chen G, Astrid F, Arvid E, Oskar N, Chloe J, Zofia V, Grace J, Ethan J, Kofi F, Lucia D, Omar E, Samir D, Mina K, Janne D, Arvid A, Priya G, Grace M, Rasmus G, Maria H, Hugo A, Oskar B, Emilia A, Yusuf E, Nadia P, Maria S, Daniel N, Teemu R, Sofia F, Liisa T, Zofia S, Julia R, Chen E, Janne P, Marek P, Naomi F, Julia V, Yasmin P. From our partner manager: Kofi F, Priya V, Teemu R, Nadia H, Julia D, Leila N, Grace P, Priya G, Rasmus K, Lukas P, Janne R, Amara R, Marek V, Lukas T, Freja J, Daniel F, Rafael F, Diego V, Andrei V, Mina A, Astrid G, Lucia M, Rasmus M, Hugo N, Grace A, Arvid H, Ingrid E, Yusuf G, Maria P, Riikka T, Andrei E, Eero S, Olivia L, Chloe M, Mina K, Chloe G, Omar R, Daniel T, Amara T, Magnus L, Julia J, Yusuf H, Marek M, Arvid R, Karim K, Eero N, Ville S, Marta F, Teemu J, Emilia A, Clara M, Rafael A, Pavel N, Marek G, Priya E, Janne P, Zofia V, Ethan A. These people have since cancelled: Riikka T, Liam M, Priya E, Andrei E, Sofia J. Everyone else is coming, and nobody new. We can get into the room at 12:55. Setting up takes 30 minutes and the sound check another 25, and then we open the doors, which is our start time. Each startup gets 10 minutes on stage, changeover included, in this order: Nuxunde, Tarnerno, Velunde, Jarnennet, Jarnavix, Fennovar, Brimerno, Lumbulta, Zevorra, Quorettiq. After the last one there are 25 minutes of mingling, and then we close. Since then Tarnerno, Velunde and Lumbulta have pulled out of the line-up, so their slots fall away.\n\nWe'll print the name badges ourselves. We're still arguing about the playlist, so ignore anything my colleagues send you about music. I keep forgetting the names of your rooms, but we want the one that takes up to 150. I tried to add this in the partner portal, but it logged me out twice.\n\nPS. We've just agreed to finish 5 minutes later than that. The start stays as it is.\n\nThat should be all from our side.\n\nThanks,\nIngrid Iskander\nDovilo Oy",
+   "id": "M16"
+  },
+  {
+   "event": "E22",
+   "sender": "Jonas Wrenfield",
+   "partner": "Ruvettiq",
+   "change": "room",
+   "subject": "Booking: Food Systems Workshop",
+   "body": "Hi there,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. Food Systems Workshop is the working title and I think it will stay that way. For the space, we have our eyes on your fourth biggest room. Our date is the opening day.\n\nOur designer will send the logo in the right format by the end of the week. We can get into the room at 08:45. Setting up takes 50 minutes and the sound check another 25, and then we open the doors, which is our start time. The line-up, with 10 minutes for each team and no breaks: Skelavix, Oskettiq, Gallunde, Nuxyndle, Quororra, Wendyndle, Jarnettiq, Zevagra, Pellilo, Yrsagra, Koivilo, Velettiq, Mirkavix, Fennerno, Koivorra, Velulta, Skelettiq. We finish with 40 minutes for drinks. Since then Koivilo, Gallunde and Wendyndle have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Ethan G, Ethan S, Magnus R, Janne R, Nils S, Julia N, Yusuf B, Ingrid S, Astrid V, Daniel B, Petra K, Ville K, Yasmin V, Carmen D, Naomi E, Chloe P, Chloe T, Amara A, Liisa R, Tobias J, Jonas L, Nadia P. From the web form: Olivia J, Rafael B, Riikka F, Yusuf B, Jonas L, Julia G, Liam V, Liam P, Karim T, Petra K, Karim A, Rafael M, Ingrid S, Liam T, Freja N, Mateo L, Amara A, Jonas H, Kasper T, Outi V, Carmen D. From our partner manager: Kasper T, Janne R, Julia N, Liam V, Aino K, Fatima E, Priya V, Omar V, Lukas L, Grace J, Pekka T, Aino R, Mateo L, Ethan S, Nils S, Ethan G, Astrid V, Lukas D, Riikka F, Karim T. These people have since cancelled: Ethan S, Rafael M, Grace J, Jonas H, Pekka T, Karim T. Everyone else is coming, and nobody new. I tried to add this in the partner portal, but it logged me out twice.\n\nPS. We talked it over at lunch and would rather have Kuusi Hall.\n\nLooking forward to it.\n\nAll the best,\nJonas Wrenfield\nRuvettiq",
+   "id": "M17"
+  },
+  {
+   "event": "E47",
+   "sender": "Kasper Kivimaro",
+   "partner": "Gallombe Partners",
+   "change": "",
+   "subject": "Open Source Demo Hour",
+   "body": "Hei Marika,\n\nSorry for the slow reply, half the office has been down with a cold. The event is called Open Source Demo Hour, and it's mostly aimed at people who already know the field. Our date is two days after the opening day.\n\nWe're still arguing about the playlist, so ignore anything my colleagues send you about music. The invoice should go to our finance team, and I'll send the reference separately. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Liam P, Carmen R, Omar M, Nils K, Noah N, Priya B, Eero A, Daniel P, Fatima F, Ingrid N, Naomi R, Rasmus L, Hanna B, Mina V, Mateo H, Julia A. From the web form: Clara G, Noora G, Amara D, Pavel G, Daniel P, Ethan M, Magnus R, Grace E, Diego J, Mateo H, Grace H, Hanna B, Omar N, Julia A, Petra N, Naomi R, Arvid K. From our partner manager: Daniel E, Grace H, Leila G, Clara G, Ingrid N, Viktor L, Carmen R, Liisa N, Diego A, Amara D, Chen B, Liam P, Omar M, Omar N, Noah M, Nadia F. These people have since cancelled: Diego J, Rasmus L, Petra N, Omar M. Everyone else is coming, and nobody new. We can get into the room at 15:05. Setting up takes 20 minutes and the sound check another 15, and then we open the doors, which is our start time. Each startup gets 5 minutes on stage, changeover included, in this order: Quoryndle, Skelunde, Nuxerno, Koivulta, Pellennet, Brimennet, Yrsandry, Koivavix, Mirkyndle, Ruvagra, Zevombe, Nuxombe, Skelorra, Brimettiq, Fennunde, Skelennet, Zevettiq, Dovunde, Mirkennet, Dovorra, Dovilo, Velandry, Fennerno, Oskettiq, Yrsavix, Yrsombe, Gallulta, Skelandry. After the last one there are 40 minutes of mingling, and then we close. Since then Ruvagra, Koivulta, Brimettiq and Skelorra have pulled out of the line-up, so their slots fall away. For the space, we'd like the room with a limit of 60. Is there a coat rack nearby? It tends to rain sideways at that time of year.\n\nThanks a lot for the help!\n\nAll the best,\nKasper Kivimaro\nGallombe Partners",
+   "id": "M18"
+  },
+  {
+   "event": "E16",
+   "sender": "Eero Varga-Holm",
+   "partner": "Dovunde Oy",
+   "change": "",
+   "subject": "Details for Food Systems Roundtable",
+   "body": "Hello,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. Our event is Food Systems Roundtable, and we'd like to keep the mood relaxed. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Chen H, Janne F, Carmen L, Clara S, Freja F, Riikka T, Jonas M, Lucia D, Tobias R, Nadia P, Viktor T, Irina K, Olivia H, Julia K, Hugo J. From the web form: Kasper F, Carmen L, Jonas M, Marta A, Lucia N, Liam H, Diego F, Daniel H, Riikka B, Clara S, Ville B, Tobias T, Olivia D, Tobias R, Freja P. From our partner manager: Pavel K, Freja M, Nadia P, Janne F, Lucia D, Aino J, Viktor T, Elena B, Lucia T, Mina P, Marta A, Liam H, Viktor N, Julia K, Liisa E, Kasper F. These people have since cancelled: Aino J, Carmen L, Julia K. Everyone else is coming, and nobody new. Our date is two days after the opening day.\n\nWe're still arguing about the playlist, so ignore anything my colleagues send you about music. We'll bring two roll-up banners and a small demo table. We can get into the room at 11:25. Setting up takes 40 minutes and the sound check another 25, and then we open the doors, which is our start time. The line-up, with 10 minutes for each team and no breaks: Skelyndle, Quorombe, Yrsunde, Dovavix, Dovisk, Tarnyndle, Brimyndle, Zevettiq, Hesterno, Hestettiq. We finish with 60 minutes for drinks. Since then Quorombe, Hesterno, Dovavix and Tarnyndle have pulled out of the line-up, so their slots fall away. The smallest of your rooms that fits 48 would be right for us. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself.\n\nCall me if it's easier to talk it through.\n\nTerveisin,\nEero Varga-Holm\nDovunde Oy",
+   "id": "M19"
+  },
+  {
+   "event": "E33",
+   "sender": "Petra Santorel",
+   "partner": "Skelombe Labs",
+   "change": "",
+   "subject": "Gaming Workshop at Northbeam",
+   "body": "Hi Marika,\n\nSorry for the slow reply, half the office has been down with a cold. The event is called Gaming Workshop, and it's mostly aimed at people who already know the field. We can get into the room at 10:35. Setting up takes 20 minutes and the sound check another 10, and then we open the doors, which is our start time. The line-up, with 5 minutes for each team and no breaks: Skelombe, Yrsavix, Tarnisk, Jarnulta, Ruvagra, Wendavix, Ruvennet, Pellunde, Tarnilo, Ruvovar, Brimyndle, Fennisk, Jarnyndle, Gallombe, Zevilo, Hestettiq, Wendyndle, Dovunde, Zevisk, Brimorra, Skelisk, Quoryndle, Lumbunde, Dovandry, Zevovar, Zevennet, Yrsulta, Koivisk. We finish with 15 minutes for drinks. Since then Gallombe, Zevovar and Yrsulta have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Elena R, Naomi N, Mateo F, Liam N, Outi A, Olivia A, Rafael S, Irina J, Ingrid L, Yusuf K, Freja N, Jonas M, Julia J, Noora R, Hanna L, Noah D, Carmen F, Leila K, Priya K, Samir H, Naomi M, Ethan E, Rasmus S, Jonas J, Kofi L, Priya N, Andrei H, Ethan D, Ingrid H, Yasmin V, Ville S, Andrei M, Mina A, Petra T, Nadia E, Samir T, Rasmus M, Grace D. From the web form: Hugo R, Kofi L, Karim M, Irina J, Andrei H, Omar A, Eero N, Petra J, Sofia G, Naomi M, Riikka S, Marta G, Rafael V, Omar K, Fatima J, Priya N, Riikka D, Kasper B, Amara H, Petra L, Yasmin G, Ville R, Emilia J, Viktor D, Sofia F, Amara T, Samir B, Jonas M, Samir T, Mina A, Emilia E, Chloe B, Nils D, Pekka D, Leila K, Marta H, Viktor A, Grace D, Sofia E, Grace P, Sofia P, Olivia H, Lukas M, Kasper S, Pekka L, Riikka K. From our partner manager: Ingrid G, Aino L, Kasper J, Sofia E, Pekka L, Emilia E, Grace P, Nils D, Rafael S, Andrei M, Kasper S, Liam E, Karim N, Hugo R, Emilia J, Kofi E, Freja F, Sofia G, Pekka D, Chloe B, Lucia D, Noah V, Sofia D, Liisa M, Freja N, Riikka S, Marta S, Rasmus M, Oskar P, Amara H, Diego L, Rasmus N, Ethan J, Olivia H, Sofia P, Ingrid L, Daniel E, Yasmin V, Maria G, Clara A, Lukas M, Noora R, Rasmus S, Kofi N, Zofia F, Daniel H, Freja L. These people have since cancelled: Leila K, Ville R, Maria G, Ingrid L, Oskar P. Everyone else is coming, and nobody new. We'd like to do it the day after the opening day.\n\nOur designer will send the logo in the right format by the end of the week. One of our speakers flies in the night before and may ask you about parking. The smallest of your rooms that fits 148 would be right for us. Last year we ended up with around 76 at a similar evening in Tampere, and the coffee ran out. We'd need a projector and 6 microphones, handheld if possible.\n\nLooking forward to it.\n\nAll the best,\nPetra Santorel\nSkelombe Labs",
+   "id": "M20"
+  },
+  {
+   "event": "E24",
+   "sender": "Samir Lindqvarn",
+   "partner": "Tarnavix Systems",
+   "change": "time",
+   "subject": "Details for Ocean Tech Fireside Chat",
+   "body": "Hi there,\n\nSorry for the slow reply, half the office has been down with a cold. Our event is Ocean Tech Fireside Chat, and we'd like to keep the mood relaxed. Our date is two days after the opening day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Kasper F, Riikka D, Astrid P, Lukas T, Outi K, Zofia V, Grace K, Leila M, Leila E, Elena A, Petra L, Irina K, Astrid G, Lukas J, Janne E, Andrei H, Noah S, Grace B, Yusuf B, Maria F, Marek M, Nadia K, Aino E, Oskar A, Elena J, Elena K, Julia R, Omar T, Outi V, Rafael T, Grace P, Yusuf R, Kasper N, Julia V, Mateo V, Hugo K, Maria T, Lukas A, Eero B, Petra H, Priya D, Petra D, Yusuf T, Karim D, Naomi N, Jonas K, Nils E, Fatima V, Clara N, Rasmus L, Julia N, Grace V, Daniel S, Diego P, Nils M, Aino H, Eero K, Hugo F, Ville K, Omar H, Diego R, Tobias F, Hanna T, Viktor R, Jonas R, Pekka H, Teemu G, Olivia B. From the web form: Yasmin R, Tobias N, Tobias P, Freja J, Oskar F, Outi K, Janne D, Clara N, Teemu G, Emilia B, Tobias A, Lukas J, Leila M, Aino E, Naomi N, Ethan L, Mateo G, Samir K, Zofia V, Sofia M, Omar J, Maria K, Tobias E, Andrei H, Oskar T, Maria F, Daniel H, Diego R, Pavel N, Noora F, Teemu T, Fatima M, Carmen E, Yusuf H, Pavel R, Nils E, Viktor D, Amara N, Priya M, Omar T, Petra D, Maria T, Grace B, Riikka E, Marek M, Noah G, Ville B, Lukas P, Karim D, Diego F, Elena A, Priya N, Ingrid K, Nils J, Rafael L, Pavel G, Ville A. From our partner manager: Chloe J, Tobias E, Freja J, Samir D, Emilia N, Elena K, Julia R, Pekka H, Hugo L, Diego L, Arvid F, Teemu E, Omar H, Marta J, Lukas T, Liisa E, Ville K, Rafael D, Aino J, Eero G, Janne T, Diego F, Chen D, Olivia B, Amara D, Diego P, Astrid G, Elena H, Nils J, Ethan G, Noora F, Hanna S, Tobias F, Nils M, Eero K, Nadia K, Daniel H, Leila N, Hanna P, Julia V, Ethan L, Ingrid A, Marta M, Andrei N, Pavel R, Grace K, Pavel G, Chen J, Oskar T, Carmen E, Chloe E, Daniel B, Lukas A, Astrid P. These people have since cancelled: Elena H, Chloe J, Daniel S, Janne D, Naomi N, Diego L. Everyone else is coming, and nobody new.\n\nThe invoice should go to our finance team, and I'll send the reference separately. We're still arguing about the playlist, so ignore anything my colleagues send you about music. Our own crew of 4 will come a bit earlier to set things up, and they don't need chairs. For the space, we have our eyes on your second biggest room. Our crew arrives at 09:25. They need 25 minutes for the furniture and 10 for the screens, and the event starts as soon as they're done. Each startup gets 10 minutes on stage, changeover included, in this order: Yrsisk, Koivyndle, Koivandry, Wendavix, Mirkettiq, Yrsombe, Nuxisk, Skelulta, Nuxunde, Quorilo, Zevulta, Fennovar, Velovar, Wendyndle, Mirkulta, Jarnorra, Hestorra. After the last one there are 40 minutes of mingling, and then we close. Since then Jarnorra, Nuxisk and Skelulta have pulled out of the line-up, so their slots fall away. We'll print the name badges ourselves.\n\nPS. We've just agreed to finish 15 minutes earlier than that. The start stays as it is.\n\nThanks a lot for the help!\n\nBest,\nSamir Lindqvarn\nTarnavix Systems",
+   "id": "M21"
+  },
+  {
+   "event": "E45",
+   "sender": "Elena Costrini",
+   "partner": "Brimandry Labs",
+   "change": "date",
+   "subject": "Climate Tech Fireside Chat",
+   "body": "Hello,\n\nSorry for the slow reply, half the office has been down with a cold. The event is called Climate Tech Fireside Chat, and it's mostly aimed at people who already know the field. The smallest of your rooms that fits 106 would be right for us. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Viktor T, Leila M, Nils T, Liisa T, Riikka D, Liisa K, Liisa L, Maria R, Oskar H, Carmen J, Freja T, Julia B, Pavel R, Eero M, Lucia T, Mina D, Rafael F, Karim L, Kofi R, Liam B, Marta S, Chloe A, Kofi K, Marek V, Kasper S, Ethan R, Noora T, Julia D, Clara L, Jonas N, Emilia P, Clara G, Grace S, Pekka H, Zofia E, Omar N, Ville L, Nadia S, Pekka E, Lukas A, Tobias R, Lukas M, Priya N, Freja B, Mateo F, Hugo V, Ingrid D, Omar P, Leila F, Fatima N, Chen L, Jonas H, Emilia M, Nadia N, Carmen M, Noah N, Naomi G, Andrei A, Rafael T, Liisa S, Leila R, Fatima A, Kasper B, Pavel S, Nils V, Tobias D, Irina M, Julia L, Olivia K, Rasmus B. From the web form: Nils V, Chloe A, Lukas G, Lucia L, Jonas D, Mateo F, Rasmus G, Fatima B, Pavel S, Mateo S, Irina E, Kofi K, Freja S, Sofia G, Noah A, Hanna F, Julia L, Lukas J, Omar L, Yusuf E, Hanna J, Andrei F, Maria R, Andrei A, Naomi N, Liisa L, Amara R, Elena V, Pekka F, Daniel B, Liisa J, Marek E, Clara L, Zofia K, Clara G, Leila J, Riikka J, Janne M, Emilia S, Riikka L, Omar P, Kasper S, Hanna N, Lukas B, Marek J, Fatima H, Freja K, Zofia E, Pekka R, Yusuf D, Elena E, Clara N, Leila M, Teemu R, Outi L, Naomi D, Magnus J, Freja H, Mina B, Omar B, Lukas A, Nils T. From our partner manager: Clara J, Rasmus G, Freja M, Leila F, Andrei N, Carmen F, Jonas H, Noah K, Yusuf E, Omar B, Diego V, Tobias V, Yasmin R, Petra L, Marek V, Fatima H, Lucia T, Outi P, Irina E, Julia D, Riikka P, Pavel R, Rafael P, Carmen M, Carmen L, Carmen J, Mina B, Lukas J, Emilia M, Irina M, Nadia S, Riikka R, Freja H, Rafael L, Rafael F, Hanna F, Maria M, Janne M, Carmen N, Ville F, Hugo L, Riikka L, Chen F, Julia B, Irina L, Riikka B, Noora T, Chen L, Liisa J, Magnus J, Ville E, Fatima M, Zofia N, Kofi J, Liisa K, Tobias D, Janne L, Pekka R, Chloe B, Zofia K, Naomi N, Lukas B. These people have since cancelled: Clara G, Andrei N, Nadia S, Fatima H, Jonas H, Fatima M, Liisa S, Marek J. Everyone else is coming, and nobody new.\n\nIs there a coat rack nearby? It tends to rain sideways at that time of year. We'd like to do it on the opening day. Our crew arrives at 08:50. They need 30 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. Each startup gets 5 minutes on stage, changeover included, in this order: Brimombe, Lumbombe, Koivovar, Mirkulta, Brimyndle, Wendagra, Koivettiq, Brimerno, Tarnulta, Lumbulta, Jarnagra, Hestyndle, Yrsorra, Nuxilo, Tarnilo, Nuxunde, Lumborra, Nuxisk, Yrsyndle, Yrsagra, Dovyndle, Brimagra. After the last one there are 40 minutes of mingling, and then we close. Since then Brimerno, Nuxunde, Brimombe and Brimyndle have pulled out of the line-up, so their slots fall away. Our designer will send the logo in the right format by the end of the week.\n\nOne change since I started writing this: it has to be one day later than I wrote above.\n\nThat should be all from our side.\n\nAll the best,\nElena Costrini\nBrimandry Labs",
+   "id": "M22"
+  },
+  {
+   "event": "E05",
+   "sender": "Daniel Nyfeldt",
+   "partner": "Ruvandry Group",
+   "change": "",
+   "subject": "Language AI Pitch Session",
+   "body": "Hi Marika,\n\nWe're really pleased to be part of the side programme this year. The event is called Language AI Pitch Session, and it's mostly aimed at people who already know the field. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Eero K, Chloe K, Mateo D, Yusuf A, Marek N, Pekka K, Eero L, Arvid K, Marek K, Amara G, Liam D, Jonas B, Nils G, Noah R, Pekka A, Lucia T, Nadia P, Karim T, Marek M, Daniel P, Amara A, Yasmin V, Hugo L, Hugo S, Nils N, Aino B, Eero V, Hugo B, Marta A, Viktor P, Viktor J, Lucia K, Carmen P. From the web form: Teemu K, Hugo F, Pekka A, Yasmin J, Liisa G, Magnus D, Yasmin K, Nadia P, Marek N, Yasmin R, Yasmin V, Sofia H, Rasmus S, Nils V, Marta F, Hugo S, Noora F, Freja J, Karim R, Diego B, Elena M, Emilia P, Magnus M, Aino R, Kofi K, Nadia R, Maria K, Carmen P, Diego L, Nadia A, Chloe B, Viktor P, Ingrid E, Rasmus B, Chloe K, Outi T. From our partner manager: Arvid K, Amara A, Janne S, Hugo H, Tobias N, Kofi K, Mateo D, Karim R, Chen L, Emilia P, Aino R, Ingrid J, Rasmus L, Marta H, Daniel K, Yasmin J, Nadia A, Hanna F, Rasmus B, Ingrid L, Grace V, Yasmin K, Noah J, Petra M, Janne D, Diego B, Samir N, Maria J, Hugo B, Karim T, Marta A, Liisa G, Elena F, Noah R, Magnus D, Irina B, Sofia H, Daniel P. These people have since cancelled: Pekka A, Noah R, Marek K, Pekka K, Petra M, Yasmin K. Everyone else is coming, and nobody new. We'd like to do it on the last day. Our crew arrives at 13:05. They need 20 minutes for the furniture and 10 for the screens, and the event starts as soon as they're done. The line-up, with 10 minutes for each team and no breaks: Gallombe, Skelulta, Lumbyndle, Nuxorra, Hesterno, Yrsennet, Velovar, Wendandry, Quorettiq, Koivavix, Velagra, Dovilo, Tarnennet. We finish with 20 minutes for drinks. Since then Velagra, Velovar, Gallombe and Dovilo have pulled out of the line-up, so their slots fall away.\n\nThe smallest of your rooms that fits 87 would be right for us. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. We'll print the name badges ourselves. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nLooking forward to it.\n\nBest,\nDaniel Nyfeldt\nRuvandry Group",
+   "id": "M23"
+  },
+  {
+   "event": "E17",
+   "sender": "Tobias Lindqvarn",
+   "partner": "Lumbettiq Collective",
+   "change": "",
+   "subject": "Details for Robotics Fireside Chat",
+   "body": "Good morning,\n\nAs promised, here is everything for our side event in one place. The event is called Robotics Fireside Chat, and it's mostly aimed at people who already know the field. We'd like to do it on the opening day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Rasmus H, Zofia V, Arvid S, Mina E, Omar R, Clara T, Ingrid H, Kofi E, Kofi B, Yusuf T, Nadia V, Ingrid D, Rafael A, Clara E, Mina L, Hugo J, Hanna M, Chen D, Freja L. From the web form: Petra N, Karim S, Naomi P, Nils M, Zofia L, Kofi E, Diego L, Mina E, Mina M, Priya H, Rasmus H, Sofia N, Freja L, Arvid S, Freja M. From our partner manager: Kasper D, Hanna M, Zofia B, Petra V, Ingrid H, Liisa A, Mina M, Kofi L, Pekka F, Rasmus B, Pavel E, Sofia K, Petra N, Aino V, Rafael A, Chloe G, Sofia N, Tobias G, Priya H, Zofia L, Kofi B, Zofia V. These people have since cancelled: Mina M, Kofi B, Zofia L, Ingrid D, Zofia V, Kasper D. Everyone else is coming, and nobody new. Please give us the smallest room that can take 59.\n\nOur crew arrives at 09:30. They need 45 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Tarnovar, Doverno, Gallunde, Yrsettiq, Ruvyndle, Wendilo, Skelerno, Velilo, Nuxorra, Pellettiq, Fennisk, Gallombe, Oskandry, Fennandry, Skelettiq, Lumberno, Oskennet, Koivilo, Dovunde, Quororra, Fennilo. We finish with 25 minutes for drinks. Since then Ruvyndle, Fennilo and Quororra have pulled out of the line-up, so their slots fall away. We'd need a projector and 3 microphones, handheld if possible. We'll print the name badges ourselves. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nLet me know if anything is missing.\n\nAll the best,\nTobias Lindqvarn\nLumbettiq Collective",
+   "id": "M24"
+  },
+  {
+   "event": "E35",
+   "sender": "Oskar Santorel",
+   "partner": "Zevavix Oy",
+   "change": "",
+   "subject": "Details for Open Source Fireside Chat",
+   "body": "Hei Marika,\n\nWe're really pleased to be part of the side programme this year. This is about Open Source Fireside Chat, which we've been planning with two of our portfolio teams. We can get into the room at 13:10. Setting up takes 45 minutes and the sound check another 25, and then we open the doors, which is our start time. Each startup gets 5 minutes on stage, changeover included, in this order: Nuxandry, Mirkerno, Brimulta, Nuxisk, Tarnagra, Hestulta, Koivennet, Oskavix, Zevettiq, Oskunde, Dovunde, Wendennet, Oskilo, Zevunde, Brimyndle, Quoryndle, Wendunde, Nuxyndle, Yrsisk, Ruvagra, Dovagra. After the last one there are 25 minutes of mingling, and then we close. Since then Koivennet and Brimulta have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Riikka M, Naomi T, Kasper M, Yasmin D, Outi E, Chen R, Liam B, Noah V, Pekka G, Petra M, Riikka V, Aino H, Naomi J, Aino S, Outi T, Teemu L, Nils R, Lukas R, Eero P, Lukas V, Tobias N, Pavel P, Nils L, Leila P, Janne L, Ethan A, Karim R, Mina B, Oskar M, Naomi B, Astrid D, Magnus D, Chen V, Olivia H, Chloe G, Pekka N, Sofia R, Mateo L. From the web form: Julia P, Diego M, Irina L, Nils H, Amara S, Naomi J, Magnus S, Aino S, Aino H, Sofia R, Pavel P, Mateo B, Mateo D, Yasmin J, Ethan N, Noah B, Nadia L, Mina B, Karim R, Omar K, Noah J, Oskar M, Samir J, Yasmin R, Chloe G, Zofia P, Leila P, Nadia D, Yusuf M, Eero P, Magnus D, Liisa K. From our partner manager: Grace D, Chen V, Ethan H, Riikka K, Yasmin N, Maria R, Rafael R, Tobias N, Lukas E, Marek R, Ethan N, Pavel A, Nadia D, Mateo N, Mateo D, Leila S, Naomi T, Nadia L, Nils R, Noah B, Irina D, Zofia P, Petra M, Grace N, Riikka M, Oskar J, Amara S, Fatima A, Naomi B, Oskar R. These people have since cancelled: Omar K, Yasmin N, Oskar R, Naomi J, Amara S. Everyone else is coming, and nobody new. We'd like your biggest room.\n\nWe'd like to do it on the opening day. Last year we ended up with around 60 at a similar evening in Tampere, and the coffee ran out. We'd rather not have the session filmed, as a few of the founders are still in stealth. The invoice should go to our finance team, and I'll send the reference separately. Our designer will send the logo in the right format by the end of the week.\n\nThat should be all from our side.\n\nAll the best,\nOskar Santorel\nZevavix Oy",
+   "id": "M25"
+  },
+  {
+   "event": "E15",
+   "sender": "Ingrid Pellonmaa",
+   "partner": "Nuxavix Partners",
+   "change": "date",
+   "subject": "Details for Open Source Networking Hour",
+   "body": "Good morning,\n\nI finally got an answer from everyone on our side, so here we go. This is about Open Source Networking Hour, which we've been planning with two of our portfolio teams. Our date is two days before the last day.\n\nWe'd need a projector and 4 microphones, handheld if possible. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. The smallest of your rooms that fits 58 would be right for us. We can get into the room at 08:35. Setting up takes 50 minutes and the sound check another 20, and then we open the doors, which is our start time. Each startup gets 5 minutes on stage, changeover included, in this order: Koivettiq, Hestorra, Brimavix, Tarnyndle, Skelerno, Fennilo, Skelavix, Yrsunde, Tarnennet, Brimandry, Brimunde, Gallilo, Nuxennet, Skelettiq, Jarnilo, Wendilo, Hestavix, Skelagra, Tarnunde, Dovagra, Yrsilo, Yrserno, Nuxyndle, Dovunde, Lumbovar, Oskilo, Jarnyndle, Nuxombe. After the last one there are 30 minutes of mingling, and then we close. Since then Nuxennet, Skelerno, Hestavix and Gallilo have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Irina L, Lukas J, Priya H, Jonas S, Jonas N, Rafael S, Riikka V, Daniel P, Zofia F, Diego S, Ethan H, Liam F. From the web form: Jonas N, Janne N, Priya V, Astrid S, Kofi M, Ville H, Naomi T, Kofi J, Daniel P, Noora K, Ingrid A, Hugo A, Julia E, Irina L, Rafael T, Yasmin B, Elena T, Marta V, Petra T. From our partner manager: Ethan H, Grace G, Lukas J, Rafael F, Andrei K, Maria K, Rasmus N, Ingrid A, Zofia F, Ville H, Naomi T, Priya H, Janne M, Rafael T, Marta V. These people have since cancelled: Janne M, Lukas J, Grace G. Everyone else is coming, and nobody new. If somebody could show us how the lights work on the day, that would be great. We'll print the name badges ourselves.\n\nOne change since I started writing this: it has to be two days later than I wrote above.\n\nCall me if it's easier to talk it through.\n\nThanks,\nIngrid Pellonmaa\nNuxavix Partners",
+   "id": "M26"
+  },
+  {
+   "event": "E29",
+   "sender": "Samir Nyfeldt",
+   "partner": "Velettiq Group",
+   "change": "",
+   "subject": "Booking: Climate Tech Briefing",
+   "body": "Hi there,\n\nHope the preparations are going well and that you're getting some sleep. Climate Tech Briefing is the working title and I think it will stay that way. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Ethan A, Sofia N, Aino H, Rafael A, Pekka H, Freja M, Chloe R, Noora S, Irina M, Sofia R, Olivia K, Magnus R, Lucia L, Carmen F, Nadia M, Kofi L, Ville S, Marek F, Tobias N, Riikka A, Andrei A, Lucia B, Grace K, Marta E, Lukas R, Andrei P, Emilia D, Leila M. From the web form: Rasmus G, Outi F, Grace L, Carmen F, Marek E, Naomi J, Nils P, Sofia R, Irina E, Oskar K, Elena B, Pekka H, Hanna B, Sofia N, Pavel N, Marek K, Ingrid P, Jonas E, Nils B, Omar F, Tobias N, Ethan A, Nadia E, Ethan L, Janne J, Marta E, Julia T, Eero S, Chloe D, Amara D, Noora J, Outi E, Lucia L, Noah P. From our partner manager: Irina M, Magnus E, Lukas R, Rasmus G, Yasmin D, Andrei A, Rasmus J, Chen N, Noora D, Amara D, Hugo F, Ethan L, Rafael A, Noora S, Lucia K, Grace L, Andrei P, Naomi A, Clara N, Pekka T, Irina E, Emilia S, Marek F, Nils B, Kofi L, Olivia N, Magnus R, Ville H, Noah P. These people have since cancelled: Marek F, Andrei P, Freja M, Hugo F, Leila M, Chloe D. Everyone else is coming, and nobody new.\n\nWe'll bring two roll-up banners and a small demo table. We'd like to do it the day before the last day. Please give us the smallest room that can take 99. Our crew arrives at 08:50. They need 20 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. Each startup gets 5 minutes on stage, changeover included, in this order: Mirkovar, Lumbovar, Pellunde, Quoragra, Skelennet, Jarnavix, Velyndle, Quorilo, Mirkerno, Mirkunde, Hesterno, Hestunde, Ruvagra, Nuxilo, Jarnulta, Lumbettiq, Skelulta, Skelerno, Hestyndle, Zevagra, Tarnagra, Pellagra. After the last one there are 15 minutes of mingling, and then we close. Since then Nuxilo and Quorilo have pulled out of the line-up, so their slots fall away. We'd rather not have the session filmed, as a few of the founders are still in stealth. Last year we ended up with around 77 at a similar evening in Tampere, and the coffee ran out. The invoice should go to our finance team, and I'll send the reference separately.\n\nThat should be all from our side.\n\nCheers,\nSamir Nyfeldt\nVelettiq Group",
+   "id": "M27"
+  },
+  {
+   "event": "E55",
+   "sender": "Jonas Sundgaard",
+   "partner": "Hestisk Oy",
+   "change": "",
+   "subject": "Details for Robotics Investor Mixer",
+   "body": "Hi there,\n\nHope the preparations are going well and that you're getting some sleep. This is about Robotics Investor Mixer, which we've been planning with two of our portfolio teams. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Carmen A, Grace S, Freja J, Mina M, Magnus H, Jonas T, Eero A, Grace K, Pavel G, Chen K, Astrid A, Magnus E, Jonas F, Marta H, Nadia B, Magnus A, Ethan A, Magnus P, Lucia L, Aino M, Aino B, Arvid P, Liam H, Ville B. From the web form: Naomi R, Freja J, Naomi H, Petra M, Omar J, Maria N, Priya T, Rasmus R, Hugo G, Karim D, Jonas F, Grace S, Aino B, Andrei G, Magnus A, Ethan K, Aino M. From our partner manager: Jonas T, Chen T, Pavel G, Amara D, Irina V, Kofi J, Astrid A, Marta E, Karim D, Naomi H, Priya T, Naomi G, Riikka A, Marta P, Arvid P, Ethan K, Grace K, Marta H, Marta M. These people have since cancelled: Aino M, Rasmus R, Nadia B. Everyone else is coming, and nobody new.\n\nWe can get into the room at 08:25. Setting up takes 30 minutes and the sound check another 10, and then we open the doors, which is our start time. The line-up, with 5 minutes for each team and no breaks: Pellovar, Gallunde, Nuxorra, Mirkettiq, Skelagra, Dovandry, Yrsulta, Velyndle, Jarnyndle, Lumbandry, Zevennet, Zevilo, Lumbombe, Brimombe, Hestulta, Quorandry, Oskilo, Gallorra, Koivyndle, Yrsagra, Yrsisk, Dovavix, Brimettiq, Tarnandry. We finish with 15 minutes for drinks. Since then Lumbandry, Yrsagra, Hestulta and Dovandry have pulled out of the line-up, so their slots fall away. Please give us the smallest room that can take 91. We'd like to do it on the opening day. If somebody could show us how the lights work on the day, that would be great. Our designer will send the logo in the right format by the end of the week. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nCall me if it's easier to talk it through.\n\nAll the best,\nJonas Sundgaard\nHestisk Oy",
+   "id": "M28"
+  },
+  {
+   "event": "E07",
+   "sender": "Eero Achterby",
+   "partner": "Lumbovar Systems",
+   "change": "",
+   "subject": "Our side event: Mobility Networking Hour",
+   "body": "Hello Northbeam team,\n\nSorry for the slow reply, half the office has been down with a cold. We're calling it Mobility Networking Hour. The idea is short talks first and plenty of time to talk afterwards. Our date is two days after the opening day.\n\nIs there a coat rack nearby? It tends to rain sideways at that time of year. Our crew arrives at 17:35. They need 45 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. Each startup gets 10 minutes on stage, changeover included, in this order: Skelisk, Oskovar, Fennavix, Ruvagra, Wendulta, Brimisk, Lumbagra, Lumbisk, Koivandry, Gallovar. After the last one there are 55 minutes of mingling, and then we close. Since then Lumbagra and Lumbisk have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Chloe L, Hugo V, Grace R, Leila N, Eero M, Olivia N, Clara B, Clara V, Priya J, Chloe A, Ingrid J, Marta S, Nils E, Pekka B, Liisa F, Leila L, Mina G, Fatima B, Fatima R, Janne G, Chen V, Andrei J, Rafael V. From the web form: Magnus V, Emilia P, Riikka A, Eero E, Liisa F, Ville H, Daniel R, Irina D, Magnus S, Daniel M, Nadia M, Daniel B, Petra K, Zofia J, Arvid B, Viktor J, Ingrid E, Leila L, Noah A, Nils E, Marta S, Carmen D, Chen H, Viktor D, Oskar M, Fatima B, Karim F, Viktor F. From our partner manager: Arvid B, Mina G, Viktor D, Chloe L, Rafael V, Tobias J, Hugo V, Olivia F, Magnus E, Magnus V, Eero K, Janne G, Ville H, Chen V, Carmen B, Oskar M, Viktor J, Riikka A, Magnus R, Chloe R, Olivia P, Hugo R, Chloe A, Riikka S, Ingrid E. These people have since cancelled: Andrei J, Clara B, Hugo R, Arvid B, Chen H, Janne G, Daniel R, Daniel B. Everyone else is coming, and nobody new. Please give us the smallest room that can take 53. We'd need a projector and 5 microphones, handheld if possible. Our designer will send the logo in the right format by the end of the week.\n\nCall me if it's easier to talk it through.\n\nTerveisin,\nEero Achterby\nLumbovar Systems",
+   "id": "M29"
+  },
+  {
+   "event": "E56",
+   "sender": "Rasmus Nyfeldt",
+   "partner": "Gallettiq Oy",
+   "change": "",
+   "subject": "Our side event: Construction Tech Panel",
+   "body": "Hi Marika,\n\nHope the preparations are going well and that you're getting some sleep. Construction Tech Panel is the working title and I think it will stay that way. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Hanna L, Karim F, Olivia M, Samir L, Chen S, Andrei A, Marek A, Yusuf P, Tobias H, Yasmin P, Naomi R, Lukas H, Lukas R, Eero V, Noora L, Yasmin E, Rasmus B, Tobias L, Freja K, Clara P, Chloe K, Freja G, Hanna J, Outi V, Carmen S, Janne J. From the web form: Liam M, Emilia K, Yasmin L, Samir L, Chloe K, Noora A, Carmen N, Rafael K, Rafael M, Pavel J, Zofia M, Yusuf K, Rasmus B, Julia D, Elena B, Yasmin E, Julia K, Marek A, Lukas L, Noora F, Petra V, Aino J. From our partner manager: Rafael K, Clara K, Petra V, Freja G, Julia D, Fatima V, Carmen F, Noah H, Kofi D, Outi V, Carmen N, Lukas L, Pavel J, Yusuf P, Yasmin L, Olivia M, Ville F, Elena B, Ingrid B, Lukas R, Lukas G, Liam T, Noora F, Priya P, Riikka F, Karim F, Yasmin P, Marek B, Lukas K, Olivia B, Elena A. These people have since cancelled: Yasmin P, Lukas G, Petra V, Rafael M, Marek B. Everyone else is coming, and nobody new.\n\nPlease give us the smallest room that can take 51. Our crew arrives at 17:20. They need 25 minutes for the furniture and 10 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Doverno, Oskennet, Quorettiq, Pellandry, Nuxennet, Gallandry, Lumborra, Oskorra, Quorunde, Hestombe, Jarnunde, Gallisk, Dovulta, Skelilo, Velisk, Koiverno, Koivisk, Fennilo, Jarnandry, Oskerno, Dovunde, Dovettiq, Zevandry, Lumbyndle, Zevovar. We finish with 60 minutes for drinks. Since then Doverno and Dovulta have pulled out of the line-up, so their slots fall away. We'd like to do it on the opening day. One of our speakers flies in the night before and may ask you about parking. We'd need a projector and 5 microphones, handheld if possible. Our designer will send the logo in the right format by the end of the week.\n\nLooking forward to it.\n\nThanks,\nRasmus Nyfeldt\nGallettiq Oy",
+   "id": "M30"
+  },
+  {
+   "event": "E48",
+   "sender": "Eero Santorel",
+   "partner": "Koivagra",
+   "change": "",
+   "subject": "Booking: Robotics Showcase",
+   "body": "Good morning,\n\nWe're really pleased to be part of the side programme this year. This is about Robotics Showcase, which we've been planning with two of our portfolio teams. Our date is two days after the opening day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Mateo F, Clara V, Irina K, Samir P, Hugo B, Noora B, Noah F, Ville J, Arvid M, Naomi R, Eero T, Liisa J, Pekka R, Maria F, Mateo B, Ethan B, Jonas J, Ethan J, Viktor P, Janne N, Chen L, Lucia T, Riikka S, Emilia B, Ingrid P, Lucia A, Elena B, Sofia B, Arvid B, Grace A, Clara P, Ethan K, Amara M, Rafael N, Ethan S, Karim V, Chloe B, Chloe J, Maria L, Hanna R, Diego K, Janne E, Kasper B, Mateo L, Daniel J, Zofia M, Marek N, Aino A, Ingrid D. From the web form: Rafael M, Mina P, Irina K, Pavel D, Zofia M, Diego F, Rasmus N, Janne N, Sofia R, Arvid T, Clara T, Chen F, Clara S, Hugo B, Chloe J, Rasmus H, Magnus L, Rasmus J, Nadia J, Mateo L, Ethan L, Noah F, Daniel L, Riikka N, Oskar N, Elena B, Julia F, Aino P, Lukas A, Priya H, Noah P, Marek N, Mina D, Chen R, Ethan K, Ethan J, Arvid F, Karim K, Karim H. From our partner manager: Irina N, Noah P, Noora L, Viktor P, Eero T, Grace A, Rafael M, Diego F, Clara S, Maria L, Ethan L, Chen R, Zofia S, Jonas J, Marta K, Riikka V, Andrei L, Samir P, Liisa J, Diego E, Naomi R, Kasper B, Rafael V, Grace V, Carmen F, Chloe S, Olivia J, Clara V, Astrid G, Mateo B, Mina D, Chen L, Rafael F, Eero G, Chen F, Karim M, Diego L, Chloe B, Rasmus H, Rafael N, Riikka S, Tobias F, Daniel T, Rafael K, Viktor F. These people have since cancelled: Rafael M, Karim V, Rasmus N, Diego E, Diego K. Everyone else is coming, and nobody new.\n\nI tried to add this in the partner portal, but it logged me out twice. Our designer will send the logo in the right format by the end of the week. Please give us the smallest room that can take 119. We can get into the room at 15:10. Setting up takes 45 minutes and the sound check another 20, and then we open the doors, which is our start time. The line-up, with 10 minutes for each team and no breaks: Nuxovar, Jarnovar, Jarnilo, Gallovar, Tarnavix, Mirkunde, Velorra, Gallombe, Yrsilo, Fennyndle, Fennombe, Oskombe, Quorennet. We finish with 30 minutes for drinks. Since then Velorra, Oskombe, Tarnavix and Mirkunde have pulled out of the line-up, so their slots fall away. Our own crew of 4 will come a bit earlier to set things up, and they don't need chairs.\n\nThanks a lot for the help!\n\nBest,\nEero Santorel\nKoivagra",
+   "id": "M31"
+  },
+  {
+   "event": "E01",
+   "sender": "Ingrid Torvald",
+   "partner": "Hestovar Works",
+   "change": "",
+   "subject": "Details for Robotics Office Hours",
+   "body": "Good morning,\n\nI finally got an answer from everyone on our side, so here we go. Our event is Robotics Office Hours, and we'd like to keep the mood relaxed. The smallest of your rooms that fits 45 would be right for us.\n\nA few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. We'll bring two roll-up banners and a small demo table. Our crew arrives at 09:10. They need 20 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Gallavix, Dovagra, Lumberno, Koivyndle, Koivulta, Nuxorra, Brimyndle, Pellisk, Wenderno, Velilo, Gallilo, Hestyndle, Lumbunde, Ruvyndle, Jarnagra, Wendulta, Yrsulta, Pellagra. We finish with 25 minutes for drinks. Since then Lumberno, Yrsulta, Pellagra and Koivulta have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Mina S, Grace P, Karim M, Grace A, Omar K, Nils E, Mateo G, Samir N, Lucia H, Tobias N, Olivia H, Priya G, Nils R, Oskar E, Teemu D, Oskar R, Oskar D, Petra F, Rafael H, Clara M, Clara A, Andrei V, Noah R. From the web form: Omar K, Freja L, Liam A, Viktor T, Mateo G, Nils R, Liisa L, Pavel V, Mateo F, Clara A, Astrid M, Lucia H, Tobias N, Andrei V, Lucia S, Noora J, Zofia J. From our partner manager: Oskar E, Rafael R, Oskar D, Liam A, Lucia S, Zofia D, Ethan A, Lukas B, Olivia H, Clara M, Lukas T, Freja L, Pekka L, Omar R. These people have since cancelled: Zofia D, Freja L, Clara A. Everyone else is coming, and nobody new. We'd like to do it on the last day. Last year we ended up with around 44 at a similar evening in Tampere, and the coffee ran out.\n\nShout if you need more from us.\n\nTerveisin,\nIngrid Torvald\nHestovar Works",
+   "id": "M32"
+  },
+  {
+   "event": "E43",
+   "sender": "Elena Costrini",
+   "partner": "Mirkisk Group",
+   "change": "",
+   "subject": "Fintech Investor Mixer",
+   "body": "Hello Northbeam team,\n\nHope the preparations are going well and that you're getting some sleep. Our event is Fintech Investor Mixer, and we'd like to keep the mood relaxed. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Zofia G, Pekka T, Oskar S, Arvid J, Julia A, Mina K, Liam B, Emilia P, Samir R, Noora L, Rasmus T, Nils T, Mateo R, Nils E, Yasmin F, Yusuf N, Nils S, Noah S, Chen S, Chen G, Omar M, Karim A, Ingrid G, Teemu T, Liisa S, Julia R, Nadia H, Elena J, Astrid S, Emilia K, Riikka D, Amara A, Rafael G, Priya S, Daniel E, Lukas F. From the web form: Ingrid G, Omar L, Pavel R, Lukas F, Rasmus N, Karim T, Oskar S, Lukas T, Amara H, Kasper D, Elena S, Samir R, Yasmin F, Rafael P, Astrid S, Rasmus T, Marta A, Grace L, Naomi L, Diego A, Liisa K, Zofia F, Arvid J, Riikka D, Noah B, Omar N, Amara F, Tobias L, Arvid F, Daniel E, Noora L, Mina K, Omar S, Samir J, Jonas R, Julia L, Andrei P, Olivia F. From our partner manager: Noah S, Astrid L, Nadia H, Grace L, Chen S, Nils S, Irina F, Lukas N, Julia R, Zofia F, Ville F, Noah B, Yusuf N, Daniel L, Teemu T, Lucia R, Olivia V, Petra G, Amara H, Oskar E, Amara A, Rafael L, Omar K, Chloe G, Karim A, Carmen H, Rasmus N, Marta A, Nils N, Andrei G, Elena S, Omar A, Amara G, Amara K. These people have since cancelled: Liam B, Omar N, Teemu T. Everyone else is coming, and nobody new.\n\nOur date is three days after the opening day. Our crew arrives at 16:00. They need 35 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. Each startup gets 10 minutes on stage, changeover included, in this order: Mirkorra, Koivennet, Ruvettiq, Oskandry, Oskombe, Hestisk, Velombe, Skelettiq, Lumbagra, Koiverno, Dovandry, Skelagra, Mirkovar, Skelorra, Pellilo, Nuxorra. After the last one there are 20 minutes of mingling, and then we close. Since then Velombe, Mirkorra, Ruvettiq and Koivennet have pulled out of the line-up, so their slots fall away. For the space, we have our eyes on your fourth biggest room. The invoice should go to our finance team, and I'll send the reference separately. Our designer will send the logo in the right format by the end of the week.\n\nLet me know if anything is missing.\n\nAll the best,\nElena Costrini\nMirkisk Group",
+   "id": "M33"
+  },
+  {
+   "event": "E46",
+   "sender": "Noora Varga-Holm",
+   "partner": "Brimennet Works",
+   "change": "date",
+   "subject": "Creator Economy Panel at Northbeam",
+   "body": "Hello,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. This is about Creator Economy Panel, which we've been planning with two of our portfolio teams. Our crew arrives at 15:10. They need 35 minutes for the furniture and 10 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Pellunde, Jarnilo, Oskombe, Zevyndle, Brimilo, Tarnorra, Koivunde, Yrsunde, Brimorra, Skelilo, Mirkagra, Pellovar, Oskyndle. We finish with 60 minutes for drinks. Since then Brimorra, Mirkagra, Pellovar and Koivunde have pulled out of the line-up, so their slots fall away.\n\nI tried to add this in the partner portal, but it logged me out twice. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. The smallest of your rooms that fits 97 would be right for us. We'd like to do it on the opening day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Outi E, Irina G, Emilia D, Ethan R, Eero V, Marek J, Elena T, Noora L, Yasmin R, Amara H, Daniel J, Ethan K, Omar P, Outi G, Fatima T, Marta R, Karim R, Carmen J, Maria D, Janne K, Riikka P, Chloe H, Carmen S, Olivia G, Sofia V, Rafael F, Tobias T, Petra M, Amara E, Fatima R, Nadia R. From the web form: Elena T, Fatima T, Janne K, Elena E, Olivia G, Elena L, Janne E, Diego M, Fatima H, Zofia B, Janne P, Ethan B, Zofia E, Carmen P, Riikka L, Grace K, Olivia P, Maria D, Freja L, Andrei M, Chloe L, Janne H, Arvid M, Marta R, Sofia V, Omar D, Marek J. From our partner manager: Chloe H, Grace F, Riikka L, Tobias B, Magnus G, Olivia P, Ethan R, Zofia N, Rafael S, Andrei M, Rafael F, Irina G, Zofia B, Noora L, Emilia D, Marta A, Ethan K, Hugo M, Daniel R, Viktor V, Freja E, Diego M, Outi G, Fatima R, Ville B, Noora B. These people have since cancelled: Carmen J, Rafael S, Omar P, Fatima T, Tobias B, Maria D, Amara H, Noora B. Everyone else is coming, and nobody new. One of our speakers flies in the night before and may ask you about parking.\n\nOne change since I started writing this: it has to be one day later than I wrote above.\n\nLet me know if anything is missing.\n\nAll the best,\nNoora Varga-Holm\nBrimennet Works",
+   "id": "M34"
+  },
+  {
+   "event": "E40",
+   "sender": "Noora Santorel",
+   "partner": "Yrsavix Oy",
+   "change": "guests",
+   "subject": "Booking: Construction Tech Workshop",
+   "body": "Hello Northbeam team,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. This is about Construction Tech Workshop, which we've been planning with two of our portfolio teams. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Arvid V, Marek L, Irina D, Noah R, Maria D, Chen B, Maria V, Fatima B, Liisa D, Yasmin G, Yasmin T, Marta L, Eero F. From the web form: Viktor D, Ville B, Chloe L, Maria D, Liam V, Priya V, Fatima B, Clara J, Chen B. From our partner manager: Carmen E, Marek L, Arvid V, Riikka G, Clara J, Clara K, Fatima S, Marta L, Noah R, Irina D. These people have since cancelled: Fatima B, Maria D, Carmen E, Liam V. Everyone else is coming, and nobody new. Please give us the smallest room that can take 47. Our date is the opening day.\n\nOur crew arrives at 08:20. They need 35 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Yrsovar, Hestyndle, Mirkennet, Lumbombe, Pellerno, Jarnennet, Zevavix, Koivorra, Mirkombe, Yrserno, Mirkulta, Ruvombe, Oskulta, Jarnulta, Mirkerno, Tarnerno, Yrsilo, Velilo, Fennorra, Gallorra, Oskandry. We finish with 25 minutes for drinks. Since then Pellerno and Oskulta have pulled out of the line-up, so their slots fall away. Our own crew of 2 will come a bit earlier to set things up, and they don't need chairs. We'll bring two roll-up banners and a small demo table. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself.\n\nUpdate before I send this: we'll be 1 more than the lists above give.\n\nCall me if it's easier to talk it through.\n\nThanks,\nNoora Santorel\nYrsavix Oy",
+   "id": "M35"
+  },
+  {
+   "event": "E49",
+   "sender": "Arvid Raunivaara",
+   "partner": "Oskilo Labs",
+   "change": "",
+   "subject": "Booking: Deep Tech Founder Meetup",
+   "body": "Hello Northbeam team,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. Deep Tech Founder Meetup is the working title and I think it will stay that way. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Outi V, Arvid A, Tobias E, Olivia A, Chen A, Omar B, Chen L, Elena K, Clara N, Hanna S, Marta P, Viktor M, Eero D, Emilia G, Noah F, Lukas P, Olivia B, Clara H, Outi K, Kofi L, Zofia J, Pavel A, Samir D, Hanna R, Hugo E, Outi R, Elena D, Leila E, Julia F, Freja A, Ethan F, Diego K, Noah H, Aino F, Sofia D, Samir S, Janne K, Oskar N, Eero K, Kasper F, Freja B, Chen F. From the web form: Amara K, Aino S, Chloe B, Clara N, Riikka H, Tobias A, Chloe A, Noah V, Olivia B, Viktor B, Astrid T, Eero L, Ethan H, Maria E, Elena L, Oskar S, Leila E, Aino T, Liisa S, Chloe F, Julia A, Chen A, Oskar E, Naomi K, Samir D, Fatima G, Kofi L, Viktor J, Lukas T, Carmen R, Jonas M, Outi P, Janne S, Ville J. From our partner manager: Ingrid R, Karim G, Noah V, Samir S, Astrid T, Diego K, Maria E, Eero K, Marta P, Liam A, Oskar E, Marta R, Tobias A, Amara E, Eero L, Janne K, Outi R, Maria H, Freja B, Priya T, Ville J, Yasmin F, Chloe A, Hugo E, Emilia G, Eero D, Riikka S, Riikka H, Mina K, Viktor J, Noah F, Outi K, Naomi K, Ethan P, Nils V, Nils B, Marta K, Petra D, Omar B, Viktor B, Yasmin D. These people have since cancelled: Marta R, Nils B, Omar B, Oskar S, Eero L, Chen A, Ethan H, Samir D. Everyone else is coming, and nobody new. Please give us the smallest room that can take 79. Our date is two days after the opening day.\n\nOur crew arrives at 14:40. They need 25 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Tarnyndle, Nuxavix, Skelilo, Hestovar, Zevettiq, Hestagra, Wendavix, Brimerno, Gallerno, Lumbovar, Mirkennet, Lumbandry, Tarnagra. We finish with 60 minutes for drinks. Since then Tarnyndle and Nuxavix have pulled out of the line-up, so their slots fall away. Last year we ended up with around 86 at a similar evening in Tampere, and the coffee ran out. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. If somebody could show us how the lights work on the day, that would be great.\n\nLooking forward to it.\n\nKind regards,\nArvid Raunivaara\nOskilo Labs",
+   "id": "M36"
+  },
+  {
+   "event": "E57",
+   "sender": "Julia Sundgaard",
+   "partner": "Koivennet Collective",
+   "change": "",
+   "subject": "Side event booking, Robotics Pitch Session",
+   "body": "Dear Marika,\n\nAs promised, here is everything for our side event in one place. The event is called Robotics Pitch Session, and it's mostly aimed at people who already know the field. We'd like to do it on the last day.\n\nWe'd rather not have the session filmed, as a few of the founders are still in stealth. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Liisa M, Chen S, Noah N, Liam N, Ville V, Nadia G, Grace P, Lukas D, Nadia F, Carmen A, Freja B, Kofi F, Yasmin P, Samir J, Lucia R, Hanna K, Pekka F, Tobias S, Tobias F, Omar L, Sofia H, Lucia S, Karim E, Carmen N, Noora F, Liam R, Jonas K, Marta T, Pekka E, Riikka V, Tobias R, Nadia B, Daniel F, Kasper E, Mateo F, Ethan D, Priya F, Andrei N, Pekka S. From the web form: Zofia V, Fatima E, Freja B, Tobias F, Viktor V, Liisa R, Riikka F, Nadia G, Daniel S, Arvid M, Nadia F, Chloe R, Liam K, Teemu G, Mateo F, Mina A, Freja T, Aino A, Lucia S, Lukas L, Liam R, Clara N, Astrid T, Andrei S, Nadia S, Tobias S, Zofia M, Aino P, Jonas K, Pekka A, Karim D, Yasmin D, Leila B, Daniel F, Pavel K, Aino H, Liisa T, Marta T, Astrid V, Maria M, Samir R, Tobias T. From our partner manager: Rafael L, Sofia P, Rafael F, Clara N, Petra B, Liisa R, Pekka A, Hugo F, Fatima K, Tobias R, Astrid L, Chen H, Aino J, Nadia S, Omar P, Eero H, Yasmin P, Samir J, Noah N, Leila T, Arvid P, Elena G, Outi R, Liisa M, Carmen A, Zofia V, Priya K, Kofi F, Astrid T, Priya L, Pekka E, Noora F, Marek R, Lucia D, Chen A, Aino P, Aino A, Omar L, Lukas D, Hugo G, Pavel K, Riikka F, Clara L, Samir R. These people have since cancelled: Nadia G, Omar P, Lucia S, Tobias F, Riikka V, Samir J. Everyone else is coming, and nobody new. We can get into the room at 10:30. Setting up takes 50 minutes and the sound check another 25, and then we open the doors, which is our start time. Each startup gets 5 minutes on stage, changeover included, in this order: Nuxagra, Ruvovar, Dovilo, Skelettiq, Wenderno, Brimulta, Quoryndle, Gallandry, Fennombe, Zevunde, Ruvombe, Nuxettiq, Velagra, Skelyndle, Quorombe, Nuxunde, Mirkavix, Velunde, Doverno, Hestagra, Brimombe. After the last one there are 15 minutes of mingling, and then we close. Since then Wenderno, Velunde, Ruvombe and Doverno have pulled out of the line-up, so their slots fall away. For the space, we'd like the room with a limit of 150. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. The invoice should go to our finance team, and I'll send the reference separately.\n\nThanks a lot for the help!\n\nCheers,\nJulia Sundgaard\nKoivennet Collective",
+   "id": "M37"
+  },
+  {
+   "event": "E59",
+   "sender": "Teemu Dahlroth",
+   "partner": "Zevunde",
+   "change": "",
+   "subject": "Booking: Ocean Tech Investor Mixer",
+   "body": "Hi there,\n\nSorry for the slow reply, half the office has been down with a cold. This is about Ocean Tech Investor Mixer, which we've been planning with two of our portfolio teams. Our date is two days before the last day.\n\nLast year we ended up with around 43 at a similar evening in Tampere, and the coffee ran out. For the space, we have our eyes on your fourth biggest room. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Naomi M, Julia E, Grace A, Tobias V, Rafael V, Petra T, Nils K, Emilia F, Chloe T, Magnus T, Petra A, Zofia F, Marek K, Leila R, Eero K, Janne J, Petra D, Chen T, Chen B, Leila J, Ethan L, Arvid B, Kofi S, Marta L, Fatima V, Amara G, Nils D, Rasmus T, Magnus L, Leila G, Astrid N, Pavel T, Ingrid J, Lucia D, Noora V, Noah T, Riikka H, Carmen M, Noora M, Grace P, Yasmin G, Samir P, Clara K. From the web form: Hanna V, Elena B, Marek M, Samir R, Nils K, Amara G, Nadia D, Aino M, Omar B, Olivia R, Nils F, Yusuf R, Ingrid S, Grace A, Marta L, Liisa B, Rasmus T, Outi T, Carmen G, Clara S, Janne E, Petra B, Leila G, Pekka R, Kofi S, Chloe T, Viktor P, Arvid B, Maria D, Rafael V, Andrei P, Outi M, Yasmin G, Magnus T, Marta E, Astrid V, Pavel J, Sofia E, Grace T, Ingrid J, Chen T, Elena F, Magnus L, Magnus P, Marek N. From our partner manager: Sofia B, Ethan R, Hanna E, Carmen H, Pavel J, Samir R, Karim S, Magnus P, Petra A, Oskar T, Lukas N, Nils D, Marek R, Hugo F, Ingrid S, Carmen M, Hanna V, Elena F, Leila R, Marek V, Petra B, Astrid N, Nils T, Astrid V, Karim V, Daniel D, Omar D, Aino D, Leila J, Zofia E, Astrid T, Yusuf A, Aino M, Yasmin M, Riikka H, Maria D, Tobias V. These people have since cancelled: Marek V, Outi M, Marek R, Daniel D, Omar B, Janne J, Karim S, Magnus T. Everyone else is coming, and nobody new. Our crew arrives at 15:35. They need 25 minutes for the furniture and 10 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Ruvombe, Lumbilo, Quorettiq, Lumbombe, Yrsandry, Brimyndle, Jarnerno, Koivovar, Tarnavix, Koivettiq, Quorerno, Nuxagra, Tarnagra, Jarnettiq, Gallulta, Jarnovar, Oskandry, Dovyndle, Hestettiq, Jarnavix, Hestavix, Mirkennet, Gallandry, Hesterno, Skelisk, Yrsovar, Gallunde, Skelilo, Velilo, Pellerno, Lumbunde, Fennerno, Zevandry, Gallennet, Nuxyndle, Hestunde, Fennulta. We finish with 15 minutes for drinks. Since then Fennulta, Jarnerno, Lumbilo and Yrsovar have pulled out of the line-up, so their slots fall away. The invoice should go to our finance team, and I'll send the reference separately. If somebody could show us how the lights work on the day, that would be great.\n\nThat should be all from our side.\n\nKind regards,\nTeemu Dahlroth\nZevunde",
+   "id": "M38"
+  },
+  {
+   "event": "E51",
+   "sender": "Jonas Santorel",
+   "partner": "Hestorra Systems",
+   "change": "time",
+   "subject": "Side event booking, Climate Tech Founder Meetup",
+   "body": "Hi there,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. We're calling it Climate Tech Founder Meetup. The idea is short talks first and plenty of time to talk afterwards. We can get into the room at 16:00. Setting up takes 35 minutes and the sound check another 15, and then we open the doors, which is our start time. Each startup gets 10 minutes on stage, changeover included, in this order: Brimavix, Dovombe, Koivunde, Wendennet, Lumberno, Velandry, Tarnisk, Oskavix, Hestennet, Nuxombe, Brimandry, Brimettiq. After the last one there are 40 minutes of mingling, and then we close. Since then Brimandry, Hestennet and Oskavix have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Chen S, Hanna B, Lucia M, Outi M, Eero T, Jonas A, Ville E, Arvid H, Samir E, Noora P, Rafael H, Outi E, Omar R, Chloe A, Riikka K, Olivia E, Marek T, Mina N, Nadia P, Irina B, Rasmus K, Marta H, Yasmin B, Magnus F, Yasmin A, Olivia N, Andrei F, Hanna D, Omar N, Jonas F, Lucia B, Freja D, Kasper P, Teemu N, Freja J, Jonas K, Priya R, Nadia S, Yusuf H, Ingrid L, Liam J, Oskar K, Carmen A, Mateo D, Priya B, Zofia R, Kofi L, Lukas B, Andrei P, Nils T, Jonas D, Liisa L, Marta R, Teemu E, Diego T, Viktor N, Marek V, Diego M. From the web form: Lukas L, Oskar K, Viktor L, Jonas A, Nils B, Viktor E, Diego T, Andrei T, Aino K, Mateo K, Ethan K, Andrei K, Magnus A, Mina G, Yasmin V, Lukas A, Jonas K, Hanna R, Freja M, Freja J, Mina N, Mateo B, Diego G, Viktor A, Chloe F, Rafael T, Pavel B, Noora P, Viktor S, Andrei A, Amara V, Irina N, Carmen A, Lucia B, Rafael H, Teemu E, Ingrid N, Amara D, Diego M, Hanna D, Janne P, Omar T, Astrid A, Liisa E, Marek V, Maria L, Fatima L, Hugo K, Nadia S, Freja T, Yasmin A, Naomi D, Pekka J, Sofia T. From our partner manager: Noah T, Rafael T, Pekka N, Freja T, Hanna N, Andrei P, Teemu F, Mateo B, Ethan K, Rasmus K, Lucia N, Viktor A, Chloe A, Aino K, Chloe F, Olivia E, Rasmus E, Irina N, Pekka J, Zofia R, Outi M, Aino N, Noora M, Emilia K, Marta H, Eero R, Pekka G, Viktor V, Magnus F, Naomi R, Hugo H, Mina G, Amara L, Chloe B, Priya B, Liisa K, Olivia N, Fatima K, Jonas D, Noora V, Irina B, Viktor R, Mateo D, Eero T, Kofi D, Maria J, Marta R, Nadia P. These people have since cancelled: Jonas D, Lucia B, Pekka G, Pavel B, Eero T. Everyone else is coming, and nobody new.\n\nA few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. If somebody could show us how the lights work on the day, that would be great. I tried to add this in the partner portal, but it logged me out twice. Our date is the opening day. We'd like your biggest room. Our designer will send the logo in the right format by the end of the week.\n\nPS. We've just agreed to finish 10 minutes earlier than that. The start stays as it is.\n\nShout if you need more from us.\n\nAll the best,\nJonas Santorel\nHestorra Systems",
+   "id": "M39"
+  },
+  {
+   "event": "E26",
+   "sender": "Samir Kivimaro",
+   "partner": "Doverno Oy",
+   "change": "",
+   "subject": "Climate Tech Pitch Session",
+   "body": "Hei Marika,\n\nWe're really pleased to be part of the side programme this year. We're calling it Climate Tech Pitch Session. The idea is short talks first and plenty of time to talk afterwards. Our date is the opening day. We'd like your second biggest room.\n\nOur designer will send the logo in the right format by the end of the week. Last year we ended up with around 60 at a similar evening in Tampere, and the coffee ran out. If somebody could show us how the lights work on the day, that would be great. We can get into the room at 15:45. Setting up takes 40 minutes and the sound check another 25, and then we open the doors, which is our start time. The line-up, with 10 minutes for each team and no breaks: Ruvovar, Oskovar, Zevilo, Fennerno, Yrsavix, Wendettiq, Velagra, Gallavix, Pellagra, Jarnorra, Zevyndle, Oskagra, Brimagra, Yrsyndle. We finish with 15 minutes for drinks. Since then Wendettiq, Velagra, Oskovar and Yrsyndle have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Pekka V, Sofia N, Grace S, Hanna J, Marek K, Zofia M, Oskar D, Elena E, Karim A, Mateo G, Samir E, Tobias N, Yasmin P, Carmen V, Irina P, Liisa E, Jonas E, Viktor B, Zofia G, Viktor K, Ethan F, Ingrid E, Ethan K, Pavel M, Pekka H, Lukas P, Marta H. From the web form: Ethan A, Priya J, Yusuf A, Amara M, Oskar D, Chloe D, Grace S, Teemu J, Aino F, Hanna E, Yusuf D, Ville L, Hanna B, Samir G, Sofia B, Nils D, Carmen V, Liisa E, Yasmin L. From our partner manager: Lucia F, Yusuf A, Viktor B, Ingrid E, Priya J, Ethan F, Yusuf D, Hanna P, Noah N, Karim E, Jonas E, Pekka H, Astrid R, Karim J, Marta H, Pekka V, Yasmin P, Amara M, Lukas P, Nils D, Liisa G, Hanna A. These people have since cancelled: Samir E, Yusuf D, Zofia M. Everyone else is coming, and nobody new. We're still arguing about the playlist, so ignore anything my colleagues send you about music.\n\nShout if you need more from us.\n\nKind regards,\nSamir Kivimaro\nDoverno Oy",
+   "id": "M40"
+  },
+  {
+   "event": "E54",
+   "sender": "Arvid Iskander",
+   "partner": "Wendandry",
+   "change": "time",
+   "subject": "Our side event: Education Workshop",
+   "body": "Dear Marika,\n\nThanks for the quick call last week, it helped us a lot. We're calling it Education Workshop. The idea is short talks first and plenty of time to talk afterwards. The smallest of your rooms that fits 99 would be right for us. Our crew arrives at 14:00. They need 25 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Nuxandry, Wendisk, Yrsovar, Tarnyndle, Hestavix, Quorettiq, Hesterno, Tarnilo, Fennovar, Mirkombe, Skelennet, Hestovar, Pellisk, Wendavix, Velettiq, Oskennet, Wendunde, Ruvettiq, Fennyndle. We finish with 60 minutes for drinks. Since then Hestovar, Fennyndle, Hesterno and Yrsovar have pulled out of the line-up, so their slots fall away.\n\nWe'd rather not have the session filmed, as a few of the founders are still in stealth. Our date is three days after the opening day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Mina N, Astrid S, Marta T, Elena T, Riikka R, Karim A, Freja S, Emilia F, Liam L, Noah H, Nils J, Samir P, Noah T, Clara H, Daniel P, Hugo J, Yasmin R, Emilia K, Lucia M, Daniel D, Arvid N, Nadia G, Chloe A, Nadia J, Arvid D, Diego H, Olivia G, Clara E, Samir V, Priya S, Irina N, Elena D, Marek A, Rafael R, Zofia J, Omar G, Grace G, Diego S, Riikka F, Magnus G, Pavel R, Grace H, Jonas B, Lukas S, Maria V. From the web form: Liisa R, Chloe S, Fatima V, Ethan G, Sofia B, Liisa V, Karim A, Arvid N, Eero F, Nadia J, Magnus G, Samir P, Andrei H, Lukas N, Grace H, Liam P, Freja S, Petra H, Clara R, Clara H, Emilia K, Amara M, Omar G, Priya S, Teemu N, Jonas J, Rafael R, Elena D, Ethan F, Teemu S, Riikka F, Carmen J, Diego K, Yasmin R, Daniel P, Elena E, Naomi G, Julia V, Priya E, Tobias A, Zofia J, Grace G. From our partner manager: Clara R, Liisa N, Marta T, Freja V, Grace M, Magnus P, Teemu S, Elena L, Andrei H, Liam P, Eero F, Nils J, Marta P, Chen R, Marek A, Petra H, Noah H, Fatima J, Andrei D, Naomi G, Carmen N, Julia V, Amara K, Emilia N, Astrid S, Mateo A, Yusuf H, Liam G, Lucia N, Ethan S, Teemu M, Noah M, Emilia S, Chloe S, Noora B, Noora H. These people have since cancelled: Noora H, Carmen N, Clara E. Everyone else is coming, and nobody new. Our own crew of 3 will come a bit earlier to set things up, and they don't need chairs. We'll print the name badges ourselves.\n\nPS. The timing has just shifted on our side. Start and end both move 10 minutes earlier, everything else stays.\n\nThanks a lot for the help!\n\nAll the best,\nArvid Iskander\nWendandry",
+   "id": "M41"
+  },
+  {
+   "event": "E23",
+   "sender": "Teemu Costrini",
+   "partner": "Jarnerno Labs",
+   "change": "date",
+   "subject": "Our side event: Education Briefing",
+   "body": "Hi there,\n\nWe're really pleased to be part of the side programme this year. Education Briefing is the working title and I think it will stay that way. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Samir R, Zofia A, Yusuf N, Lucia A, Tobias M, Yusuf G, Emilia F, Hugo N, Lucia R, Zofia V, Rafael B, Outi V, Emilia A, Viktor P, Freja V, Noah J, Andrei J, Pekka M, Irina F, Rasmus T, Magnus K. From the web form: Lucia A, Lucia R, Yusuf N, Omar P, Hugo E, Marek V, Diego V, Petra A, Zofia A, Pekka M, Mateo G, Janne K, Daniel L, Marek R, Liisa L, Rafael K, Lukas T. From our partner manager: Omar V, Marek V, Zofia V, Lukas T, Petra F, Hugo J, Karim D, Freja V, Liisa L, Marek R, Freja B, Sofia R, Hanna J, Hugo E, Liam T, Viktor P, Andrei J, Samir R, Mateo P. These people have since cancelled: Yusuf N, Lucia R, Mateo P, Outi V, Karim D, Viktor P, Pekka M. Everyone else is coming, and nobody new. For the space, we'd like the room with a limit of 40.\n\nWe can get into the room at 09:35. Setting up takes 30 minutes and the sound check another 25, and then we open the doors, which is our start time. Each startup gets 5 minutes on stage, changeover included, in this order: Skelerno, Nuxisk, Brimennet, Koivombe, Ruvavix, Zevovar, Ruvagra, Velerno, Quorilo, Gallorra, Tarnisk, Koivunde, Yrsulta, Fennettiq, Wendorra. After the last one there are 30 minutes of mingling, and then we close. Since then Koivombe, Velerno and Koivunde have pulled out of the line-up, so their slots fall away. Our date is two days before the last day. Our own crew of 6 will come a bit earlier to set things up, and they don't need chairs. If somebody could show us how the lights work on the day, that would be great.\n\nOne change since I started writing this: it has to be one day earlier than I wrote above.\n\nLooking forward to it.\n\nThanks,\nTeemu Costrini\nJarnerno Labs",
+   "id": "M42"
+  },
+  {
+   "event": "E39",
+   "sender": "Viktor Costrini",
+   "partner": "Quoryndle",
+   "change": "",
+   "subject": "Language AI Showcase",
+   "body": "Hei Marika,\n\nAs promised, here is everything for our side event in one place. This is about Language AI Showcase, which we've been planning with two of our portfolio teams. Our crew arrives at 14:10. They need 30 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. Each startup gets 5 minutes on stage, changeover included, in this order: Ruvyndle, Quorandry, Tarnorra, Brimovar, Fennagra, Velulta, Velorra, Tarnombe, Yrsorra, Wendennet, Nuxisk, Hestagra, Skelulta, Yrsavix, Koivisk, Mirkennet, Skelombe, Velyndle. After the last one there are 55 minutes of mingling, and then we close. Since then Nuxisk, Tarnombe, Yrsavix and Fennagra have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Karim M, Jonas G, Andrei V, Marta M, Pekka D, Zofia M, Petra N, Omar M, Oskar V, Ville M, Outi B, Riikka G, Nils B, Jonas L, Tobias E, Kasper V. From the web form: Karim M, Kofi P, Chloe A, Rasmus E, Nils F, Amara G, Tobias E, Grace N, Astrid E, Aino S, Amara N, Yasmin V, Amara D, Oskar V, Ingrid M, Riikka G, Chen D. From our partner manager: Daniel N, Omar M, Grace N, Nils F, Kasper V, Noah B, Amara N, Maria K, Amara G, Elena N, Samir L, Rafael R, Rasmus E, Rafael V, Amara D, Fatima H, Jonas J, Outi B, Yasmin V. These people have since cancelled: Omar M, Daniel N, Maria K, Astrid E, Fatima H. Everyone else is coming, and nobody new.\n\nOur own crew of 2 will come a bit earlier to set things up, and they don't need chairs. We're still arguing about the playlist, so ignore anything my colleagues send you about music. Please give us the smallest room that can take 41. We'd like to do it the day after the opening day. I tried to add this in the partner portal, but it logged me out twice. Last year we ended up with around 28 at a similar evening in Tampere, and the coffee ran out.\n\nLooking forward to it.\n\nAll the best,\nViktor Costrini\nQuoryndle",
+   "id": "M43"
+  },
+  {
+   "event": "E27",
+   "sender": "Viktor Harjula",
+   "partner": "Mirkombe Ventures",
+   "change": "",
+   "subject": "Deep Tech Pitch Session at Northbeam",
+   "body": "Hello Northbeam team,\n\nHope the preparations are going well and that you're getting some sleep. Our event is Deep Tech Pitch Session, and we'd like to keep the mood relaxed. Our crew arrives at 11:45. They need 50 minutes for the furniture and 10 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Dovunde, Jarnulta, Oskombe, Skelombe, Fennisk, Pellilo, Lumbombe, Zevombe, Tarnovar, Dovombe, Ruvombe, Skelennet, Tarnyndle, Brimyndle, Nuxunde, Tarnandry, Ruvorra, Wenderno, Wendettiq, Mirkunde, Yrsombe, Lumbovar, Mirkisk, Oskovar, Hestandry. We finish with 30 minutes for drinks. Since then Oskovar and Skelombe have pulled out of the line-up, so their slots fall away. The smallest of your rooms that fits 83 would be right for us. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Amara L, Samir L, Olivia L, Leila D, Zofia D, Mina G, Omar S, Janne M, Eero F, Arvid A, Nils J, Rafael A, Kofi K, Mateo L, Fatima E, Ethan L, Fatima G, Diego L, Priya N, Rasmus G, Janne D, Samir R, Naomi G, Magnus N, Marta E, Chen E, Riikka A, Irina T, Irina H, Liisa J. From the web form: Rafael V, Noora L, Chloe S, Diego R, Kofi K, Mina F, Eero B, Sofia L, Nils J, Priya N, Fatima M, Lucia N, Irina T, Omar S, Viktor H, Clara M, Clara A, Elena L, Chen E, Arvid P, Karim H, Chloe A, Clara T, Pekka G, Jonas P, Leila L, Magnus V, Pavel L. From our partner manager: Clara T, Leila L, Marta E, Noora L, Samir R, Julia L, Kasper G, Oskar G, Jonas P, Rafael V, Ingrid N, Mina F, Naomi P, Pavel L, Eero G, Diego R, Mateo P, Fatima G, Viktor M, Viktor V, Rafael A, Karim H, Chloe A, Elena D, Noora J, Amara L, Fatima E, Hanna H, Clara A. These people have since cancelled: Magnus N, Elena D, Naomi P, Samir L, Pekka G. Everyone else is coming, and nobody new.\n\nIs there a coat rack nearby? It tends to rain sideways at that time of year. Our date is two days after the opening day. One of our speakers flies in the night before and may ask you about parking.\n\nLooking forward to it.\n\nBest,\nViktor Harjula\nMirkombe Ventures",
+   "id": "M44"
+  },
+  {
+   "event": "E58",
+   "sender": "Kasper Sundgaard",
+   "partner": "Pellavix Systems",
+   "change": "time",
+   "subject": "Creator Economy Investor Mixer at Northbeam",
+   "body": "Good morning,\n\nWe're really pleased to be part of the side programme this year. This is about Creator Economy Investor Mixer, which we've been planning with two of our portfolio teams. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Elena L, Jonas N, Samir S, Chen V, Andrei E, Nadia N, Viktor L, Emilia T, Julia G, Nils E, Noah P, Carmen T, Naomi G, Aino H, Daniel A, Chloe R, Naomi T, Marek A, Pavel S, Liam S, Karim A, Astrid N, Astrid P. From the web form: Jonas N, Nils E, Daniel A, Zofia N, Lucia A, Magnus V, Priya F, Fatima K, Karim T, Yasmin T, Marek P, Jonas B, Liisa A, Zofia L, Andrei E, Nadia E, Lucia P, Nadia N, Outi E, Emilia J, Liisa B, Zofia P, Astrid S, Jonas K, Ville A, Noah V, Aino N, Teemu N. From our partner manager: Tobias E, Naomi T, Priya F, Riikka L, Karim T, Teemu N, Pavel S, Samir S, Chloe R, Astrid N, Lucia A, Freja R, Freja A, Karim E, Jonas R, Liisa A, Zofia N, Naomi G, Fatima N, Viktor L, Ville A. These people have since cancelled: Teemu N, Aino N, Ville A. Everyone else is coming, and nobody new. Our date is two days before the last day.\n\nOur designer will send the logo in the right format by the end of the week. Last year we ended up with around 34 at a similar evening in Tampere, and the coffee ran out. I keep forgetting the names of your rooms, but we want the one that takes up to 60. We can get into the room at 16:25. Setting up takes 25 minutes and the sound check another 10, and then we open the doors, which is our start time. The line-up, with 10 minutes for each team and no breaks: Oskisk, Skelunde, Quorombe, Velorra, Nuxorra, Jarnombe, Quorunde, Koivyndle, Koivisk, Lumbagra, Velandry, Pellorra, Koivettiq, Fennyndle, Jarnorra. We finish with 20 minutes for drinks. Since then Skelunde and Oskisk have pulled out of the line-up, so their slots fall away. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself.\n\nPS. We've just agreed to finish 15 minutes earlier than that. The start stays as it is.\n\nLet me know if anything is missing.\n\nAll the best,\nKasper Sundgaard\nPellavix Systems",
+   "id": "M45"
+  },
+  {
+   "event": "E36",
+   "sender": "Liisa Iskander",
+   "partner": "Koivulta",
+   "change": "",
+   "subject": "Details for Legal Tech Fireside Chat",
+   "body": "Dear Marika,\n\nI finally got an answer from everyone on our side, so here we go. The event is called Legal Tech Fireside Chat, and it's mostly aimed at people who already know the field. Our date is the opening day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Noah D, Omar T, Marta J, Omar G, Emilia N, Maria V, Sofia V, Kasper K, Maria T, Nils L, Mina S, Maria P, Riikka N, Janne M, Ingrid J, Kofi B. From the web form: Pavel L, Irina L, Emilia K, Mateo E, Diego M, Ingrid J, Maria P, Diego N, Kasper E, Omar G, Grace M, Astrid N, Andrei J, Yusuf F, Lukas R, Lukas D, Kasper K, Chloe R, Ville B, Freja A, Liam B, Mateo M, Kofi K, Leila E, Maria V, Pekka J. From our partner manager: Liam A, Kasper M, Omar T, Marta J, Liisa N, Kofi K, Priya T, Pekka J, Oskar D, Janne M, Noah H, Diego M, Emilia K, Daniel L, Andrei J, Grace M, Maria T, Noah D, Riikka N, Marta B, Emilia A, Ville H. These people have since cancelled: Kofi B, Maria V, Ville H. Everyone else is coming, and nobody new.\n\nWe'd like your third biggest room. We can get into the room at 14:25. Setting up takes 20 minutes and the sound check another 20, and then we open the doors, which is our start time. Each startup gets 5 minutes on stage, changeover included, in this order: Pellovar, Koivombe, Jarnovar, Koivagra, Brimavix, Hestennet, Skelilo, Quorisk, Hestavix, Quorandry, Oskovar, Hestulta, Koivorra, Lumbovar, Quorombe, Fennilo, Jarnombe, Yrsandry, Jarnerno, Fennorra, Tarnettiq, Oskombe, Fennandry, Gallettiq, Pellisk, Hestovar, Gallorra, Pellyndle, Nuxisk, Yrsorra, Velunde. After the last one there are 45 minutes of mingling, and then we close. Since then Lumbovar, Koivorra, Nuxisk and Yrsorra have pulled out of the line-up, so their slots fall away. We'll bring two roll-up banners and a small demo table. Our own crew of 4 will come a bit earlier to set things up, and they don't need chairs. I tried to add this in the partner portal, but it logged me out twice. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself.\n\nShout if you need more from us.\n\nKind regards,\nLiisa Iskander\nKoivulta",
+   "id": "M46"
+  },
+  {
+   "event": "E08",
+   "sender": "Tobias Varga-Holm",
+   "partner": "Lumbandry Works",
+   "change": "guests",
+   "subject": "Health Data Workshop at Northbeam",
+   "body": "Hello,\n\nSorry for the slow reply, half the office has been down with a cold. We're calling it Health Data Workshop. The idea is short talks first and plenty of time to talk afterwards. I keep forgetting the names of your rooms, but we want the one that takes up to 40. We'd like to do it the day before the last day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Carmen T, Jonas G, Mina T, Kofi J, Ingrid F, Tobias K, Mateo P, Omar D, Noah D, Petra G, Rasmus J, Jonas N, Aino N, Samir B, Eero R, Arvid V, Olivia L, Naomi P, Astrid H. From the web form: Hanna K, Marek J, Yusuf L, Astrid A, Mateo P, Marek B, Grace A, Nadia D, Ethan T, Carmen D, Astrid H, Hugo T, Eero R, Amara V, Pekka F, Lukas R, Samir S, Arvid G, Carmen T, Priya M, Lukas S, Ville E, Clara A, Mina L, Samir B. From our partner manager: Arvid G, Rasmus J, Jonas N, Arvid V, Jonas G, Mina L, Lukas E, Ingrid F, Noora L, Clara A, Arvid B, Astrid A, Olivia R, Pekka J, Daniel L, Aino V, Marta D, Astrid N, Samir S, Nadia D, Priya M. These people have since cancelled: Ingrid F, Mateo P, Yusuf L, Lukas S, Lukas E, Amara V. Everyone else is coming, and nobody new.\n\nA few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. We're still arguing about the playlist, so ignore anything my colleagues send you about music. We can get into the room at 09:25. Setting up takes 40 minutes and the sound check another 10, and then we open the doors, which is our start time. The line-up, with 5 minutes for each team and no breaks: Oskandry, Ruvorra, Oskovar, Nuxunde, Tarnorra, Zevavix, Gallerno, Gallagra, Quorisk, Yrsyndle, Lumbagra, Oskunde, Fennandry, Pellilo, Jarnagra, Yrsandry, Lumbandry, Tarnunde, Ruvunde, Skelombe, Hestombe, Brimilo, Lumbennet, Ruvavix, Pellisk, Fennyndle, Hestagra, Quorilo, Quorandry. We finish with 35 minutes for drinks. Since then Oskunde and Skelombe have pulled out of the line-up, so their slots fall away. We'd need a projector and 4 microphones, handheld if possible. Our own crew of 3 will come a bit earlier to set things up, and they don't need chairs.\n\nUpdate before I send this: we'll be 3 fewer than the lists above give.\n\nLooking forward to it.\n\nCheers,\nTobias Varga-Holm\nLumbandry Works",
+   "id": "M47"
+  },
+  {
+   "event": "E53",
+   "sender": "Petra Sundgaard",
+   "partner": "Fennunde Systems",
+   "change": "",
+   "subject": "Booking: Legal Tech Workshop",
+   "body": "Good morning,\n\nWe're really pleased to be part of the side programme this year. The event is called Legal Tech Workshop, and it's mostly aimed at people who already know the field. Our date is three days after the opening day.\n\nWe're still arguing about the playlist, so ignore anything my colleagues send you about music. Our crew arrives at 07:40. They need 30 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. Each startup gets 5 minutes on stage, changeover included, in this order: Brimerno, Zevunde, Mirkisk, Quorulta, Koivisk, Nuxulta, Gallennet, Gallettiq, Tarnandry, Velavix, Zeverno, Skelorra, Wendagra, Velilo, Mirkyndle. After the last one there are 40 minutes of mingling, and then we close. Since then Quorulta, Zeverno, Skelorra and Gallennet have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Aino R, Noora L, Ingrid G, Yasmin N, Kasper J, Ville H, Hanna N, Sofia S, Ville V, Ville L, Priya M, Magnus E, Olivia V, Noah E, Amara V. From the web form: Kofi G, Andrei G, Carmen L, Karim L, Amara V, Noora L, Mina N, Olivia S, Noah E, Sofia S, Kofi N, Olivia G, Priya F, Ingrid B. From our partner manager: Outi H, Kofi N, Kasper J, Ville L, Nadia K, Elena E, Chen H, Ville H, Priya K, Andrei G, Kofi V, Olivia G, Priya F, Mina H, Liam E, Olivia V, Fatima K. These people have since cancelled: Kasper J, Ingrid B, Elena E, Noora L, Ingrid G, Carmen L. Everyone else is coming, and nobody new. I keep forgetting the names of your rooms, but we want the one that takes up to 40. If somebody could show us how the lights work on the day, that would be great.\n\nShout if you need more from us.\n\nCheers,\nPetra Sundgaard\nFennunde Systems",
+   "id": "M48"
+  },
+  {
+   "event": "E25",
+   "sender": "Rasmus Varga-Holm",
+   "partner": "Skelisk Collective",
+   "change": "",
+   "subject": "Booking: Food Systems Fireside Chat",
+   "body": "Hei Marika,\n\nI finally got an answer from everyone on our side, so here we go. Food Systems Fireside Chat is the working title and I think it will stay that way. The smallest of your rooms that fits 146 would be right for us.\n\nA few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Liisa L, Grace K, Hanna E, Hugo B, Sofia S, Yasmin H, Chen P, Karim A, Elena S, Lukas H, Daniel F, Elena D, Naomi R, Samir M, Samir J, Pekka B, Carmen K, Samir G, Viktor V, Mateo L, Andrei V. From the web form: Hanna D, Outi J, Clara M, Karim A, Clara R, Hanna E, Sofia B, Emilia E, Grace F, Naomi G, Olivia S, Samir J, Mina P, Samir M, Teemu L, Nils R, Lukas E, Liisa R, Emilia L, Elena S, Olivia A, Lucia N, Leila E, Yasmin E, Nadia K, Yasmin L, Outi D, Pekka B, Naomi L, Petra N, Karim R, Nils D, Eero N. From our partner manager: Viktor V, Sofia S, Grace K, Naomi G, Karim F, Leila E, Nadia K, Janne K, Nils D, Olivia S, Hugo B, Petra K, Astrid A, Kofi G, Nils R, Olivia A, Lukas H, Teemu L, Omar D, Grace P, Ingrid B, Riikka H, Aino H, Ethan P, Liisa L, Liisa K, Liisa R, Zofia D, Hanna D, Teemu F. These people have since cancelled: Samir J, Carmen K, Yasmin L, Astrid A, Clara M, Yasmin H, Ethan P, Mateo L. Everyone else is coming, and nobody new. Our crew arrives at 07:25. They need 45 minutes for the furniture and 25 for the screens, and the event starts as soon as they're done. Each startup gets 5 minutes on stage, changeover included, in this order: Yrsavix, Zevovar, Skelandry, Nuxerno, Zevagra, Gallisk, Quoryndle, Wendandry, Brimagra, Oskunde, Brimunde, Pellyndle, Wendavix, Oskorra, Oskovar, Mirkavix, Koivyndle, Pellettiq, Fennennet, Mirkombe, Fennettiq. After the last one there are 20 minutes of mingling, and then we close. Since then Wendavix and Zevovar have pulled out of the line-up, so their slots fall away. We'd like to do it the day after the opening day. One of our speakers flies in the night before and may ask you about parking.\n\nShout if you need more from us.\n\nThanks,\nRasmus Varga-Holm\nSkelisk Collective",
+   "id": "M49"
+  },
+  {
+   "event": "E42",
+   "sender": "Oskar Achterby",
+   "partner": "Velunde Partners",
+   "change": "guests",
+   "subject": "Health Data Fireside Chat",
+   "body": "Hello Northbeam team,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. We're calling it Health Data Fireside Chat. The idea is short talks first and plenty of time to talk afterwards. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Samir S, Liisa M, Amara H, Clara S, Olivia E, Noora N, Freja A, Eero H, Nadia B, Priya B, Janne V, Grace L, Noora M, Ingrid T, Eero R, Riikka K, Freja H, Samir E, Marta H, Teemu B, Pekka K, Karim E, Magnus B, Yasmin V, Karim P. From the web form: Zofia N, Janne S, Liisa V, Olivia L, Julia M, Teemu B, Rafael H, Maria R, Carmen R, Chen N, Julia V, Noora N, Diego M, Oskar S. From our partner manager: Yasmin V, Yusuf M, Marta H, Riikka M, Janne S, Oskar S, Outi V, Liisa M, Julia M, Maria R, Ingrid T, Fatima J, Diego L, Nadia B, Eero R, Marta V, Samir S, Freja H, Priya B, Liisa V. These people have since cancelled: Zofia N, Maria R, Noora N. Everyone else is coming, and nobody new.\n\nOne of our speakers flies in the night before and may ask you about parking. We'd like to do it on the last day. We can get into the room at 07:10. Setting up takes 50 minutes and the sound check another 10, and then we open the doors, which is our start time. The line-up, with 10 minutes for each team and no breaks: Hestorra, Jarnilo, Nuxavix, Ruvisk, Hestyndle, Oskettiq, Skelettiq, Fennombe, Nuxilo, Mirkovar, Oskandry, Skelennet. We finish with 55 minutes for drinks. Since then Hestyndle, Jarnilo and Skelettiq have pulled out of the line-up, so their slots fall away. I keep forgetting the names of your rooms, but we want the one that takes up to 80. If somebody could show us how the lights work on the day, that would be great. Last year we ended up with around 25 at a similar evening in Tampere, and the coffee ran out.\n\nUpdate before I send this: we'll be 1 fewer than the lists above give.\n\nLooking forward to it.\n\nKind regards,\nOskar Achterby\nVelunde Partners",
+   "id": "M50"
+  },
+  {
+   "event": "E02",
+   "sender": "Tobias Torvald",
+   "partner": "Dovettiq Group",
+   "change": "guests",
+   "subject": "Booking: Food Systems Panel",
+   "body": "Hello Northbeam team,\n\nHope the preparations are going well and that you're getting some sleep. Our event is Food Systems Panel, and we'd like to keep the mood relaxed. I keep forgetting the names of your rooms, but we want the one that takes up to 90. We'd like to do it the day before the last day. We can get into the room at 18:20. Setting up takes 40 minutes and the sound check another 20, and then we open the doors, which is our start time. The line-up, with 5 minutes for each team and no breaks: Oskyndle, Jarnulta, Yrsettiq, Koivovar, Pellandry, Jarnavix, Dovyndle, Nuxerno, Lumbettiq, Oskunde, Skelagra, Pellisk, Oskulta, Tarnyndle, Mirkorra, Fennulta, Zevennet. We finish with 30 minutes for drinks. Since then Zevennet, Oskyndle and Lumbettiq have pulled out of the line-up, so their slots fall away.\n\nThree of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Marek V, Marta K, Hanna M, Ingrid S, Chloe H, Carmen V, Sofia D, Kasper L, Mateo K, Noora H, Janne K, Astrid A, Riikka A, Pavel P, Diego A, Liam F, Naomi P, Fatima A, Kofi H, Pavel D, Rasmus T, Eero A, Pekka G, Noora K, Omar N, Rasmus J, Lucia L, Emilia F, Emilia P, Oskar S, Karim K, Pekka D, Diego V, Pavel J, Zofia J, Liam N, Maria L, Nils B, Rafael N. From the web form: Olivia N, Jonas M, Diego A, Andrei S, Nils M, Kofi S, Aino J, Rasmus J, Noah H, Omar A, Grace F, Maria F, Naomi P, Ethan F, Lucia S, Clara N, Grace S, Magnus F, Elena R, Omar B, Ingrid S, Ville E, Hanna M, Sofia M, Daniel M, Yusuf V, Teemu J, Ville S, Arvid F, Kofi H, Astrid A, Janne E, Marta P, Emilia F, Daniel V, Tobias H, Liam F. From our partner manager: Pekka G, Noora H, Pavel D, Eero A, Zofia J, Oskar S, Naomi A, Kofi G, Chloe J, Jonas R, Omar B, Sofia M, Yasmin S, Carmen J, Daniel V, Arvid G, Andrei S, Tobias H, Ville E, Pavel P, Grace J, Maria F, Noora K, Karim K, Outi H, Grace F, Kasper L, Rasmus E, Mina B, Arvid F, Rasmus B, Liam G. These people have since cancelled: Liam G, Grace J, Nils M, Rasmus B. Everyone else is coming, and nobody new. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. Is there a coat rack nearby? It tends to rain sideways at that time of year.\n\nUpdate before I send this: we'll be 1 fewer than the lists above give.\n\nCall me if it's easier to talk it through.\n\nTerveisin,\nTobias Torvald\nDovettiq Group",
+   "id": "M51"
+  },
+  {
+   "event": "E06",
+   "sender": "Kasper Meskanen",
+   "partner": "Tarnunde Systems",
+   "change": "guests",
+   "subject": "Our side event: Construction Tech Fireside Chat",
+   "body": "Hei Marika,\n\nHope the preparations are going well and that you're getting some sleep. The event is called Construction Tech Fireside Chat, and it's mostly aimed at people who already know the field. I keep forgetting the names of your rooms, but we want the one that takes up to 60. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Janne V, Freja G, Irina N, Oskar H, Noah G, Oskar R, Elena G, Teemu D, Outi G, Rasmus M, Amara H, Chen R. From the web form: Magnus F, Rasmus M, Arvid J, Diego D, Petra F, Rafael M, Freja G, Noah G, Janne V, Marek R, Olivia B. From our partner manager: Ville N, Rafael M, Outi G, Amara D, Teemu D, Hanna M, Chen R, Yusuf G, Noah R, Amara H, Rasmus L. These people have since cancelled: Amara H, Petra F, Janne V, Ville N, Elena G, Noah R. Everyone else is coming, and nobody new. We'd like to do it the day after the opening day.\n\nLast year we ended up with around 33 at a similar evening in Tampere, and the coffee ran out. Is there a coat rack nearby? It tends to rain sideways at that time of year. Our crew arrives at 13:40. They need 40 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. Each startup gets 10 minutes on stage, changeover included, in this order: Mirkerno, Quororra, Nuxombe, Zevunde, Ruvandry, Zevennet, Hestovar, Ruvovar. After the last one there are 45 minutes of mingling, and then we close. Since then Mirkerno, Quororra and Zevennet have pulled out of the line-up, so their slots fall away. We'll bring two roll-up banners and a small demo table.\n\nUpdate before I send this: we'll be 2 more than the lists above give.\n\nCall me if it's easier to talk it through.\n\nThanks,\nKasper Meskanen\nTarnunde Systems",
+   "id": "M52"
+  },
+  {
+   "event": "E13",
+   "sender": "Eero Lindqvarn",
+   "partner": "Pellorra Collective",
+   "change": "time",
+   "subject": "Side event booking, Ocean Tech Demo Hour",
+   "body": "Hello,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. We're calling it Ocean Tech Demo Hour. The idea is short talks first and plenty of time to talk afterwards. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Daniel H, Riikka V, Yasmin T, Olivia E, Emilia L, Kofi B, Carmen R, Janne T, Freja R, Mina K, Yusuf F, Ethan V, Tobias K, Outi M, Rafael E, Viktor L, Ville L, Aino J, Zofia H, Marek V, Daniel F, Marta E, Marta B, Arvid J, Tobias F, Mateo P, Magnus H, Grace J, Freja F, Liisa F, Naomi M, Clara F. From the web form: Andrei R, Emilia D, Irina R, Riikka L, Naomi M, Maria R, Marek R, Riikka F, Ethan D, Emilia L, Leila M, Naomi D, Olivia E, Irina E, Priya T, Mina K, Carmen R, Daniel H, Daniel E, Riikka R, Marta B, Magnus K, Daniel K, Aino R, Julia V, Outi J, Marek S, Viktor H, Aino J. From our partner manager: Ethan D, Yasmin T, Teemu F, Hanna L, Tobias H, Daniel E, Naomi D, Viktor H, Oskar M, Nils P, Rafael E, Daniel F, Magnus K, Leila M, Viktor L, Naomi T, Daniel K, Carmen P, Ville A, Pekka H, Arvid M, Maria R, Ethan V, Arvid J, Yusuf E, Irina R, Clara F, Noora F, Amara J, Hugo P, Teemu L, Magnus T, Ville L, Olivia F, Rasmus T. These people have since cancelled: Daniel F, Viktor H, Janne T, Tobias H, Clara F, Julia V, Zofia H. Everyone else is coming, and nobody new. Our date is three days after the opening day.\n\nOur crew arrives at 15:10. They need 45 minutes for the furniture and 20 for the screens, and the event starts as soon as they're done. The line-up, with 10 minutes for each team and no breaks: Lumbennet, Oskettiq, Oskovar, Wendyndle, Ruvombe, Tarnandry, Tarnisk, Jarnandry, Quorulta, Quorerno, Wendandry, Brimavix. We finish with 60 minutes for drinks. Since then Oskovar and Brimavix have pulled out of the line-up, so their slots fall away. For the space, we'd like the room with a limit of 140. We'd rather not have the session filmed, as a few of the founders are still in stealth. We'll print the name badges ourselves.\n\nPS. We've just agreed to finish 15 minutes later than that. The start stays as it is.\n\nLet me know if anything is missing.\n\nCheers,\nEero Lindqvarn\nPellorra Collective",
+   "id": "M53"
+  },
+  {
+   "event": "E32",
+   "sender": "Mina Ovaskari",
+   "partner": "Ruvovar Collective",
+   "change": "room",
+   "subject": "Booking: Food Systems Showcase",
+   "body": "Hei Marika,\n\nWe're really pleased to be part of the side programme this year. The event is called Food Systems Showcase, and it's mostly aimed at people who already know the field. We'd like to do it the day before the last day.\n\nA few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. Our own crew of 5 will come a bit earlier to set things up, and they don't need chairs. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Ville T, Pavel K, Irina N, Andrei L, Aino T, Ethan B, Mina V, Tobias D, Oskar E, Jonas R, Magnus A, Andrei B, Liisa K, Daniel A, Leila G, Nadia J, Jonas E. From the web form: Amara K, Clara A, Emilia V, Karim J, Aino T, Tobias D, Irina N, Kofi S, Ethan B, Julia V, Teemu G, Mateo L, Pekka B. From our partner manager: Amara K, Pavel K, Jonas E, Olivia J, Magnus A, Jonas R, Karim R, Irina V, Arvid N, Oskar E, Andrei L. These people have since cancelled: Irina N, Ethan B, Clara A. Everyone else is coming, and nobody new. I keep forgetting the names of your rooms, but we want the one that takes up to 140. Our crew arrives at 13:25. They need 40 minutes for the furniture and 10 for the screens, and the event starts as soon as they're done. The line-up, with 10 minutes for each team and no breaks: Lumbandry, Ruverno, Skelerno, Koivilo, Dovettiq, Yrsorra, Zevorra, Gallyndle, Wendombe, Yrsovar, Oskorra, Nuxerno, Ruvandry, Hestunde, Oskunde, Dovavix. We finish with 15 minutes for drinks. Since then Ruvandry, Dovavix and Gallyndle have pulled out of the line-up, so their slots fall away. We'll print the name badges ourselves.\n\nPS. We talked it over at lunch and would rather have Kuusi Hall.\n\nLooking forward to it.\n\nTerveisin,\nMina Ovaskari\nRuvovar Collective",
+   "id": "M54"
+  },
+  {
+   "event": "E52",
+   "sender": "Rasmus Meskanen",
+   "partner": "Oskovar Collective",
+   "change": "",
+   "subject": "Hardware Networking Hour",
+   "body": "Hei Marika,\n\nSorry for the slow reply, half the office has been down with a cold. Hardware Networking Hour is the working title and I think it will stay that way. We can get into the room at 17:15. Setting up takes 40 minutes and the sound check another 25, and then we open the doors, which is our start time. The line-up, with 10 minutes for each team and no breaks: Mirkunde, Lumbovar, Lumbulta, Yrsovar, Oskombe, Jarnyndle, Koivandry, Pellorra, Gallagra, Gallandry, Jarnennet, Skelulta, Wendandry, Koivavix, Hestorra, Yrsilo. We finish with 20 minutes for drinks. Since then Oskombe, Koivandry, Pellorra and Mirkunde have pulled out of the line-up, so their slots fall away.\n\nOne of our speakers flies in the night before and may ask you about parking. Our own crew of 5 will come a bit earlier to set things up, and they don't need chairs. We'll print the name badges ourselves. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Pekka T, Olivia J, Oskar T, Liam R, Carmen E, Aino L, Naomi D, Janne P, Chen K, Teemu S, Lucia S, Yusuf T, Viktor P, Marek B, Priya T, Liisa S, Freja T, Clara V. From the web form: Riikka B, Arvid V, Rasmus B, Andrei S, Liisa B, Petra K, Karim H, Irina N, Marek B, Lucia F, Yusuf T, Teemu S, Oskar T, Arvid N, Diego R, Naomi P, Lucia J, Viktor P, Liisa S, Riikka T, Liam R. From our partner manager: Rasmus B, Marta G, Riikka T, Samir M, Ethan M, Daniel F, Priya N, Lucia S, Marta B, Andrei S, Fatima D, Chen N, Kasper S, Petra E, Petra K, Carmen E, Clara V, Maria E, Janne A, Yusuf P, Diego R, Hanna K, Chen K, Freja T, Yasmin B, Noora V. These people have since cancelled: Irina N, Ethan M, Daniel F, Petra E, Chen K, Lucia F, Clara V. Everyone else is coming, and nobody new. Our date is two days after the opening day. Please give us the smallest room that can take 49. Our designer will send the logo in the right format by the end of the week.\n\nLooking forward to it.\n\nKind regards,\nRasmus Meskanen\nOskovar Collective",
+   "id": "M55"
+  },
+  {
+   "event": "E34",
+   "sender": "Kasper Torvald",
+   "partner": "Mirkulta",
+   "change": "",
+   "subject": "Cyber Security Workshop at Northbeam",
+   "body": "Hello,\n\nWe're really pleased to be part of the side programme this year. The event is called Cyber Security Workshop, and it's mostly aimed at people who already know the field. Our crew arrives at 12:00. They need 50 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. The line-up, with 5 minutes for each team and no breaks: Dovulta, Skelerno, Oskorra, Yrsisk, Fennettiq, Fennovar, Oskyndle, Velovar, Lumbovar, Yrsyndle, Mirkisk, Koivombe, Tarnunde, Velennet, Fennulta, Velavix, Nuxagra, Mirkerno, Ruvunde, Quoragra, Ruvyndle, Brimennet, Ruvilo. We finish with 60 minutes for drinks. Since then Tarnunde, Velennet, Dovulta and Oskorra have pulled out of the line-up, so their slots fall away. Our date is three days after the opening day. For the space, we'd like the room with a limit of 80.\n\nThe invoice should go to our finance team, and I'll send the reference separately. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Janne B, Pavel S, Marek A, Astrid D, Jonas M, Arvid S, Ville D, Arvid L, Eero T, Liisa H, Clara E, Ethan J, Pavel F, Kofi S, Grace M, Elena L, Leila E, Fatima B, Emilia K, Kasper A, Outi V. From the web form: Magnus N, Magnus R, Irina N, Chloe S, Outi G, Kasper E, Yusuf F, Oskar R, Astrid D, Riikka R, Eero T, Naomi R, Daniel N, Rafael M, Jonas G, Liisa T, Omar L, Priya B, Julia V, Kofi S, Outi V, Grace M, Leila V, Nils A, Zofia N, Julia E, Oskar K, Janne T. From our partner manager: Zofia B, Clara P, Omar L, Leila E, Outi G, Arvid L, Leila V, Clara S, Chloe S, Jonas G, Janne B, Clara R, Petra M, Chen S, Pavel F, Arvid A, Jonas M, Pekka B, Emilia K, Carmen H, Marek A, Julia E, Clara E, Janne T, Tobias J, Lucia H. These people have since cancelled: Magnus N, Irina N, Leila V, Arvid S, Outi G, Outi V, Petra M, Janne B. Everyone else is coming, and nobody new. We'll print the name badges ourselves.\n\nCall me if it's easier to talk it through.\n\nCheers,\nKasper Torvald\nMirkulta",
+   "id": "M56"
+  },
+  {
+   "event": "E44",
+   "sender": "Mina Ovaskari",
+   "partner": "Jarnennet Ventures",
+   "change": "time",
+   "subject": "Our side event: Gaming Pitch Session",
+   "body": "Good morning,\n\nI finally got an answer from everyone on our side, so here we go. Gaming Pitch Session is the working title and I think it will stay that way. We can get into the room at 09:10. Setting up takes 25 minutes and the sound check another 25, and then we open the doors, which is our start time. Each startup gets 5 minutes on stage, changeover included, in this order: Koivyndle, Ruvombe, Wendombe, Mirkunde, Nuxovar, Brimunde, Velagra, Jarnennet, Hestilo, Gallyndle, Wendilo, Velilo, Doverno, Yrsettiq, Fennandry, Zevettiq, Pellulta, Quorettiq, Lumbettiq, Fennennet, Ruvavix, Gallavix, Skelyndle, Brimilo, Tarnilo, Zevorra, Tarnombe. After the last one there are 20 minutes of mingling, and then we close. Since then Gallyndle, Jarnennet, Fennandry and Ruvavix have pulled out of the line-up, so their slots fall away.\n\nOur designer will send the logo in the right format by the end of the week. We'd like your third biggest room. Our date is two days before the last day. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Julia T, Yusuf E, Fatima T, Yasmin D, Nadia F, Maria R, Julia E, Andrei S, Liam N, Sofia V, Pavel L, Liisa E, Emilia A, Teemu N, Mina L, Arvid H. From the web form: Yusuf B, Arvid H, Andrei N, Irina V, Lucia K, Diego J, Karim P, Elena B, Pekka F, Nadia F, Hanna N, Chloe A, Julia R, Noah S, Liam N, Pekka V, Karim D, Janne N, Hanna D, Outi T, Noah M, Outi S, Marta K. From our partner manager: Noah M, Hugo D, Julia R, Mina L, Pekka F, Pekka V, Teemu N, Yusuf H, Karim N, Maria R, Outi T, Sofia A, Lucia E, Emilia A, Outi S, Andrei S, Yusuf E, Pekka N. These people have since cancelled: Karim N, Sofia V, Andrei N. Everyone else is coming, and nobody new. The invoice should go to our finance team, and I'll send the reference separately.\n\nPS. We've just agreed to finish 15 minutes later than that. The start stays as it is.\n\nThanks a lot for the help!\n\nCheers,\nMina Ovaskari\nJarnennet Ventures",
+   "id": "M57"
+  },
+  {
+   "event": "E18",
+   "sender": "Elena Ovaskari",
+   "partner": "Dovisk Labs",
+   "change": "",
+   "subject": "Education Showcase at Northbeam",
+   "body": "Hello,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. The event is called Education Showcase, and it's mostly aimed at people who already know the field. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Mina J, Marta S, Oskar F, Kasper J, Marek E, Zofia E, Zofia P, Yasmin K, Elena F, Rasmus S, Zofia A, Pavel B, Kofi J, Teemu K, Outi V, Oskar A, Chen H, Diego N, Clara A, Teemu M, Naomi F, Zofia L, Kasper L, Maria T. From the web form: Rasmus G, Petra A, Sofia G, Maria T, Nils A, Pavel T, Leila K, Fatima R, Yasmin K, Marek E, Teemu K, Elena F, Mateo H, Pekka S, Leila B, Marek L, Chen A, Mateo A, Kofi J, Mateo T, Viktor S, Priya T, Tobias E, Aino A, Lukas R, Kofi A, Zofia P, Clara A, Grace L. From our partner manager: Tobias E, Chen H, Daniel E, Pavel J, Diego B, Zofia A, Kasper J, Pavel B, Fatima R, Chen V, Olivia P, Kasper L, Tobias A, Pekka E, Karim F, Liam A, Leila K, Outi V, Leila B, Pekka S. These people have since cancelled: Oskar A, Kofi A, Teemu K, Nils A. Everyone else is coming, and nobody new. I keep forgetting the names of your rooms, but we want the one that takes up to 60.\n\nOur date is two days after the opening day. We can get into the room at 10:00. Setting up takes 20 minutes and the sound check another 15, and then we open the doors, which is our start time. The line-up, with 10 minutes for each team and no breaks: Brimulta, Wendulta, Lumbunde, Lumberno, Skelorra, Skelilo, Dovettiq, Nuxagra, Fennunde. We finish with 50 minutes for drinks. Since then Lumberno, Nuxagra and Brimulta have pulled out of the line-up, so their slots fall away. Is there a coat rack nearby? It tends to rain sideways at that time of year. Our own crew of 5 will come a bit earlier to set things up, and they don't need chairs. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nLooking forward to it.\n\nThanks,\nElena Ovaskari\nDovisk Labs",
+   "id": "M58"
+  },
+  {
+   "event": "E60",
+   "sender": "Rasmus Kivimaro",
+   "partner": "Zevyndle",
+   "change": "",
+   "subject": "Details for Hardware Panel",
+   "body": "Hello Northbeam team,\n\nThanks for the quick call last week, it helped us a lot. The event is called Hardware Panel, and it's mostly aimed at people who already know the field. Please give us the smallest room that can take 81.\n\nWe're still arguing about the playlist, so ignore anything my colleagues send you about music. We'll print the name badges ourselves. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Nadia N, Carmen J, Pekka R, Liisa T, Ville N, Omar E, Lukas P, Daniel D, Magnus H, Priya A, Irina M, Oskar N, Janne N, Hugo V, Pavel M, Jonas P, Outi M. From the web form: Jonas F, Teemu N, Janne G, Carmen D, Petra R, Mina N, Eero S, Nadia J, Janne D, Liisa V, Aino N, Noora H, Pekka M, Petra D, Oskar R, Lucia N, Pavel M, Priya A. From our partner manager: Tobias L, Petra D, Janne D, Pavel D, Marta V, Ingrid K, Hugo V, Liisa T, Noora H, Liisa V, Aino B, Omar E, Ville N, Janne A, Pekka R, Carmen J, Daniel D, Eero S. These people have since cancelled: Carmen J, Oskar R, Noora H, Nadia J, Pekka M. Everyone else is coming, and nobody new. We'd like to do it on the last day. Our crew arrives at 09:25. They need 35 minutes for the furniture and 15 for the screens, and the event starts as soon as they're done. The line-up, with 10 minutes for each team and no breaks: Quorerno, Dovennet, Pellettiq, Brimyndle, Jarnilo, Jarnettiq, Ruvilo, Wendennet, Koivisk, Velandry, Jarnunde, Lumbunde, Velagra, Zevagra. We finish with 50 minutes for drinks. Since then Jarnettiq and Wendennet have pulled out of the line-up, so their slots fall away. If somebody could show us how the lights work on the day, that would be great. We'll bring two roll-up banners and a small demo table.\n\nCall me if it's easier to talk it through.\n\nKind regards,\nRasmus Kivimaro\nZevyndle",
+   "id": "M59"
+  },
+  {
+   "event": "E50",
+   "sender": "Noora Pellonmaa",
+   "partner": "Gallulta Works",
+   "change": "",
+   "subject": "Booking: Ocean Tech Pitch Session",
+   "body": "Hi Marika,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. The event is called Ocean Tech Pitch Session, and it's mostly aimed at people who already know the field. Our date is two days before the last day.\n\nA few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. We'd need a projector and 2 microphones, handheld if possible. Please give us the smallest room that can take 62. We can get into the room at 13:15. Setting up takes 50 minutes and the sound check another 20, and then we open the doors, which is our start time. The line-up, with 5 minutes for each team and no breaks: Yrsorra, Jarnilo, Oskovar, Skelunde, Nuxerno, Skelorra, Hestulta, Yrsisk, Hestettiq, Yrsandry, Hestilo, Koivandry, Fennilo, Zevagra, Jarnovar, Oskunde, Zevunde, Koivagra, Quororra, Lumbandry, Tarnerno, Oskettiq, Pellulta. We finish with 50 minutes for drinks. Since then Quororra, Nuxerno and Skelorra have pulled out of the line-up, so their slots fall away. Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. Mine: Naomi P, Noora D, Zofia H, Chen S, Maria H, Ingrid J, Naomi E, Ingrid P, Freja F, Carmen N, Freja S, Clara H, Sofia N, Olivia J, Yasmin V, Samir J, Magnus E, Liam R, Naomi G, Pekka M, Jonas D, Jonas E, Zofia G, Freja G, Pavel S. From the web form: Noah T, Diego D, Elena K, Diego T, Carmen N, Liam R, Clara H, Zofia G, Liisa D, Ingrid R, Hugo H, Magnus E, Viktor V, Olivia J, Elena N, Freja A. From our partner manager: Ingrid L, Yasmin V, Grace D, Samir J, Ville D, Freja S, Freja G, Naomi G, Eero T, Freja F, Hugo H, Hugo G, Jonas D, Viktor V, Liisa N. These people have since cancelled: Ingrid P, Naomi E, Zofia H. Everyone else is coming, and nobody new. We're still arguing about the playlist, so ignore anything my colleagues send you about music.\n\nLooking forward to it.\n\nCheers,\nNoora Pellonmaa\nGallulta Works",
+   "id": "M60"
+  }
+ ],
+ "bookings": [
+  {
+   "id": "E01",
+   "date": "2027-10-08",
+   "start": "09:55",
+   "end": "11:30",
+   "room": "Harbour Loft",
+   "guests": 37
+  },
+  {
+   "id": "E02",
+   "date": "2027-10-07",
+   "start": "19:20",
+   "end": "21:00",
+   "room": "Skylight Room",
+   "guests": 75
+  },
+  {
+   "id": "E03",
+   "date": "2027-10-08",
+   "start": "11:40",
+   "end": "13:50",
+   "room": "Kuusi Hall",
+   "guests": 29
+  },
+  {
+   "id": "E04",
+   "date": "2027-10-07",
+   "start": "14:50",
+   "end": "16:20",
+   "room": "Kuusi Hall",
+   "guests": 40
+  },
+  {
+   "id": "E05",
+   "date": "2027-10-08",
+   "start": "13:35",
+   "end": "15:25",
+   "room": "Skylight Room",
+   "guests": 73
+  },
+  {
+   "id": "E06",
+   "date": "2027-10-06",
+   "start": "14:35",
+   "end": "16:10",
+   "room": "Tide Room",
+   "guests": 21
+  },
+  {
+   "id": "E07",
+   "date": "2027-10-07",
+   "start": "18:45",
+   "end": "21:00",
+   "room": "Tide Room",
+   "guests": 48
+  },
+  {
+   "id": "E08",
+   "date": "2027-10-07",
+   "start": "10:15",
+   "end": "13:05",
+   "room": "Kuusi Hall",
+   "guests": 39
+  },
+  {
+   "id": "E09",
+   "date": "2027-10-05",
+   "start": "16:55",
+   "end": "19:30",
+   "room": "Kuusi Hall",
+   "guests": 30
+  },
+  {
+   "id": "E10",
+   "date": "2027-10-08",
+   "start": "13:30",
+   "end": "15:20",
+   "room": "Signal Room",
+   "guests": 120
+  },
+  {
+   "id": "E11",
+   "date": "2027-10-05",
+   "start": "14:45",
+   "end": "16:30",
+   "room": "Kuusi Hall",
+   "guests": 54
+  },
+  {
+   "id": "E12",
+   "date": "2027-10-07",
+   "start": "13:50",
+   "end": "15:30",
+   "room": "Granite Studio",
+   "guests": 117
+  },
+  {
+   "id": "E13",
+   "date": "2027-10-08",
+   "start": "16:15",
+   "end": "19:10",
+   "room": "Signal Room",
+   "guests": 64
+  },
+  {
+   "id": "E14",
+   "date": "2027-10-08",
+   "start": "18:35",
+   "end": "21:20",
+   "room": "Tide Room",
+   "guests": 40
+  },
+  {
+   "id": "E15",
+   "date": "2027-10-08",
+   "start": "09:45",
+   "end": "12:15",
+   "room": "Tide Room",
+   "guests": 31
+  },
+  {
+   "id": "E16",
+   "date": "2027-10-07",
+   "start": "12:30",
+   "end": "14:30",
+   "room": "Harbour Loft",
+   "guests": 31
+  },
+  {
+   "id": "E17",
+   "date": "2027-10-05",
+   "start": "10:40",
+   "end": "12:35",
+   "room": "Tide Room",
+   "guests": 35
+  },
+  {
+   "id": "E18",
+   "date": "2027-10-07",
+   "start": "10:35",
+   "end": "12:25",
+   "room": "Tide Room",
+   "guests": 50
+  },
+  {
+   "id": "E19",
+   "date": "2027-10-06",
+   "start": "08:20",
+   "end": "09:50",
+   "room": "Harbour Loft",
+   "guests": 48
+  },
+  {
+   "id": "E20",
+   "date": "2027-10-07",
+   "start": "10:10",
+   "end": "13:00",
+   "room": "Granite Studio",
+   "guests": 124
+  },
+  {
+   "id": "E21",
+   "date": "2027-10-06",
+   "start": "17:30",
+   "end": "19:25",
+   "room": "Harbour Loft",
+   "guests": 44
+  },
+  {
+   "id": "E22",
+   "date": "2027-10-05",
+   "start": "10:00",
+   "end": "13:00",
+   "room": "Kuusi Hall",
+   "guests": 40
+  },
+  {
+   "id": "E23",
+   "date": "2027-10-05",
+   "start": "10:30",
+   "end": "12:00",
+   "room": "Kuusi Hall",
+   "guests": 35
+  },
+  {
+   "id": "E24",
+   "date": "2027-10-07",
+   "start": "10:00",
+   "end": "12:45",
+   "room": "Signal Room",
+   "guests": 126
+  },
+  {
+   "id": "E25",
+   "date": "2027-10-06",
+   "start": "08:35",
+   "end": "10:30",
+   "room": "Granite Studio",
+   "guests": 54
+  },
+  {
+   "id": "E26",
+   "date": "2027-10-05",
+   "start": "16:50",
+   "end": "18:45",
+   "room": "Signal Room",
+   "guests": 47
+  },
+  {
+   "id": "E27",
+   "date": "2027-10-07",
+   "start": "12:45",
+   "end": "15:10",
+   "room": "Skylight Room",
+   "guests": 59
+  },
+  {
+   "id": "E28",
+   "date": "2027-10-05",
+   "start": "12:55",
+   "end": "15:25",
+   "room": "Birch Gallery",
+   "guests": 76
+  },
+  {
+   "id": "E29",
+   "date": "2027-10-07",
+   "start": "09:30",
+   "end": "11:25",
+   "room": "Lantern Room",
+   "guests": 61
+  },
+  {
+   "id": "E30",
+   "date": "2027-10-05",
+   "start": "13:20",
+   "end": "14:55",
+   "room": "Tide Room",
+   "guests": 49
+  },
+  {
+   "id": "E31",
+   "date": "2027-10-06",
+   "start": "11:45",
+   "end": "14:05",
+   "room": "Signal Room",
+   "guests": 46
+  },
+  {
+   "id": "E32",
+   "date": "2027-10-07",
+   "start": "14:15",
+   "end": "16:40",
+   "room": "Kuusi Hall",
+   "guests": 27
+  },
+  {
+   "id": "E33",
+   "date": "2027-10-06",
+   "start": "11:05",
+   "end": "13:25",
+   "room": "Granite Studio",
+   "guests": 92
+  },
+  {
+   "id": "E34",
+   "date": "2027-10-08",
+   "start": "13:05",
+   "end": "15:40",
+   "room": "Birch Gallery",
+   "guests": 47
+  },
+  {
+   "id": "E35",
+   "date": "2027-10-05",
+   "start": "14:20",
+   "end": "16:20",
+   "room": "Granite Studio",
+   "guests": 69
+  },
+  {
+   "id": "E36",
+   "date": "2027-10-05",
+   "start": "15:05",
+   "end": "18:05",
+   "room": "Lantern Room",
+   "guests": 44
+  },
+  {
+   "id": "E37",
+   "date": "2027-10-08",
+   "start": "16:10",
+   "end": "19:10",
+   "room": "Kuusi Hall",
+   "guests": 23
+  },
+  {
+   "id": "E38",
+   "date": "2027-10-05",
+   "start": "17:15",
+   "end": "19:10",
+   "room": "Harbour Loft",
+   "guests": 26
+  },
+  {
+   "id": "E39",
+   "date": "2027-10-06",
+   "start": "14:55",
+   "end": "17:00",
+   "room": "Harbour Loft",
+   "guests": 33
+  },
+  {
+   "id": "E40",
+   "date": "2027-10-05",
+   "start": "09:15",
+   "end": "11:15",
+   "room": "Harbour Loft",
+   "guests": 20
+  },
+  {
+   "id": "E41",
+   "date": "2027-10-05",
+   "start": "11:20",
+   "end": "13:50",
+   "room": "Harbour Loft",
+   "guests": 34
+  },
+  {
+   "id": "E42",
+   "date": "2027-10-08",
+   "start": "08:10",
+   "end": "10:35",
+   "room": "Birch Gallery",
+   "guests": 39
+  },
+  {
+   "id": "E43",
+   "date": "2027-10-08",
+   "start": "16:55",
+   "end": "19:15",
+   "room": "Skylight Room",
+   "guests": 77
+  },
+  {
+   "id": "E44",
+   "date": "2027-10-06",
+   "start": "10:00",
+   "end": "12:30",
+   "room": "Lantern Room",
+   "guests": 39
+  },
+  {
+   "id": "E45",
+   "date": "2027-10-06",
+   "start": "09:35",
+   "end": "11:45",
+   "room": "Signal Room",
+   "guests": 135
+  },
+  {
+   "id": "E46",
+   "date": "2027-10-06",
+   "start": "15:55",
+   "end": "17:40",
+   "room": "Lantern Room",
+   "guests": 54
+  },
+  {
+   "id": "E47",
+   "date": "2027-10-07",
+   "start": "15:40",
+   "end": "18:20",
+   "room": "Tide Room",
+   "guests": 32
+  },
+  {
+   "id": "E48",
+   "date": "2027-10-07",
+   "start": "16:15",
+   "end": "18:15",
+   "room": "Signal Room",
+   "guests": 93
+  },
+  {
+   "id": "E49",
+   "date": "2027-10-07",
+   "start": "15:30",
+   "end": "17:25",
+   "room": "Birch Gallery",
+   "guests": 78
+  },
+  {
+   "id": "E50",
+   "date": "2027-10-06",
+   "start": "14:25",
+   "end": "16:55",
+   "room": "Birch Gallery",
+   "guests": 38
+  },
+  {
+   "id": "E51",
+   "date": "2027-10-05",
+   "start": "16:50",
+   "end": "18:50",
+   "room": "Granite Studio",
+   "guests": 113
+  },
+  {
+   "id": "E52",
+   "date": "2027-10-07",
+   "start": "18:20",
+   "end": "20:40",
+   "room": "Harbour Loft",
+   "guests": 41
+  },
+  {
+   "id": "E53",
+   "date": "2027-10-08",
+   "start": "08:30",
+   "end": "10:05",
+   "room": "Kuusi Hall",
+   "guests": 28
+  },
+  {
+   "id": "E54",
+   "date": "2027-10-08",
+   "start": "14:35",
+   "end": "16:50",
+   "room": "Lantern Room",
+   "guests": 88
+  },
+  {
+   "id": "E55",
+   "date": "2027-10-05",
+   "start": "09:05",
+   "end": "11:00",
+   "room": "Lantern Room",
+   "guests": 41
+  },
+  {
+   "id": "E56",
+   "date": "2027-10-05",
+   "start": "17:55",
+   "end": "20:50",
+   "room": "Tide Room",
+   "guests": 53
+  },
+  {
+   "id": "E57",
+   "date": "2027-10-08",
+   "start": "11:45",
+   "end": "13:25",
+   "room": "Granite Studio",
+   "guests": 86
+  },
+  {
+   "id": "E58",
+   "date": "2027-10-06",
+   "start": "17:00",
+   "end": "19:15",
+   "room": "Tide Room",
+   "guests": 50
+  },
+  {
+   "id": "E59",
+   "date": "2027-10-06",
+   "start": "16:10",
+   "end": "19:10",
+   "room": "Skylight Room",
+   "guests": 84
+  },
+  {
+   "id": "E60",
+   "date": "2027-10-08",
+   "start": "10:15",
+   "end": "13:05",
+   "room": "Skylight Room",
+   "guests": 34
+  }
+ ],
+ "mistakes": [
+  {
+   "type": "room_clash",
+   "events": [
+    "E04",
+    "E32"
+   ]
+  },
+  {
+   "type": "over_capacity",
+   "events": [
+    "E11"
+   ]
+  },
+  {
+   "type": "after_closing",
+   "events": [
+    "E14"
+   ]
+  },
+  {
+   "type": "room_clash",
+   "events": [
+    "E22",
+    "E23"
+   ]
+  },
+  {
+   "type": "wrong_guests",
+   "events": [
+    "E06"
+   ]
+  },
+  {
+   "type": "wrong_guests",
+   "events": [
+    "E18"
+   ]
+  },
+  {
+   "type": "wrong_time",
+   "events": [
+    "E24"
+   ]
+  },
+  {
+   "type": "wrong_date",
+   "events": [
+    "E26"
+   ]
+  },
+  {
+   "type": "wrong_room",
+   "events": [
+    "E39"
+   ]
+  },
+  {
+   "type": "wrong_guests",
+   "events": [
+    "E56"
+   ]
+  },
+  {
+   "type": "wrong_time",
+   "events": [
+    "E58"
+   ]
+  },
+  {
+   "type": "wrong_time",
+   "events": [
+    "E60"
+   ]
+  }
+ ]
+}

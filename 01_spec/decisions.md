@@ -34,3 +34,15 @@ Newest at the bottom. All dates are UTC.
     anecdote from a build run, not a result.
 12. **Lists from an earlier job version** can only be checked with the scripts from the same commit, because the email
     wording and its checker changed together.
+
+## 2026-12-29, session 1, continued (Stage 2)
+
+13. **The usage limit was reached during check A** at about 14:25. The session resumed at 15:40 with a new lock. Runs cut off by
+    the limit are logged as `usage limit` in `04_runs/attempts.csv` and don't count as failures or as agents.
+14. **Check A, round 1: failed.** 20 Neutral agents, average 100, no variation at all (`03_pilot/check_A1.csv`).
+    **Fix 1 of 2 for A:** sign-ups now come as three overlapping lists of names plus a list of cancellations, so agents have
+    to leave out doubles, and some startups pull out of the line-up. It's deliberately a big step, because a job that turns out too hard
+    can be eased with the second fix, while another small step would waste it.
+15. **Check B, round 1: failed.** Every agent opened all emails. **Fix 1 of 2 for B:** 60 events and emails, as the brief says.
+    Both fixes are made together, because both checks use the same 20 agents and any change means repeating A.
+16. **Time limit per agent raised from 300 to 450 seconds**, because harder emails take longer to work through.

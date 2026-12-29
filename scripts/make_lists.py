@@ -137,7 +137,8 @@ def try_list(rng, list_id, cfg, wording):
         sender = f"{rng.choice(FIRST)} {rng.choice(LAST)}"
         emails.append({"event": v["id"], "sender": sender, "partner": v["partner"], "change": changed or "",
                        "subject": rng.choice(SUBJECTS).format(t=v["title"]),
-                       "body": write_email(rng, v, first, changed, sender, rooms, days, hard)})
+                       "body": write_email(rng, v, first, changed, sender, rooms, days, hard,
+                                           job["share_on_two_lists"])})
 
     planted_rules = sorted((m["type"], tuple(m["events"])) for m in mistakes if not m["type"].startswith("wrong_"))
     if problems(listed, rooms) != planted_rules or problems(truth, rooms) != planted_rules:

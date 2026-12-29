@@ -77,8 +77,10 @@ PROG_IN = ["We can get into the room at {k}. Setting up takes {a} minutes and th
            "Our crew arrives at {k}. They need {a} minutes for the furniture and {b} for the screens, and the event starts as soon as they're done."]
 PROG = ["Each startup gets {m} minutes on stage, changeover included, in this order: {items}. After the last one there are {r} minutes of mingling, and then we close.",
         "The line-up, with {m} minutes for each team and no breaks: {items}. We finish with {r} minutes for drinks."]
-WHO = ["Here's the full guest list: {items}. Nobody else is coming.",
-       "These people have signed up, and the list is now closed: {items}."]
+WHO = "Three of us collected sign-ups, so some people are on more than one list, but each person is one guest. {lists} {out}"
+OWN = ["Mine: {items}.", "From the web form: {items}.", "From our partner manager: {items}."]
+OUT = "These people have since cancelled: {items}. Everyone else is coming, and nobody new."
+GONE = " Since then {items} have pulled out of the line-up, so their slots fall away."
 GUEST_NAMES = """Aino Eero Liisa Teemu Noora Jonas Petra Samir Ingrid Mateo Hanna Oskar Leila Viktor Sofia Daniel Amara Kasper
 Elena Rasmus Mina Tobias Julia Arvid Maria Ville Outi Pekka Riikka Janne Emilia Lukas Yasmin Omar Priya Chen Astrid Nils
 Freja Magnus Clara Hugo Marta Pavel Irina Andrei Zofia Marek Lucia Diego Carmen Rafael Nadia Karim Fatima Yusuf Grace
@@ -88,7 +90,7 @@ CH_SHIFT_H = "PS. The timing has just shifted on our side. Start and end both mo
 CH_END_H = "PS. We've just agreed to finish {x} minutes {w} than that. The start stays as it is."
 CH_START_H = "PS. We've just agreed to start {x} minutes {w} than that. The end stays as it is."
 CH_ROOM_H = "PS. We talked it over at lunch and would like the next room {w} in size instead."
-CH_GUESTS_H = "Update before I send this: we'll be {x} {w} than what I listed above."
+CH_GUESTS_H = "Update before I send this: we'll be {x} {w} than the lists above give."
 
 
 def hhmm(m):
@@ -119,14 +121,26 @@ def time_indirect(rng, start, end):
     a, b = rng.choice([20, 25, 30, 35, 40, 45, 50]), rng.choice([10, 15, 20, 25])
     m = rng.choice([5, 5, 5, 10])
     rest = rng.choice([r for r in range(15, 65, 5) if (end - start - r) % m == 0 and end - start - r >= 4 * m])
-    teams = rng.sample([x + y for x in SYL_A for y in SYL_B], (end - start - rest) // m)
+    gone = rng.randrange(2, 5)
+    teams = rng.sample([x + y for x in SYL_A for y in SYL_B], (end - start - rest) // m + gone)
+    out = rng.sample(teams, gone)
     return (rng.choice(PROG_IN).format(k=hhmm(start - a - b), a=a, b=b) + " "
-            + rng.choice(PROG).format(m=m, items=", ".join(teams), r=rest))
+            + rng.choice(PROG).format(m=m, items=", ".join(teams), r=rest)
+            + GONE.format(items=", ".join(out[:-1]) + " and " + out[-1]))
 
 
-def guests_indirect(rng, g):
-    names = rng.sample([f"{n} {c}" for n in GUEST_NAMES for c in "ABDEFGHJKLMNPRSTV"], g)
-    return rng.choice(WHO).format(items=", ".join(names))
+def guests_indirect(rng, g, on_two_lists):
+    """Three overlapping sign-up lists and a list of cancellations. The guests are the people left."""
+    out = rng.randrange(3, 9)
+    people = rng.sample([f"{n} {c}" for n in GUEST_NAMES for c in "ABDEFGHJKLMNPRSTV"], g + out)
+    lists = [[], [], []]
+    for i, name in enumerate(people):
+        for k in rng.sample(range(3), 2 if i < on_two_lists * len(people) else 1):
+            lists[k].append(name)
+    for x in lists:
+        rng.shuffle(x)
+    return WHO.format(lists=" ".join(t.format(items=", ".join(x)) for t, x in zip(OWN, lists) if x),
+                      out=OUT.format(items=", ".join(rng.sample(people, out))))
 
 
 def change_indirect(rng, field, f, t, rooms, days):
@@ -145,7 +159,7 @@ def change_indirect(rng, field, f, t, rooms, days):
     return CH_GUESTS_H.format(x=abs(by), w="more" if by > 0 else "fewer")
 
 
-def write_email(rng, truth, f, changed, sender, rooms, days, hard):
+def write_email(rng, truth, f, changed, sender, rooms, days, hard, on_two_lists):
     """The email states f, then (if something changed) the change that leads to the true booking."""
     d, s, e = say_date(f["date"], rng), hhmm(f["start"]), hhmm(f["end"])
     facts = [
@@ -153,7 +167,7 @@ def write_email(rng, truth, f, changed, sender, rooms, days, hard):
         room_indirect(rng, f["room"], rooms) if rng.random() < hard else rng.choice(ROOM).format(r=f["room"]),
         time_indirect(rng, f["start"], f["end"]) if rng.random() < hard
         else rng.choice(TIME).format(s=s, e=e),
-        guests_indirect(rng, f["guests"]) if rng.random() < hard else rng.choice(GUESTS).format(g=f["guests"]),
+        guests_indirect(rng, f["guests"], on_two_lists) if rng.random() < hard else rng.choice(GUESTS).format(g=f["guests"]),
     ]
     rng.shuffle(facts)
     extra = [x.format(n=rng.randrange(2, 7), m=rng.randrange(25, 90)) for x in rng.sample(EXTRA, rng.randrange(2, 5))]

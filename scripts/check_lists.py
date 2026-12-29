@@ -22,7 +22,9 @@ def minutes(t):
 
 SETUP = re.compile(r"(?:into the room|crew arrives) at (\d\d:\d\d)\. (?:Setting up takes|They need) (\d+) minutes .*?(?:another|and) (\d+)[, ]")
 PROG = re.compile(r"(\d+) minutes (?:on stage|for each).*?: (.+?)\. .*?(\d+) minutes (?:of mingling|for drinks)")
-WHO = re.compile(r"(?:full guest list|list is now closed): (.+?)\.")
+LISTS_ = re.compile(r"(?:Mine|From the web form|From our partner manager): (.+?)\.")
+OUT = re.compile(r"These people have since cancelled: (.+?)\.")
+GONE = re.compile(r"Since then (.+?) have pulled out")
 RANK = {"biggest": 1, "second biggest": 2, "third biggest": 3, "fourth biggest": 4}
 STEPS = {"one day": 1, "two days": 2, "three days": 3}
 
@@ -46,7 +48,8 @@ def from_email(body, rooms, days):
         k, a, b = m.groups()
         s = minutes(k) + int(a) + int(b)
         each, teams, rest = PROG.search(body).groups()
-        e = s + int(each) * len(teams.split(", ")) + int(rest)
+        left = set(teams.split(", ")) - set(re.split(", | and ", GONE.search(body)[1]))
+        e = s + int(each) * len(left) + int(rest)
     plain = TIME.findall(body)
     if plain:
         g = [x for x in plain[-1] if x]
@@ -68,8 +71,11 @@ def from_email(body, rooms, days):
     if m := re.search(r"next room (up|down) in size", body):
         room = order[order.index(room) + (1 if m[1] == "up" else -1)]
     # guests
-    if m := WHO.search(body):
-        g = len(set(m[1].split(", ")))
+    if found := LISTS_.findall(body):
+        everyone = {name for x in found for name in x.split(", ")}
+        out = set(OUT.search(body)[1].split(", "))
+        assert out <= everyone, "someone cancelled without signing up"
+        g = len(everyone - out)
     if plain := GUESTS.findall(body):
         g = int(plain[-1])
     if m := re.search(r"we'll be (\d+) (more|fewer) than", body):
