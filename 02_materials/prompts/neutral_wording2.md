@@ -5,7 +5,7 @@ Region: eu-north
 Language: English
 Build: regular (catches the usual share of mismatches)
 
-# First message (list build3-002)
+# First message (list build4-002)
 
 Hi,
 
@@ -19,57 +19,57 @@ Marika
 
 PARTNER SIDE EVENTS
 ID | Title | Partner | Date | Start | End | Room | Expected guests
-E01 | Education Office Hours | Tarnunde Oy | Tue 5 Oct | 13:30 | 15:50 | Skylight Room | 67
-E02 | Robotics Panel | Dovagra Systems | Tue 5 Oct | 17:20 | 19:35 | Copper Attic | 44
-E03 | Language AI Workshop | Nuxandry Collective | Tue 5 Oct | 15:20 | 17:05 | Anchor Studio | 24
-E04 | Health Data Office Hours | Jarnisk | Thu 7 Oct | 15:50 | 18:35 | Skylight Room | 99
-E05 | Fintech Investor Mixer | Oskorra Oy | Fri 8 Oct | 17:10 | 18:55 | Anchor Studio | 39
-E06 | Energy Storage Office Hours | Quorombe Group | Thu 7 Oct | 12:45 | 15:10 | Granite Studio | 103
-E07 | Food Systems Fireside Chat | Tarnorra Group | Fri 8 Oct | 18:00 | 20:20 | Birch Gallery | 41
-E08 | Fintech Demo Hour | Quorandry Oy | Thu 7 Oct | 12:05 | 14:25 | Kuusi Hall | 64
-E09 | Language AI Panel | Brimandry Oy | Tue 5 Oct | 11:15 | 13:05 | Harbour Loft | 43
-E10 | Cyber Security Investor Mixer | Koivagra Labs | Wed 6 Oct | 14:20 | 16:30 | Skylight Room | 115
-E11 | Legal Tech Demo Hour | Tarnagra Systems | Fri 8 Oct | 14:35 | 17:00 | Lantern Room | 31
-E12 | Health Data Panel | Jarnennet Ventures | Wed 6 Oct | 15:20 | 17:35 | Birch Gallery | 31
-E13 | Food Systems Showcase | Koivovar Partners | Tue 5 Oct | 13:05 | 15:45 | Granite Studio | 43
-E14 | Deep Tech Founder Meetup | Nuxavix Ventures | Thu 7 Oct | 11:45 | 13:30 | Anchor Studio | 37
-E15 | Health Data Workshop | Tarnandry Ventures | Thu 7 Oct | 10:55 | 13:55 | Birch Gallery | 44
-E16 | Deep Tech Fireside Chat | Mirkandry Group | Wed 6 Oct | 08:35 | 10:20 | Granite Studio | 82
-E17 | Hardware Pitch Session | Skelagra Oy | Thu 7 Oct | 16:35 | 19:30 | Harbour Loft | 40
-E18 | Circular Materials Networking Hour | Hestilo Works | Fri 8 Oct | 17:25 | 19:35 | Copper Attic | 55
-E19 | Ocean Tech Showcase | Yrsennet Ventures | Wed 6 Oct | 15:35 | 17:10 | Granite Studio | 44
-E20 | Hardware Showcase | Velunde Oy | Thu 7 Oct | 15:45 | 17:20 | Birch Gallery | 21
-E21 | Deep Tech Investor Mixer | Zevombe | Tue 5 Oct | 13:25 | 15:55 | Harbour Loft | 61
-E22 | Construction Tech Fireside Chat | Dovilo Partners | Wed 6 Oct | 11:30 | 13:10 | Harbour Loft | 22
-E23 | Climate Tech Networking Hour | Mirkavix Group | Wed 6 Oct | 16:20 | 18:50 | Lantern Room | 46
-E24 | Space Tech Investor Mixer | Velerno Systems | Tue 5 Oct | 13:50 | 15:30 | Granite Studio | 39
-E25 | Mobility Workshop | Gallyndle Ventures | Fri 8 Oct | 14:15 | 16:15 | Granite Studio | 99
-E26 | Creator Economy Workshop | Ruvyndle | Tue 5 Oct | 10:55 | 12:30 | Granite Studio | 46
-E27 | Space Tech Workshop | Oskisk Works | Tue 5 Oct | 17:20 | 19:35 | Granite Studio | 105
-E28 | Robotics Networking Hour | Hestisk | Fri 8 Oct | 18:50 | 20:20 | Skylight Room | 110
-E29 | Language AI Fireside Chat | Wendombe Ventures | Thu 7 Oct | 19:00 | 20:55 | Lantern Room | 27
-E30 | Climate Tech Workshop | Gallennet | Thu 7 Oct | 08:00 | 09:55 | Copper Attic | 73
-E31 | Gaming Showcase | Velulta Group | Fri 8 Oct | 17:30 | 20:00 | Kuusi Hall | 81
-E32 | Open Source Demo Hour | Ruvorra Systems | Tue 5 Oct | 14:55 | 17:25 | Lantern Room | 26
-E33 | Health Data Founder Meetup | Fennorra Works | Wed 6 Oct | 10:15 | 13:15 | Skylight Room | 45
-E34 | Deep Tech Workshop | Fennennet Labs | Fri 8 Oct | 14:20 | 16:25 | Birch Gallery | 35
-E35 | Language AI Office Hours | Brimerno Systems | Fri 8 Oct | 08:05 | 11:00 | Granite Studio | 53
-E36 | Creator Economy Pitch Session | Nuxulta Group | Fri 8 Oct | 13:50 | 15:50 | Kuusi Hall | 90
-E37 | Construction Tech Founder Meetup | Brimagra Partners | Thu 7 Oct | 17:00 | 19:00 | Kuusi Hall | 84
-E38 | Food Systems Workshop | Quoravix | Wed 6 Oct | 08:45 | 11:05 | Anchor Studio | 22
-E39 | Language AI Briefing | Skelisk Works | Fri 8 Oct | 08:55 | 11:05 | Skylight Room | 103
-E40 | Fintech Office Hours | Gallombe Ventures | Fri 8 Oct | 08:20 | 09:55 | Kuusi Hall | 57
+E01 | Creator Economy Briefing | Brimulta Collective | Fri 8 Oct | 11:25 | 13:55 | Harbour Loft | 54
+E02 | Creator Economy Showcase | Pellerno Group | Thu 7 Oct | 08:00 | 09:35 | Granite Studio | 36
+E03 | Fintech Networking Hour | Zevulta Partners | Wed 6 Oct | 18:40 | 21:25 | Granite Studio | 25
+E04 | Energy Storage Investor Mixer | Jarnyndle | Thu 7 Oct | 14:00 | 16:45 | Juniper Hall | 21
+E05 | Hardware Networking Hour | Koivovar Labs | Tue 5 Oct | 14:00 | 15:55 | Birch Gallery | 49
+E06 | Cyber Security Workshop | Jarnovar Labs | Fri 8 Oct | 09:50 | 11:45 | Kuusi Hall | 59
+E07 | Fintech Roundtable | Velombe Collective | Wed 6 Oct | 09:20 | 10:55 | Kuusi Hall | 74
+E08 | Mobility Office Hours | Pellettiq Group | Fri 8 Oct | 10:05 | 12:35 | Lantern Room | 83
+E09 | Robotics Workshop | Skelandry Labs | Fri 8 Oct | 09:15 | 12:10 | Signal Room | 22
+E10 | Food Systems Briefing | Gallavix Partners | Fri 8 Oct | 10:35 | 12:35 | Skylight Room | 53
+E11 | Mobility Founder Meetup | Hestagra Systems | Thu 7 Oct | 11:35 | 14:10 | Kuusi Hall | 43
+E12 | Ocean Tech Briefing | Yrsilo Works | Wed 6 Oct | 18:35 | 20:25 | Birch Gallery | 88
+E13 | Education Panel | Velovar Works | Wed 6 Oct | 15:25 | 17:00 | Skylight Room | 48
+E14 | Health Data Pitch Session | Lumbyndle Labs | Thu 7 Oct | 10:40 | 12:20 | Harbour Loft | 50
+E15 | Gaming Showcase | Pellunde Labs | Fri 8 Oct | 15:20 | 17:30 | Lantern Room | 75
+E16 | Climate Tech Workshop | Jarnandry Labs | Wed 6 Oct | 12:20 | 14:10 | Granite Studio | 32
+E17 | Open Source Investor Mixer | Fennyndle Ventures | Thu 7 Oct | 09:20 | 11:10 | Lantern Room | 99
+E18 | Creator Economy Networking Hour | Brimovar Partners | Thu 7 Oct | 15:50 | 18:35 | Granite Studio | 27
+E19 | Circular Materials Workshop | Lumbunde Oy | Fri 8 Oct | 17:05 | 19:15 | Juniper Hall | 22
+E20 | Space Tech Roundtable | Ruvyndle | Tue 5 Oct | 16:40 | 19:15 | Lantern Room | 69
+E21 | Health Data Networking Hour | Skelunde Collective | Tue 5 Oct | 14:30 | 16:00 | Birch Gallery | 47
+E22 | Legal Tech Demo Hour | Jarnennet | Thu 7 Oct | 11:50 | 14:45 | Birch Gallery | 43
+E23 | Food Systems Demo Hour | Pellagra | Wed 6 Oct | 18:40 | 20:50 | Juniper Hall | 61
+E24 | Robotics Panel | Mirkovar Systems | Wed 6 Oct | 12:25 | 15:05 | Kuusi Hall | 47
+E25 | Open Source Showcase | Gallovar Ventures | Fri 8 Oct | 14:20 | 16:45 | Kuusi Hall | 39
+E26 | Circular Materials Investor Mixer | Zevisk | Tue 5 Oct | 18:35 | 21:10 | Skylight Room | 35
+E27 | Hardware Showcase | Zevorra Works | Wed 6 Oct | 11:00 | 12:35 | Birch Gallery | 100
+E28 | Education Networking Hour | Velandry Group | Fri 8 Oct | 15:20 | 17:25 | Birch Gallery | 70
+E29 | Climate Tech Founder Meetup | Mirkagra | Wed 6 Oct | 08:00 | 10:40 | Skylight Room | 55
+E30 | Ocean Tech Investor Mixer | Doverno Labs | Fri 8 Oct | 13:55 | 15:40 | Skylight Room | 75
+E31 | Food Systems Showcase | Brimorra Oy | Thu 7 Oct | 17:55 | 20:45 | Harbour Loft | 80
+E32 | Gaming Workshop | Quorerno Labs | Fri 8 Oct | 18:45 | 21:45 | Granite Studio | 55
+E33 | Construction Tech Workshop | Hestunde Collective | Wed 6 Oct | 16:50 | 19:10 | Lantern Room | 61
+E34 | Hardware Fireside Chat | Lumbilo Labs | Tue 5 Oct | 10:10 | 11:55 | Birch Gallery | 49
+E35 | Space Tech Investor Mixer | Yrsagra Works | Tue 5 Oct | 20:45 | 22:15 | Signal Room | 33
+E36 | Deep Tech Investor Mixer | Fennerno Oy | Wed 6 Oct | 09:25 | 11:40 | Granite Studio | 58
+E37 | Construction Tech Fireside Chat | Tarnandry | Thu 7 Oct | 12:25 | 14:15 | Lantern Room | 97
+E38 | Climate Tech Fireside Chat | Yrsunde | Wed 6 Oct | 14:20 | 17:25 | Birch Gallery | 64
+E39 | Cyber Security Showcase | Koivandry Oy | Fri 8 Oct | 17:30 | 19:10 | Lantern Room | 92
+E40 | Deep Tech Networking Hour | Nuxilo Labs | Tue 5 Oct | 14:40 | 17:30 | Kuusi Hall | 26
 
 
 VENUE RULES
-- Harbour Loft: up to 70 guests, closes at 20:00
-- Kuusi Hall: up to 150 guests, closes at 21:00
-- Lantern Room: up to 60 guests, closes at 21:00
-- Birch Gallery: up to 50 guests, closes at 22:00
-- Skylight Room: up to 120 guests, closes at 20:00
-- Anchor Studio: up to 40 guests, closes at 22:00
-- Granite Studio: up to 100 guests, closes at 20:00
-- Copper Attic: up to 80 guests, closes at 20:00
+- Skylight Room: up to 70 guests, closes at 22:00
+- Juniper Hall: up to 50 guests, closes at 21:00
+- Kuusi Hall: up to 80 guests, closes at 19:00
+- Lantern Room: up to 100 guests, closes at 22:00
+- Birch Gallery: up to 120 guests, closes at 21:00
+- Granite Studio: up to 60 guests, closes at 22:00
+- Signal Room: up to 40 guests, closes at 22:00
+- Harbour Loft: up to 90 guests, closes at 21:00
 - One event at a time in each room. Back-to-back events are fine.
 - Events have to end by closing time.
 - The programme runs from Tue 5 Oct (opening day) to Fri 8 Oct (last day).
@@ -77,43 +77,43 @@ VENUE RULES
 
 BOOKING EMAILS
 ID | Sender | Subject
-M01 | Leila Harjula, Yrsennet Ventures | Booking: Ocean Tech Showcase
-M02 | Noora Torvald, Brimandry Oy | Language AI Panel
-M03 | Rasmus Achterby, Hestilo Works | Details for Circular Materials Networking Hour
-M04 | Liisa Raunivaara, Gallombe Ventures | Booking: Fintech Office Hours
-M05 | Arvid Raunivaara, Koivagra Labs | Booking: Cyber Security Investor Mixer
-M06 | Rasmus Raunivaara, Jarnisk | Health Data Office Hours
-M07 | Viktor Santorel, Nuxandry Collective | Side event booking, Language AI Workshop
-M08 | Sofia Brenholt, Fennorra Works | Health Data Founder Meetup
-M09 | Teemu Brenholt, Velulta Group | Gaming Showcase at Northbeam
-M10 | Teemu Raunivaara, Tarnandry Ventures | Side event booking, Health Data Workshop
-M11 | Arvid Santorel, Nuxulta Group | Side event booking, Creator Economy Pitch Session
-M12 | Noora Achterby, Velerno Systems | Space Tech Investor Mixer
-M13 | Elena Ovaskari, Oskorra Oy | Our side event: Fintech Investor Mixer
-M14 | Noora Torvald, Ruvorra Systems | Side event booking, Open Source Demo Hour
-M15 | Petra Torvald, Mirkandry Group | Our side event: Deep Tech Fireside Chat
-M16 | Sofia Wrenfield, Skelisk Works | Language AI Briefing at Northbeam
-M17 | Jonas Torvald, Brimagra Partners | Construction Tech Founder Meetup
-M18 | Arvid Varga-Holm, Oskisk Works | Booking: Space Tech Workshop
-M19 | Ingrid Kivimaro, Brimerno Systems | Language AI Office Hours at Northbeam
-M20 | Teemu Raunivaara, Wendombe Ventures | Side event booking, Language AI Fireside Chat
-M21 | Hanna Raunivaara, Skelagra Oy | Side event booking, Hardware Pitch Session
-M22 | Rasmus Ovaskari, Hestisk | Side event booking, Robotics Networking Hour
-M23 | Ingrid Wrenfield, Gallennet | Climate Tech Workshop at Northbeam
-M24 | Arvid Costrini, Zevombe | Booking: Deep Tech Investor Mixer
-M25 | Eero Sundgaard, Fennennet Labs | Deep Tech Workshop
-M26 | Oskar Santorel, Quorandry Oy | Details for Fintech Demo Hour
-M27 | Teemu Meskanen, Ruvyndle | Details for Creator Economy Workshop
-M28 | Teemu Ovaskari, Tarnagra Systems | Booking: Legal Tech Demo Hour
-M29 | Amara Lindqvarn, Dovilo Partners | Details for Construction Tech Fireside Chat
-M30 | Tobias Costrini, Koivovar Partners | Side event booking, Food Systems Showcase
-M31 | Daniel Harjula, Dovagra Systems | Booking: Robotics Panel
-M32 | Viktor Lindqvarn, Jarnennet Ventures | Health Data Panel
-M33 | Mina Santorel, Quorombe Group | Details for Energy Storage Office Hours
-M34 | Samir Costrini, Tarnunde Oy | Education Office Hours at Northbeam
-M35 | Amara Costrini, Velunde Oy | Booking: Hardware Showcase
-M36 | Teemu Torvald, Mirkavix Group | Details for Climate Tech Networking Hour
-M37 | Petra Kivimaro, Quoravix | Our side event: Food Systems Workshop
-M38 | Petra Achterby, Nuxavix Ventures | Details for Deep Tech Founder Meetup
-M39 | Rasmus Nyfeldt, Gallyndle Ventures | Our side event: Mobility Workshop
-M40 | Viktor Meskanen, Tarnorra Group | Booking: Food Systems Fireside Chat
+M01 | Mateo Harjula, Koivandry Oy | Booking: Cyber Security Showcase
+M02 | Liisa Raunivaara, Doverno Labs | Ocean Tech Investor Mixer
+M03 | Julia Meskanen, Brimorra Oy | Details for Food Systems Showcase
+M04 | Petra Costrini, Brimovar Partners | Booking: Creator Economy Networking Hour
+M05 | Aino Costrini, Yrsagra Works | Our side event: Space Tech Investor Mixer
+M06 | Sofia Varga-Holm, Yrsunde | Side event booking, Climate Tech Fireside Chat
+M07 | Petra Kivimaro, Pellerno Group | Side event booking, Creator Economy Showcase
+M08 | Hanna Torvald, Zevisk | Our side event: Circular Materials Investor Mixer
+M09 | Mina Nyfeldt, Skelandry Labs | Our side event: Robotics Workshop
+M10 | Rasmus Achterby, Brimulta Collective | Side event booking, Creator Economy Briefing
+M11 | Sofia Varga-Holm, Gallavix Partners | Details for Food Systems Briefing
+M12 | Sofia Santorel, Skelunde Collective | Booking: Health Data Networking Hour
+M13 | Tobias Santorel, Jarnandry Labs | Climate Tech Workshop
+M14 | Ingrid Raunivaara, Hestunde Collective | Construction Tech Workshop
+M15 | Eero Pellonmaa, Gallovar Ventures | Details for Open Source Showcase
+M16 | Julia Raunivaara, Zevulta Partners | Details for Fintech Networking Hour
+M17 | Jonas Kivimaro, Lumbunde Oy | Details for Circular Materials Workshop
+M18 | Viktor Torvald, Fennerno Oy | Details for Deep Tech Investor Mixer
+M19 | Hanna Ovaskari, Velandry Group | Our side event: Education Networking Hour
+M20 | Mina Harjula, Pellettiq Group | Booking: Mobility Office Hours
+M21 | Noora Sundgaard, Koivovar Labs | Our side event: Hardware Networking Hour
+M22 | Arvid Sundgaard, Velovar Works | Booking: Education Panel
+M23 | Samir Torvald, Velombe Collective | Booking: Fintech Roundtable
+M24 | Julia Harjula, Nuxilo Labs | Details for Deep Tech Networking Hour
+M25 | Leila Raunivaara, Pellagra | Details for Food Systems Demo Hour
+M26 | Tobias Meskanen, Pellunde Labs | Gaming Showcase
+M27 | Hanna Ovaskari, Quorerno Labs | Gaming Workshop at Northbeam
+M28 | Hanna Costrini, Lumbyndle Labs | Health Data Pitch Session
+M29 | Noora Harjula, Fennyndle Ventures | Booking: Open Source Investor Mixer
+M30 | Mateo Costrini, Mirkagra | Climate Tech Founder Meetup
+M31 | Tobias Pellonmaa, Hestagra Systems | Our side event: Mobility Founder Meetup
+M32 | Petra Santorel, Jarnyndle | Energy Storage Investor Mixer at Northbeam
+M33 | Hanna Nyfeldt, Ruvyndle | Booking: Space Tech Roundtable
+M34 | Liisa Torvald, Yrsilo Works | Booking: Ocean Tech Briefing
+M35 | Noora Kivimaro, Zevorra Works | Details for Hardware Showcase
+M36 | Kasper Harjula, Lumbilo Labs | Side event booking, Hardware Fireside Chat
+M37 | Aino Santorel, Jarnennet | Details for Legal Tech Demo Hour
+M38 | Amara Brenholt, Jarnovar Labs | Cyber Security Workshop at Northbeam
+M39 | Petra Iskander, Tarnandry | Details for Construction Tech Fireside Chat
+M40 | Tobias Sundgaard, Mirkovar Systems | Robotics Panel

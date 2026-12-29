@@ -74,9 +74,6 @@ def usable(v, rooms):
 def try_list(rng, list_id, cfg, wording):
     job, days = cfg["job"], cfg["job"]["days"]
     n, hard = job["events"], job["indirect_share"]
-    items = job["items_to_add_up"]
-    if isinstance(items, list):  # build lists only: one level per list
-        items = items[(int(list_id[-1]) - 1) % len(items)]
     names = rng.sample(ROOMS, job["rooms"])
     caps = rng.sample([40, 50, 60, 70, 80, 90, 100, 120, 140, 150], job["rooms"])
     rooms = {r: {"capacity": c, "closes": rng.choice([19, 20, 21, 22]) * 60} for r, c in zip(names, caps)}
@@ -140,7 +137,7 @@ def try_list(rng, list_id, cfg, wording):
         sender = f"{rng.choice(FIRST)} {rng.choice(LAST)}"
         emails.append({"event": v["id"], "sender": sender, "partner": v["partner"], "change": changed or "",
                        "subject": rng.choice(SUBJECTS).format(t=v["title"]),
-                       "body": write_email(rng, v, first, changed, sender, rooms, days, hard, items)})
+                       "body": write_email(rng, v, first, changed, sender, rooms, days, hard)})
 
     planted_rules = sorted((m["type"], tuple(m["events"])) for m in mistakes if not m["type"].startswith("wrong_"))
     if problems(listed, rooms) != planted_rules or problems(truth, rooms) != planted_rules:

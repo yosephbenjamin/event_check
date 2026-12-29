@@ -75,18 +75,20 @@ DAYS_H = [["We'd like to do it on the opening day.", "Our date is the opening da
           ["We'd like to do it on the last day.", "Our date is three days after the opening day."]]
 PROG_IN = ["We can get into the room at {k}. Setting up takes {a} minutes and the sound check another {b}, and then we open the doors, which is our start time.",
            "Our crew arrives at {k}. They need {a} minutes for the furniture and {b} for the screens, and the event starts as soon as they're done."]
-PROG = ["The programme in minutes, back to back: {items}. Then we close.",
-        "Here's the running order with minutes: {items}. After that we're done."]
-PARTS = ["welcome", "opening talk", "founder story", "panel", "coffee", "demo round", "short pitches", "questions",
-         "table talks", "second talk", "group photo", "customer case", "prize draw", "mingling", "closing words", "stretch break"]
-WHO = ["Confirmed so far: {items}. Everybody counts as a guest, and nobody else is coming.",
-       "The sign-ups by company are {items}. That's everyone, and they all count as guests."]
+PROG = ["Each startup gets {m} minutes on stage, changeover included, in this order: {items}. After the last one there are {r} minutes of mingling, and then we close.",
+        "The line-up, with {m} minutes for each team and no breaks: {items}. We finish with {r} minutes for drinks."]
+WHO = ["Here's the full guest list: {items}. Nobody else is coming.",
+       "These people have signed up, and the list is now closed: {items}."]
+GUEST_NAMES = """Aino Eero Liisa Teemu Noora Jonas Petra Samir Ingrid Mateo Hanna Oskar Leila Viktor Sofia Daniel Amara Kasper
+Elena Rasmus Mina Tobias Julia Arvid Maria Ville Outi Pekka Riikka Janne Emilia Lukas Yasmin Omar Priya Chen Astrid Nils
+Freja Magnus Clara Hugo Marta Pavel Irina Andrei Zofia Marek Lucia Diego Carmen Rafael Nadia Karim Fatima Yusuf Grace
+Kofi Naomi Ethan Chloe Liam Olivia Noah""".split()
 CH_DATE_H = "One change since I started writing this: it has to be {x} {w} than I wrote above."
 CH_SHIFT_H = "PS. The timing has just shifted on our side. Start and end both move {x} minutes {w}, everything else stays."
 CH_END_H = "PS. We've just agreed to finish {x} minutes {w} than that. The start stays as it is."
 CH_START_H = "PS. We've just agreed to start {x} minutes {w} than that. The end stays as it is."
 CH_ROOM_H = "PS. We talked it over at lunch and would like the next room {w} in size instead."
-CH_GUESTS_H = "Update before I send this: we'll be {x} {w} than the number above."
+CH_GUESTS_H = "Update before I send this: we'll be {x} {w} than what I listed above."
 
 
 def hhmm(m):
@@ -113,24 +115,18 @@ def room_indirect(rng, room, rooms):
     return rng.choice(forms)
 
 
-def split(rng, total, parts, step):
-    """Random parts that add up to total, each at least one step."""
-    cuts = sorted(rng.sample(range(1, total // step), parts - 1))
-    return [(y - x) * step for x, y in zip([0] + cuts, cuts + [total // step])]
-
-
-def time_indirect(rng, start, end, items):
+def time_indirect(rng, start, end):
     a, b = rng.choice([20, 25, 30, 35, 40, 45, 50]), rng.choice([10, 15, 20, 25])
-    minutes = split(rng, end - start, min(items, (end - start) // 10), 5)
-    names = ["welcome"] + rng.sample(PARTS[1:], len(minutes) - 1)
+    m = rng.choice([5, 5, 5, 10])
+    rest = rng.choice([r for r in range(15, 65, 5) if (end - start - r) % m == 0 and end - start - r >= 4 * m])
+    teams = rng.sample([x + y for x in SYL_A for y in SYL_B], (end - start - rest) // m)
     return (rng.choice(PROG_IN).format(k=hhmm(start - a - b), a=a, b=b) + " "
-            + rng.choice(PROG).format(items=", ".join(f"{n} {m}" for n, m in zip(names, minutes))))
+            + rng.choice(PROG).format(m=m, items=", ".join(teams), r=rest))
 
 
-def guests_indirect(rng, g, items):
-    people = split(rng, g, min(items, g // 2), 1)
-    names = rng.sample([a + b for a in SYL_A for b in SYL_B], len(people))
-    return rng.choice(WHO).format(items=", ".join(f"{n} {m}" for n, m in zip(names, people)))
+def guests_indirect(rng, g):
+    names = rng.sample([f"{n} {c}" for n in GUEST_NAMES for c in "ABDEFGHJKLMNPRSTV"], g)
+    return rng.choice(WHO).format(items=", ".join(names))
 
 
 def change_indirect(rng, field, f, t, rooms, days):
@@ -149,15 +145,15 @@ def change_indirect(rng, field, f, t, rooms, days):
     return CH_GUESTS_H.format(x=abs(by), w="more" if by > 0 else "fewer")
 
 
-def write_email(rng, truth, f, changed, sender, rooms, days, hard, items):
+def write_email(rng, truth, f, changed, sender, rooms, days, hard):
     """The email states f, then (if something changed) the change that leads to the true booking."""
     d, s, e = say_date(f["date"], rng), hhmm(f["start"]), hhmm(f["end"])
     facts = [
         rng.choice(DAYS_H[days.index(f["date"])]) if rng.random() < hard else rng.choice(DATE_).format(d=d),
         room_indirect(rng, f["room"], rooms) if rng.random() < hard else rng.choice(ROOM).format(r=f["room"]),
-        time_indirect(rng, f["start"], f["end"], items) if rng.random() < hard
+        time_indirect(rng, f["start"], f["end"]) if rng.random() < hard
         else rng.choice(TIME).format(s=s, e=e),
-        guests_indirect(rng, f["guests"], items) if rng.random() < hard else rng.choice(GUESTS).format(g=f["guests"]),
+        guests_indirect(rng, f["guests"]) if rng.random() < hard else rng.choice(GUESTS).format(g=f["guests"]),
     ]
     rng.shuffle(facts)
     extra = [x.format(n=rng.randrange(2, 7), m=rng.randrange(25, 90)) for x in rng.sample(EXTRA, rng.randrange(2, 5))]

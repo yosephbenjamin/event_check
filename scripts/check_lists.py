@@ -21,15 +21,10 @@ def minutes(t):
 
 
 SETUP = re.compile(r"(?:into the room|crew arrives) at (\d\d:\d\d)\. (?:Setting up takes|They need) (\d+) minutes .*?(?:another|and) (\d+)[, ]")
-ITEMS = r"((?:[A-Za-z ]+ \d+(?:, )?)+)\."
-PROG = re.compile(r"(?:back to back|with minutes): " + ITEMS)
-WHO = re.compile(r"(?:Confirmed so far:|by company are) " + ITEMS)
+PROG = re.compile(r"(\d+) minutes (?:on stage|for each).*?: (.+?)\. .*?(\d+) minutes (?:of mingling|for drinks)")
+WHO = re.compile(r"(?:full guest list|list is now closed): (.+?)\.")
 RANK = {"biggest": 1, "second biggest": 2, "third biggest": 3, "fourth biggest": 4}
 STEPS = {"one day": 1, "two days": 2, "three days": 3}
-
-
-def total(match):
-    return sum(int(x) for x in re.findall(r"\d+", match[1]))
 
 
 def from_email(body, rooms, days):
@@ -50,7 +45,8 @@ def from_email(body, rooms, days):
     if m := SETUP.search(body):
         k, a, b = m.groups()
         s = minutes(k) + int(a) + int(b)
-        e = s + total(PROG.search(body))
+        each, teams, rest = PROG.search(body).groups()
+        e = s + int(each) * len(teams.split(", ")) + int(rest)
     plain = TIME.findall(body)
     if plain:
         g = [x for x in plain[-1] if x]
@@ -73,7 +69,7 @@ def from_email(body, rooms, days):
         room = order[order.index(room) + (1 if m[1] == "up" else -1)]
     # guests
     if m := WHO.search(body):
-        g = total(m)
+        g = len(set(m[1].split(", ")))
     if plain := GUESTS.findall(body):
         g = int(plain[-1])
     if m := re.search(r"we'll be (\d+) (more|fewer) than", body):
