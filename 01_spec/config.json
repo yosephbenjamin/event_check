@@ -16,10 +16,39 @@
       "2027-10-08"
     ],
     "list_mistakes": 4,
-    "email_mistakes_per_type": 2,
-    "share_of_emails_with_a_change": 0.35
+    "email_mistakes": {
+      "date_or_room": 1,
+      "time": 3,
+      "guests": 4
+    },
+    "share_of_emails_with_a_change": 0.35,
+    "indirect_share": 1.0,
+    "share_on_two_lists": 0.5,
+    "room_sizes": [
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      90
+    ],
+    "duration_minutes": [
+      90,
+      180
+    ],
+    "time_slip_part": "end",
+    "time_slip_minutes": [
+      5
+    ],
+    "guest_slip": [
+      1
+    ]
   },
-  "pilot_round": 4,
+  "pilot_round": 5,
   "main": {
     "lists": 60,
     "real_help_lists": 20

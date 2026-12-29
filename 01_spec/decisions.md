@@ -68,3 +68,8 @@ Newest at the bottom. All dates are UTC.
     counting, sums and name lists are gone. Pilot rounds go on from 4, so Haiku's first round is `pilotA4` on lists `p4`.
 24. **Haiku, difficulty round 1 of 3 (`pilotA4`): failed.** 5 Neutral agents, all 100, all opened every email, 10,530 output tokens on
     average (`03_pilot/check_A4.csv`). As amendment 1 asks, work pauses here until the owner approves the usage.
+25. **The owner approved the usage and round 2** in chat.
+26. **Haiku, difficulty round 2 of 3 (`pilotA5`, lists `p5`).** Short overlapping sign-up lists: about 50 people per event on four lists with
+    half of them on more than one, 4 to 8 cancellations, line-ups from two lists, dates and rooms described instead of named. Guest
+    mistakes are 1 person and time mistakes 5 minutes. The email mistakes are 4 guest counts, 3 times and 1 date or room. Much
+    shorter than the stopped Sonnet round 3.
