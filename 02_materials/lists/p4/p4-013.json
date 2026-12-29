@@ -1,0 +1,1199 @@
+{
+ "list_id": "p4-013",
+ "wording": "1",
+ "rooms": {
+  "Copper Attic": {
+   "capacity": 40,
+   "closes": "21:00"
+  },
+  "Ember Hall": {
+   "capacity": 70,
+   "closes": "20:00"
+  },
+  "Tide Room": {
+   "capacity": 80,
+   "closes": "19:00"
+  },
+  "Juniper Hall": {
+   "capacity": 150,
+   "closes": "22:00"
+  },
+  "Birch Gallery": {
+   "capacity": 90,
+   "closes": "19:00"
+  },
+  "Skylight Room": {
+   "capacity": 60,
+   "closes": "20:00"
+  },
+  "Anchor Studio": {
+   "capacity": 50,
+   "closes": "20:00"
+  },
+  "Lantern Room": {
+   "capacity": 100,
+   "closes": "21:00"
+  }
+ },
+ "events": [
+  {
+   "id": "E01",
+   "title": "Health Data Panel",
+   "partner": "Pellovar",
+   "date": "2027-10-08",
+   "start": "10:30",
+   "end": "13:00",
+   "room": "Birch Gallery",
+   "guests": 70
+  },
+  {
+   "id": "E02",
+   "title": "Robotics Office Hours",
+   "partner": "Brimettiq Ventures",
+   "date": "2027-10-06",
+   "start": "09:30",
+   "end": "10:30",
+   "room": "Skylight Room",
+   "guests": 25
+  },
+  {
+   "id": "E03",
+   "title": "Legal Tech Showcase",
+   "partner": "Pellagra Systems",
+   "date": "2027-10-08",
+   "start": "11:30",
+   "end": "14:30",
+   "room": "Lantern Room",
+   "guests": 60
+  },
+  {
+   "id": "E04",
+   "title": "Hardware Demo Hour",
+   "partner": "Brimagra Ventures",
+   "date": "2027-10-06",
+   "start": "17:30",
+   "end": "20:00",
+   "room": "Anchor Studio",
+   "guests": 45
+  },
+  {
+   "id": "E05",
+   "title": "Creator Economy Office Hours",
+   "partner": "Yrsettiq",
+   "date": "2027-10-07",
+   "start": "12:30",
+   "end": "14:30",
+   "room": "Anchor Studio",
+   "guests": 30
+  },
+  {
+   "id": "E06",
+   "title": "Ocean Tech Investor Mixer",
+   "partner": "Koivulta",
+   "date": "2027-10-06",
+   "start": "09:30",
+   "end": "11:30",
+   "room": "Copper Attic",
+   "guests": 10
+  },
+  {
+   "id": "E07",
+   "title": "Food Systems Founder Meetup",
+   "partner": "Dovennet",
+   "date": "2027-10-06",
+   "start": "17:00",
+   "end": "20:00",
+   "room": "Tide Room",
+   "guests": 55
+  },
+  {
+   "id": "E08",
+   "title": "Energy Storage Founder Meetup",
+   "partner": "Tarnovar Works",
+   "date": "2027-10-07",
+   "start": "08:00",
+   "end": "09:00",
+   "room": "Lantern Room",
+   "guests": 71
+  },
+  {
+   "id": "E09",
+   "title": "Health Data Demo Hour",
+   "partner": "Koivyndle Group",
+   "date": "2027-10-05",
+   "start": "16:00",
+   "end": "18:30",
+   "room": "Copper Attic",
+   "guests": 25
+  },
+  {
+   "id": "E10",
+   "title": "Circular Materials Office Hours",
+   "partner": "Pellandry Group",
+   "date": "2027-10-06",
+   "start": "15:00",
+   "end": "17:30",
+   "room": "Birch Gallery",
+   "guests": 55
+  },
+  {
+   "id": "E11",
+   "title": "Mobility Roundtable",
+   "partner": "Quorerno Partners",
+   "date": "2027-10-07",
+   "start": "10:30",
+   "end": "13:00",
+   "room": "Lantern Room",
+   "guests": 90
+  },
+  {
+   "id": "E12",
+   "title": "Mobility Fireside Chat",
+   "partner": "Lumberno Oy",
+   "date": "2027-10-05",
+   "start": "14:30",
+   "end": "15:30",
+   "room": "Copper Attic",
+   "guests": 36
+  },
+  {
+   "id": "E13",
+   "title": "Energy Storage Workshop",
+   "partner": "Skelunde Partners",
+   "date": "2027-10-08",
+   "start": "09:00",
+   "end": "11:00",
+   "room": "Ember Hall",
+   "guests": 24
+  },
+  {
+   "id": "E14",
+   "title": "Ocean Tech Founder Meetup",
+   "partner": "Fennombe",
+   "date": "2027-10-07",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "Skylight Room",
+   "guests": 40
+  },
+  {
+   "id": "E15",
+   "title": "Education Workshop",
+   "partner": "Brimunde Group",
+   "date": "2027-10-05",
+   "start": "17:30",
+   "end": "18:30",
+   "room": "Lantern Room",
+   "guests": 65
+  },
+  {
+   "id": "E16",
+   "title": "Language AI Founder Meetup",
+   "partner": "Quororra Works",
+   "date": "2027-10-06",
+   "start": "11:30",
+   "end": "13:30",
+   "room": "Anchor Studio",
+   "guests": 25
+  },
+  {
+   "id": "E17",
+   "title": "Deep Tech Showcase",
+   "partner": "Lumbovar Group",
+   "date": "2027-10-08",
+   "start": "17:00",
+   "end": "18:00",
+   "room": "Anchor Studio",
+   "guests": 25
+  },
+  {
+   "id": "E18",
+   "title": "Open Source Networking Hour",
+   "partner": "Skelyndle",
+   "date": "2027-10-05",
+   "start": "13:30",
+   "end": "15:30",
+   "room": "Birch Gallery",
+   "guests": 40
+  },
+  {
+   "id": "E19",
+   "title": "Circular Materials Founder Meetup",
+   "partner": "Skelisk Group",
+   "date": "2027-10-06",
+   "start": "12:00",
+   "end": "14:00",
+   "room": "Birch Gallery",
+   "guests": 79
+  },
+  {
+   "id": "E20",
+   "title": "Hardware Office Hours",
+   "partner": "Quorovar Group",
+   "date": "2027-10-08",
+   "start": "16:30",
+   "end": "18:00",
+   "room": "Copper Attic",
+   "guests": 26
+  },
+  {
+   "id": "E21",
+   "title": "Open Source Panel",
+   "partner": "Mirkandry Group",
+   "date": "2027-10-05",
+   "start": "13:00",
+   "end": "16:00",
+   "room": "Tide Room",
+   "guests": 45
+  },
+  {
+   "id": "E22",
+   "title": "Cyber Security Fireside Chat",
+   "partner": "Yrsennet",
+   "date": "2027-10-07",
+   "start": "10:00",
+   "end": "12:30",
+   "room": "Tide Room",
+   "guests": 60
+  },
+  {
+   "id": "E23",
+   "title": "Creator Economy Briefing",
+   "partner": "Pellerno Systems",
+   "date": "2027-10-07",
+   "start": "09:30",
+   "end": "11:30",
+   "room": "Skylight Room",
+   "guests": 50
+  },
+  {
+   "id": "E24",
+   "title": "Education Networking Hour",
+   "partner": "Skelavix Ventures",
+   "date": "2027-10-08",
+   "start": "15:00",
+   "end": "16:30",
+   "room": "Skylight Room",
+   "guests": 35
+  },
+  {
+   "id": "E25",
+   "title": "Deep Tech Founder Meetup",
+   "partner": "Lumbandry Labs",
+   "date": "2027-10-08",
+   "start": "17:00",
+   "end": "18:00",
+   "room": "Tide Room",
+   "guests": 55
+  },
+  {
+   "id": "E26",
+   "title": "Food Systems Roundtable",
+   "partner": "Koivorra Systems",
+   "date": "2027-10-05",
+   "start": "14:30",
+   "end": "17:30",
+   "room": "Lantern Room",
+   "guests": 105
+  },
+  {
+   "id": "E27",
+   "title": "Open Source Workshop",
+   "partner": "Dovorra Partners",
+   "date": "2027-10-05",
+   "start": "08:00",
+   "end": "09:00",
+   "room": "Tide Room",
+   "guests": 37
+  },
+  {
+   "id": "E28",
+   "title": "Mobility Investor Mixer",
+   "partner": "Tarnulta Collective",
+   "date": "2027-10-05",
+   "start": "08:30",
+   "end": "09:30",
+   "room": "Birch Gallery",
+   "guests": 40
+  },
+  {
+   "id": "E29",
+   "title": "Fintech Roundtable",
+   "partner": "Yrsavix Systems",
+   "date": "2027-10-08",
+   "start": "09:30",
+   "end": "11:30",
+   "room": "Copper Attic",
+   "guests": 25
+  },
+  {
+   "id": "E30",
+   "title": "Education Pitch Session",
+   "partner": "Dovagra Ventures",
+   "date": "2027-10-08",
+   "start": "08:30",
+   "end": "11:30",
+   "room": "Juniper Hall",
+   "guests": 64
+  },
+  {
+   "id": "E31",
+   "title": "Hardware Showcase",
+   "partner": "Skelilo",
+   "date": "2027-10-07",
+   "start": "11:00",
+   "end": "14:00",
+   "room": "Tide Room",
+   "guests": 20
+  },
+  {
+   "id": "E32",
+   "title": "Construction Tech Showcase",
+   "partner": "Zevunde Ventures",
+   "date": "2027-10-07",
+   "start": "18:30",
+   "end": "20:30",
+   "room": "Juniper Hall",
+   "guests": 95
+  },
+  {
+   "id": "E33",
+   "title": "Education Office Hours",
+   "partner": "Koivandry Collective",
+   "date": "2027-10-07",
+   "start": "18:30",
+   "end": "20:30",
+   "room": "Lantern Room",
+   "guests": 100
+  },
+  {
+   "id": "E34",
+   "title": "Circular Materials Roundtable",
+   "partner": "Fennilo",
+   "date": "2027-10-07",
+   "start": "08:00",
+   "end": "11:00",
+   "room": "Juniper Hall",
+   "guests": 135
+  },
+  {
+   "id": "E35",
+   "title": "Health Data Fireside Chat",
+   "partner": "Jarnyndle Labs",
+   "date": "2027-10-06",
+   "start": "14:30",
+   "end": "16:30",
+   "room": "Copper Attic",
+   "guests": 15
+  },
+  {
+   "id": "E36",
+   "title": "Cyber Security Roundtable",
+   "partner": "Oskennet",
+   "date": "2027-10-07",
+   "start": "11:00",
+   "end": "12:00",
+   "room": "Juniper Hall",
+   "guests": 101
+  },
+  {
+   "id": "E37",
+   "title": "Ocean Tech Briefing",
+   "partner": "Gallandry Collective",
+   "date": "2027-10-06",
+   "start": "18:30",
+   "end": "20:30",
+   "room": "Ember Hall",
+   "guests": 60
+  },
+  {
+   "id": "E38",
+   "title": "Fintech Showcase",
+   "partner": "Skelennet Oy",
+   "date": "2027-10-05",
+   "start": "16:00",
+   "end": "17:30",
+   "room": "Birch Gallery",
+   "guests": 68
+  },
+  {
+   "id": "E39",
+   "title": "Circular Materials Investor Mixer",
+   "partner": "Skelombe Labs",
+   "date": "2027-10-08",
+   "start": "18:00",
+   "end": "21:00",
+   "room": "Copper Attic",
+   "guests": 20
+  },
+  {
+   "id": "E40",
+   "title": "Climate Tech Workshop",
+   "partner": "Quoryndle Partners",
+   "date": "2027-10-06",
+   "start": "10:30",
+   "end": "13:30",
+   "room": "Juniper Hall",
+   "guests": 75
+  }
+ ],
+ "emails": [
+  {
+   "event": "E25",
+   "sender": "Jonas Achterby",
+   "partner": "Lumbandry Labs",
+   "change": "",
+   "subject": "Booking: Deep Tech Founder Meetup",
+   "body": "Hello,\n\nWe're really pleased to be part of the side programme this year. This is about Deep Tech Founder Meetup, which we've been planning with two of our portfolio teams. We're expecting 55 guests. We start at 17:00 and it takes one hour in all.\n\nWe'd like to do it on Friday the 8th. On the room: Tide Room, as we discussed. I tried to add this in the partner portal, but it logged me out twice.\n\nThat should be all from our side.\n\nCheers,\nJonas Achterby\nLumbandry Labs",
+   "id": "M01"
+  },
+  {
+   "event": "E14",
+   "sender": "Hanna Ovaskari",
+   "partner": "Fennombe",
+   "change": "",
+   "subject": "Our side event: Ocean Tech Founder Meetup",
+   "body": "Good morning,\n\nThanks for the quick call last week, it helped us a lot. Our event is Ocean Tech Founder Meetup, and we'd like to keep the mood relaxed. It works best for our speakers on 7 October. Doors open to guests at 13:00 and we finish at 15:00.\n\nOne of our speakers flies in the night before and may ask you about parking. The invoice should go to our finance team, and I'll send the reference separately. On the room: Skylight Room, as we discussed. There will be 40 people attending.\n\nLet me know if anything is missing.\n\nThanks,\nHanna Ovaskari\nFennombe",
+   "id": "M02"
+  },
+  {
+   "event": "E40",
+   "sender": "Teemu Santorel",
+   "partner": "Quoryndle Partners",
+   "change": "",
+   "subject": "Our side event: Climate Tech Workshop",
+   "body": "Hi Marika,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. We're calling it Climate Tech Workshop. The idea is short talks first and plenty of time to talk afterwards. Could you book Juniper Hall for us on Wednesday 6 October?\n\nWe'll bring two roll-up banners and a small demo table. We start at 10:30 and it takes three hours in all. Our headcount is 75 guests.\n\nLet me know if anything is missing.\n\nBest,\nTeemu Santorel\nQuoryndle Partners",
+   "id": "M03"
+  },
+  {
+   "event": "E38",
+   "sender": "Arvid Wrenfield",
+   "partner": "Skelennet Oy",
+   "change": "",
+   "subject": "Our side event: Fintech Showcase",
+   "body": "Hi there,\n\nHope the preparations are going well and that you're getting some sleep. We're calling it Fintech Showcase. The idea is short talks first and plenty of time to talk afterwards. There will be 68 people attending.\n\nThe invoice should go to our finance team, and I'll send the reference separately. We'd like Birch Gallery on Tuesday the 5th, please. We'll run from 16:00 to 17:30.\n\nShout if you need more from us.\n\nThanks,\nArvid Wrenfield\nSkelennet Oy",
+   "id": "M04"
+  },
+  {
+   "event": "E37",
+   "sender": "Oskar Wrenfield",
+   "partner": "Gallandry Collective",
+   "change": "",
+   "subject": "Details for Ocean Tech Briefing",
+   "body": "Hello,\n\nHope the preparations are going well and that you're getting some sleep. Our event is Ocean Tech Briefing, and we'd like to keep the mood relaxed. Please put us down for Wednesday 6 October.\n\nThe guest list stands at 60 people. On the room: Ember Hall, as we discussed. The programme starts at 18:30 and ends at 20:30. We'll print the name badges ourselves.\n\nThat should be all from our side.\n\nKind regards,\nOskar Wrenfield\nGallandry Collective",
+   "id": "M05"
+  },
+  {
+   "event": "E33",
+   "sender": "Mateo Nyfeldt",
+   "partner": "Koivandry Collective",
+   "change": "room",
+   "subject": "Education Office Hours",
+   "body": "Hi Marika,\n\nHope the preparations are going well and that you're getting some sleep. This is about Education Office Hours, which we've been planning with two of our portfolio teams. The programme starts at 18:30 and ends at 20:30. Could you book Anchor Studio for us on Thu 7 October?\n\nI tried to add this in the partner portal, but it logged me out twice. We're expecting 100 guests. Our own crew of 2 will come a bit earlier to set things up, and they don't need chairs.\n\nPS. We talked it over at lunch and would like to swap Anchor Studio for Lantern Room.\n\nLet me know if anything is missing.\n\nKind regards,\nMateo Nyfeldt\nKoivandry Collective",
+   "id": "M06"
+  },
+  {
+   "event": "E27",
+   "sender": "Liisa Dahlroth",
+   "partner": "Dovorra Partners",
+   "change": "",
+   "subject": "Our side event: Open Source Workshop",
+   "body": "Hi Marika,\n\nAs promised, here is everything for our side event in one place. We're calling it Open Source Workshop. The idea is short talks first and plenty of time to talk afterwards. It works best for our speakers on Tuesday 5 October.\n\nWe're still arguing about the playlist, so ignore anything my colleagues send you about music. Doors open to guests at 08:00 and we finish at 09:00. Our headcount is 37 guests. The room we're after is Tide Room.\n\nLooking forward to it.\n\nBest,\nLiisa Dahlroth\nDovorra Partners",
+   "id": "M07"
+  },
+  {
+   "event": "E30",
+   "sender": "Kasper Achterby",
+   "partner": "Dovagra Ventures",
+   "change": "",
+   "subject": "Details for Education Pitch Session",
+   "body": "Dear Marika,\n\nHope the preparations are going well and that you're getting some sleep. We're calling it Education Pitch Session. The idea is short talks first and plenty of time to talk afterwards. We'd like to do it on Friday the 8th. For the space, please book Tide Room.\n\nThere will be 64 people attending. We start at 08:30 and it takes three hours in all. Our own crew of 5 will come a bit earlier to set things up, and they don't need chairs.\n\nShout if you need more from us.\n\nCheers,\nKasper Achterby\nDovagra Ventures",
+   "id": "M08"
+  },
+  {
+   "event": "E24",
+   "sender": "Julia Sundgaard",
+   "partner": "Skelavix Ventures",
+   "change": "date",
+   "subject": "Our side event: Education Networking Hour",
+   "body": "Hello,\n\nThanks for the quick call last week, it helped us a lot. Education Networking Hour is the working title and I think it will stay that way. We loved Skylight Room when we visited, so that's the one we want.\n\nLast year we ended up with around 79 at a similar evening in Tampere, and the coffee ran out. We start at 15:00 and it takes an hour and a half in all. We're expecting 35 guests. Our date is Wed 6 October.\n\nOne change since I started writing this: we have to move from Wednesday the 6th to Friday the 8th.\n\nLet me know if anything is missing.\n\nThanks,\nJulia Sundgaard\nSkelavix Ventures",
+   "id": "M09"
+  },
+  {
+   "event": "E16",
+   "sender": "Mateo Brenholt",
+   "partner": "Quororra Works",
+   "change": "",
+   "subject": "Booking: Language AI Founder Meetup",
+   "body": "Hi there,\n\nWe're really pleased to be part of the side programme this year. The event is called Language AI Founder Meetup, and it's mostly aimed at people who already know the field. Anchor Studio would be perfect for us. Doors open to guests at 11:30 and we finish at 13:30. We'd like to do it on Wednesday the 6th.\n\nWe're expecting 25 guests. If somebody could show us how the lights work on the day, that would be great. Is there a coat rack nearby? It tends to rain sideways at that time of year.\n\nLooking forward to it.\n\nCheers,\nMateo Brenholt\nQuororra Works",
+   "id": "M10"
+  },
+  {
+   "event": "E02",
+   "sender": "Arvid Kivimaro",
+   "partner": "Brimettiq Ventures",
+   "change": "",
+   "subject": "Side event booking, Robotics Office Hours",
+   "body": "Hello Northbeam team,\n\nI finally got an answer from everyone on our side, so here we go. This is about Robotics Office Hours, which we've been planning with two of our portfolio teams. The programme starts at 09:30 and ends at 10:30.\n\nCould you book Skylight Room for us on Wed 6 October? Our headcount is 25 guests. Last year we ended up with around 30 at a similar evening in Tampere, and the coffee ran out.\n\nThat should be all from our side.\n\nCheers,\nArvid Kivimaro\nBrimettiq Ventures",
+   "id": "M11"
+  },
+  {
+   "event": "E04",
+   "sender": "Liisa Raunivaara",
+   "partner": "Brimagra Ventures",
+   "change": "",
+   "subject": "Hardware Demo Hour",
+   "body": "Hello,\n\nHope the preparations are going well and that you're getting some sleep. The event is called Hardware Demo Hour, and it's mostly aimed at people who already know the field. Our headcount is 45 guests. We'd like Anchor Studio on Wed 6 October, please.\n\nI tried to add this in the partner portal, but it logged me out twice. Our own crew of 6 will come a bit earlier to set things up, and they don't need chairs. We start at 17:30 and it takes two and a half hours in all.\n\nLet me know if anything is missing.\n\nThanks,\nLiisa Raunivaara\nBrimagra Ventures",
+   "id": "M12"
+  },
+  {
+   "event": "E21",
+   "sender": "Petra Kivimaro",
+   "partner": "Mirkandry Group",
+   "change": "",
+   "subject": "Booking: Open Source Panel",
+   "body": "Hello Northbeam team,\n\nWe're really pleased to be part of the side programme this year. Open Source Panel is the working title and I think it will stay that way. Could you book Tide Room for us on 5 October? Doors open to guests at 13:00 and we finish at 16:00.\n\nLast year we ended up with around 76 at a similar evening in Tampere, and the coffee ran out. There will be 45 people attending. One of our speakers flies in the night before and may ask you about parking.\n\nThanks a lot for the help!\n\nAll the best,\nPetra Kivimaro\nMirkandry Group",
+   "id": "M13"
+  },
+  {
+   "event": "E07",
+   "sender": "Viktor Kivimaro",
+   "partner": "Dovennet",
+   "change": "guests",
+   "subject": "Details for Food Systems Founder Meetup",
+   "body": "Hi Marika,\n\nI finally got an answer from everyone on our side, so here we go. Food Systems Founder Meetup is the working title and I think it will stay that way. We'd like to do it on Wed 6 October. We'll run from 17:00 to 20:00. There will be 45 people attending.\n\nOn the room: Tide Room, as we discussed. We'll print the name badges ourselves.\n\nUpdate before I send this: the sign-ups moved again this morning, so the final number is 55 guests.\n\nCall me if it's easier to talk it through.\n\nTerveisin,\nViktor Kivimaro\nDovennet",
+   "id": "M14"
+  },
+  {
+   "event": "E05",
+   "sender": "Mateo Dahlroth",
+   "partner": "Yrsettiq",
+   "change": "",
+   "subject": "Booking: Creator Economy Office Hours",
+   "body": "Hello Northbeam team,\n\nSorry for the slow reply, half the office has been down with a cold. Creator Economy Office Hours is the working title and I think it will stay that way. Please plan for 30 guests. It works best for our speakers on Thu 7 October. Anchor Studio would be perfect for us.\n\nWe'd rather not have the session filmed, as a few of the founders are still in stealth. The slot we need is 12:30–14:30. Our own crew of 5 will come a bit earlier to set things up, and they don't need chairs.\n\nShout if you need more from us.\n\nAll the best,\nMateo Dahlroth\nYrsettiq",
+   "id": "M15"
+  },
+  {
+   "event": "E34",
+   "sender": "Mateo Santorel",
+   "partner": "Fennilo",
+   "change": "date",
+   "subject": "Details for Circular Materials Roundtable",
+   "body": "Hi there,\n\nSorry for the slow reply, half the office has been down with a cold. The event is called Circular Materials Roundtable, and it's mostly aimed at people who already know the field. Our headcount is 135 guests.\n\nWe'd rather not have the session filmed, as a few of the founders are still in stealth. The slot we need is 08:00–11:00. Could you book Juniper Hall for us on Wednesday 6 October?\n\nOne change since I started writing this: we have to move from 6 October to 7 October.\n\nCall me if it's easier to talk it through.\n\nAll the best,\nMateo Santorel\nFennilo",
+   "id": "M16"
+  },
+  {
+   "event": "E20",
+   "sender": "Tobias Iskander",
+   "partner": "Quorovar Group",
+   "change": "",
+   "subject": "Our side event: Hardware Office Hours",
+   "body": "Hello Northbeam team,\n\nSorry for the slow reply, half the office has been down with a cold. We're calling it Hardware Office Hours. The idea is short talks first and plenty of time to talk afterwards. The slot we need is 16:30–18:00. Copper Attic would be perfect for us. It works best for our speakers on Friday 8 October.\n\nA few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself. Our headcount is 26 guests.\n\nLet me know if anything is missing.\n\nCheers,\nTobias Iskander\nQuorovar Group",
+   "id": "M17"
+  },
+  {
+   "event": "E03",
+   "sender": "Samir Santorel",
+   "partner": "Pellagra Systems",
+   "change": "date",
+   "subject": "Booking: Legal Tech Showcase",
+   "body": "Dear Marika,\n\nHope the preparations are going well and that you're getting some sleep. We're calling it Legal Tech Showcase. The idea is short talks first and plenty of time to talk afterwards. Lantern Room would be perfect for us. Our date is Friday 8 October. We'll run from 11:30 to 14:30.\n\nThe guest list stands at 60 people. Last year we ended up with around 75 at a similar evening in Tampere, and the coffee ran out.\n\nActually, my colleague has just told me that Friday the 8th no longer works for our main speaker, so please make it 5 October.\n\nThat should be all from our side.\n\nBest,\nSamir Santorel\nPellagra Systems",
+   "id": "M18"
+  },
+  {
+   "event": "E32",
+   "sender": "Kasper Achterby",
+   "partner": "Zevunde Ventures",
+   "change": "date",
+   "subject": "Construction Tech Showcase at Northbeam",
+   "body": "Hello,\n\nThanks for the quick call last week, it helped us a lot. We're calling it Construction Tech Showcase. The idea is short talks first and plenty of time to talk afterwards. We loved Juniper Hall when we visited, so that's the one we want. The programme starts at 18:30 and ends at 20:30.\n\nWe're expecting 95 guests. Please put us down for Thursday the 7th. We'll bring two roll-up banners and a small demo table.\n\nOne change since I started writing this: we have to move from Thursday the 7th to 8 October.\n\nThanks a lot for the help!\n\nTerveisin,\nKasper Achterby\nZevunde Ventures",
+   "id": "M19"
+  },
+  {
+   "event": "E09",
+   "sender": "Amara Sundgaard",
+   "partner": "Koivyndle Group",
+   "change": "room",
+   "subject": "Details for Health Data Demo Hour",
+   "body": "Hei Marika,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. This is about Health Data Demo Hour, which we've been planning with two of our portfolio teams. We start at 16:00 and it takes two and a half hours in all.\n\nThere will be 25 people attending. We'd like Skylight Room on 5 October, please. Is there a coat rack nearby? It tends to rain sideways at that time of year. We'd need a projector and 4 microphones, handheld if possible.\n\nPS. We talked it over at lunch and would like to swap Skylight Room for Copper Attic.\n\nThat should be all from our side.\n\nCheers,\nAmara Sundgaard\nKoivyndle Group",
+   "id": "M20"
+  },
+  {
+   "event": "E28",
+   "sender": "Amara Varga-Holm",
+   "partner": "Tarnulta Collective",
+   "change": "",
+   "subject": "Our side event: Mobility Investor Mixer",
+   "body": "Hello Northbeam team,\n\nThanks for the quick call last week, it helped us a lot. Mobility Investor Mixer is the working title and I think it will stay that way. The guest list stands at 40 people. Birch Gallery would be perfect for us.\n\nThe programme starts at 08:30 and ends at 09:30. It works best for our speakers on Tuesday 5 October. We'd rather not have the session filmed, as a few of the founders are still in stealth. We'll print the name badges ourselves.\n\nThanks a lot for the help!\n\nThanks,\nAmara Varga-Holm\nTarnulta Collective",
+   "id": "M21"
+  },
+  {
+   "event": "E22",
+   "sender": "Samir Iskander",
+   "partner": "Yrsennet",
+   "change": "",
+   "subject": "Cyber Security Fireside Chat at Northbeam",
+   "body": "Good morning,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. The event is called Cyber Security Fireside Chat, and it's mostly aimed at people who already know the field. The programme starts at 10:00 and ends at 12:30. Our date is 7 October. We're expecting 60 guests.\n\nOur own crew of 2 will come a bit earlier to set things up, and they don't need chairs. The room we're after is Tide Room.\n\nThanks a lot for the help!\n\nThanks,\nSamir Iskander\nYrsennet",
+   "id": "M22"
+  },
+  {
+   "event": "E35",
+   "sender": "Elena Dahlroth",
+   "partner": "Jarnyndle Labs",
+   "change": "",
+   "subject": "Our side event: Health Data Fireside Chat",
+   "body": "Good morning,\n\nAs promised, here is everything for our side event in one place. The event is called Health Data Fireside Chat, and it's mostly aimed at people who already know the field. The room we're after is Copper Attic. We'd like to do it on 6 October.\n\nThere will be 15 people attending. We start at 14:30 and it takes two hours in all. The invoice should go to our finance team, and I'll send the reference separately. We'd need a projector and 6 microphones, handheld if possible.\n\nShout if you need more from us.\n\nThanks,\nElena Dahlroth\nJarnyndle Labs",
+   "id": "M23"
+  },
+  {
+   "event": "E01",
+   "sender": "Noora Costrini",
+   "partner": "Pellovar",
+   "change": "guests",
+   "subject": "Health Data Panel at Northbeam",
+   "body": "Hi Marika,\n\nThanks for the quick call last week, it helped us a lot. Our event is Health Data Panel, and we'd like to keep the mood relaxed. We loved Birch Gallery when we visited, so that's the one we want. We'll run from 10:30 to 13:00. There will be 55 people attending.\n\nWe'd rather not have the session filmed, as a few of the founders are still in stealth. Our date is Fri 8 October.\n\nPS. I've just seen the latest sign-ups and we should say 70 guests instead.\n\nLet me know if anything is missing.\n\nCheers,\nNoora Costrini\nPellovar",
+   "id": "M24"
+  },
+  {
+   "event": "E15",
+   "sender": "Rasmus Nyfeldt",
+   "partner": "Brimunde Group",
+   "change": "",
+   "subject": "Details for Education Workshop",
+   "body": "Hello Northbeam team,\n\nHope the preparations are going well and that you're getting some sleep. Education Workshop is the working title and I think it will stay that way. We'll run from 17:30 to 18:30.\n\nThere will be 65 people attending. The day we agreed on internally is Tuesday 5 October. The room we're after is Juniper Hall. One of our speakers flies in the night before and may ask you about parking. We'd rather not have the session filmed, as a few of the founders are still in stealth.\n\nThanks a lot for the help!\n\nAll the best,\nRasmus Nyfeldt\nBrimunde Group",
+   "id": "M25"
+  },
+  {
+   "event": "E29",
+   "sender": "Noora Santorel",
+   "partner": "Yrsavix Systems",
+   "change": "",
+   "subject": "Fintech Roundtable",
+   "body": "Dear Marika,\n\nThanks for the quick call last week, it helped us a lot. Fintech Roundtable is the working title and I think it will stay that way. On the room: Copper Attic, as we discussed. Our date is 8 October.\n\nIs there a coat rack nearby? It tends to rain sideways at that time of year. The programme starts at 09:30 and ends at 11:30. The guest list stands at 25 people. We'll print the name badges ourselves.\n\nLet me know if anything is missing.\n\nCheers,\nNoora Santorel\nYrsavix Systems",
+   "id": "M26"
+  },
+  {
+   "event": "E08",
+   "sender": "Amara Brenholt",
+   "partner": "Tarnovar Works",
+   "change": "",
+   "subject": "Side event booking, Energy Storage Founder Meetup",
+   "body": "Hello,\n\nThanks for the quick call last week, it helped us a lot. The event is called Energy Storage Founder Meetup, and it's mostly aimed at people who already know the field. The day we agreed on internally is Thursday 7 October. We start at 08:00 and it takes one hour in all.\n\nIs there a coat rack nearby? It tends to rain sideways at that time of year. Our headcount is 86 guests. The room we're after is Lantern Room.\n\nLet me know if anything is missing.\n\nTerveisin,\nAmara Brenholt\nTarnovar Works",
+   "id": "M27"
+  },
+  {
+   "event": "E31",
+   "sender": "Leila Wrenfield",
+   "partner": "Skelilo",
+   "change": "",
+   "subject": "Booking: Hardware Showcase",
+   "body": "Dear Marika,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. We're calling it Hardware Showcase. The idea is short talks first and plenty of time to talk afterwards. It works best for our speakers on 7 October. We loved Tide Room when we visited, so that's the one we want.\n\nThere will be 20 people attending. We start at 11:00 and it takes three hours in all. Is there a coat rack nearby? It tends to rain sideways at that time of year.\n\nThanks a lot for the help!\n\nBest,\nLeila Wrenfield\nSkelilo",
+   "id": "M28"
+  },
+  {
+   "event": "E11",
+   "sender": "Eero Wrenfield",
+   "partner": "Quorerno Partners",
+   "change": "",
+   "subject": "Side event booking, Mobility Roundtable",
+   "body": "Hello,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. This is about Mobility Roundtable, which we've been planning with two of our portfolio teams. Our headcount is 90 guests. We start at 10:30 and it takes two and a half hours in all. We loved Lantern Room when we visited, so that's the one we want.\n\nThe day we agreed on internally is 7 October. One of our speakers flies in the night before and may ask you about parking.\n\nThanks a lot for the help!\n\nBest,\nEero Wrenfield\nQuorerno Partners",
+   "id": "M29"
+  },
+  {
+   "event": "E39",
+   "sender": "Mina Varga-Holm",
+   "partner": "Skelombe Labs",
+   "change": "",
+   "subject": "Details for Circular Materials Investor Mixer",
+   "body": "Good morning,\n\nThanks for the quick call last week, it helped us a lot. Our event is Circular Materials Investor Mixer, and we'd like to keep the mood relaxed. Doors open to guests at 18:00 and we finish at 21:00. We're expecting 20 guests.\n\nThe day we agreed on internally is Fri 8 October. The room we're after is Copper Attic. A few people are vegetarian and one has a nut allergy, but I'll send that to the caterer myself.\n\nLet me know if anything is missing.\n\nThanks,\nMina Varga-Holm\nSkelombe Labs",
+   "id": "M30"
+  },
+  {
+   "event": "E26",
+   "sender": "Sofia Harjula",
+   "partner": "Koivorra Systems",
+   "change": "date",
+   "subject": "Our side event: Food Systems Roundtable",
+   "body": "Good morning,\n\nHope the preparations are going well and that you're getting some sleep. We're calling it Food Systems Roundtable. The idea is short talks first and plenty of time to talk afterwards. It works best for our speakers on Friday 8 October.\n\nWe'd need a projector and 3 microphones, handheld if possible. Last year we ended up with around 53 at a similar evening in Tampere, and the coffee ran out. The guest list stands at 105 people. We start at 14:30 and it takes three hours in all. The room we're after is Lantern Room.\n\nActually, my colleague has just told me that Fri 8 October no longer works for our main speaker, so please make it Tue 5 October.\n\nLet me know if anything is missing.\n\nTerveisin,\nSofia Harjula\nKoivorra Systems",
+   "id": "M31"
+  },
+  {
+   "event": "E36",
+   "sender": "Rasmus Kivimaro",
+   "partner": "Oskennet",
+   "change": "guests",
+   "subject": "Our side event: Cyber Security Roundtable",
+   "body": "Hello Northbeam team,\n\nI've taken this over from a colleague who has just gone on parental leave, so bear with me if I repeat something. Our event is Cyber Security Roundtable, and we'd like to keep the mood relaxed. The day we agreed on internally is 7 October.\n\nDoors open to guests at 11:00 and we finish at 12:00. Please plan for 111 guests. For the space, please book Juniper Hall. We're still arguing about the playlist, so ignore anything my colleagues send you about music. I tried to add this in the partner portal, but it logged me out twice.\n\nUpdate before I send this: the sign-ups moved again this morning, so the final number is 101 guests.\n\nLooking forward to it.\n\nCheers,\nRasmus Kivimaro\nOskennet",
+   "id": "M32"
+  },
+  {
+   "event": "E10",
+   "sender": "Viktor Dahlroth",
+   "partner": "Pellandry Group",
+   "change": "",
+   "subject": "Circular Materials Office Hours",
+   "body": "Good morning,\n\nAs promised, here is everything for our side event in one place. Our event is Circular Materials Office Hours, and we'd like to keep the mood relaxed. We loved Birch Gallery when we visited, so that's the one we want. We'll run from 15:00 to 17:30. Please put us down for 6 October.\n\nPlease plan for 55 guests. We'd need a projector and 4 microphones, handheld if possible.\n\nLet me know if anything is missing.\n\nKind regards,\nViktor Dahlroth\nPellandry Group",
+   "id": "M33"
+  },
+  {
+   "event": "E19",
+   "sender": "Rasmus Meskanen",
+   "partner": "Skelisk Group",
+   "change": "guests",
+   "subject": "Circular Materials Founder Meetup",
+   "body": "Good morning,\n\nWe're really pleased to be part of the side programme this year. Our event is Circular Materials Founder Meetup, and we'd like to keep the mood relaxed. Doors open to guests at 12:00 and we finish at 14:00.\n\nCould you book Birch Gallery for us on 6 October? Our headcount is 69 guests. Is there a coat rack nearby? It tends to rain sideways at that time of year.\n\nPS. I've just seen the latest sign-ups and we should say 79 guests instead.\n\nShout if you need more from us.\n\nKind regards,\nRasmus Meskanen\nSkelisk Group",
+   "id": "M34"
+  },
+  {
+   "event": "E18",
+   "sender": "Ingrid Wrenfield",
+   "partner": "Skelyndle",
+   "change": "room",
+   "subject": "Our side event: Open Source Networking Hour",
+   "body": "Hei Marika,\n\nI finally got an answer from everyone on our side, so here we go. This is about Open Source Networking Hour, which we've been planning with two of our portfolio teams. We start at 13:30 and it takes two hours in all.\n\nLast year we ended up with around 38 at a similar evening in Tampere, and the coffee ran out. I tried to add this in the partner portal, but it logged me out twice. Could you book Copper Attic for us on Tuesday 5 October? We're expecting 40 guests.\n\nOh, and scratch what I said about Copper Attic. The team prefers Birch Gallery.\n\nCall me if it's easier to talk it through.\n\nTerveisin,\nIngrid Wrenfield\nSkelyndle",
+   "id": "M35"
+  },
+  {
+   "event": "E17",
+   "sender": "Julia Santorel",
+   "partner": "Lumbovar Group",
+   "change": "room",
+   "subject": "Deep Tech Showcase",
+   "body": "Hei Marika,\n\nHope the preparations are going well and that you're getting some sleep. Our event is Deep Tech Showcase, and we'd like to keep the mood relaxed. We start at 17:00 and it takes one hour in all. We'd like Tide Room on Friday 8 October, please.\n\nI tried to add this in the partner portal, but it logged me out twice. We're expecting 25 guests. Last year we ended up with around 57 at a similar evening in Tampere, and the coffee ran out.\n\nPS. We talked it over at lunch and would like to swap Tide Room for Anchor Studio.\n\nCall me if it's easier to talk it through.\n\nBest,\nJulia Santorel\nLumbovar Group",
+   "id": "M36"
+  },
+  {
+   "event": "E12",
+   "sender": "Julia Nyfeldt",
+   "partner": "Lumberno Oy",
+   "change": "",
+   "subject": "Details for Mobility Fireside Chat",
+   "body": "Hi Marika,\n\nHope the preparations are going well and that you're getting some sleep. The event is called Mobility Fireside Chat, and it's mostly aimed at people who already know the field. We'll run from 15:00 to 16:00. We'd like Copper Attic on Tue 5 October, please.\n\nIs there a coat rack nearby? It tends to rain sideways at that time of year. Please plan for 36 guests.\n\nCall me if it's easier to talk it through.\n\nAll the best,\nJulia Nyfeldt\nLumberno Oy",
+   "id": "M37"
+  },
+  {
+   "event": "E06",
+   "sender": "Rasmus Achterby",
+   "partner": "Koivulta",
+   "change": "room",
+   "subject": "Side event booking, Ocean Tech Investor Mixer",
+   "body": "Hi Marika,\n\nHope the preparations are going well and that you're getting some sleep. This is about Ocean Tech Investor Mixer, which we've been planning with two of our portfolio teams. Please plan for 10 guests. We'd like to do it on Wednesday 6 October.\n\nWe'd need a projector and 5 microphones, handheld if possible. Anchor Studio would be perfect for us. The slot we need is 09:30–11:30.\n\nOh, and scratch what I said about Anchor Studio. The team prefers Copper Attic.\n\nThat should be all from our side.\n\nKind regards,\nRasmus Achterby\nKoivulta",
+   "id": "M38"
+  },
+  {
+   "event": "E13",
+   "sender": "Samir Santorel",
+   "partner": "Skelunde Partners",
+   "change": "",
+   "subject": "Energy Storage Workshop at Northbeam",
+   "body": "Dear Marika,\n\nIt was lovely to meet you at the partner coffee, and thank you for the patience with our questions. Our event is Energy Storage Workshop, and we'd like to keep the mood relaxed. The day we agreed on internally is Friday the 8th. We'll run from 09:30 to 11:30.\n\nWe loved Ember Hall when we visited, so that's the one we want. We're expecting 24 guests. We're still arguing about the playlist, so ignore anything my colleagues send you about music. Our own crew of 2 will come a bit earlier to set things up, and they don't need chairs.\n\nLet me know if anything is missing.\n\nCheers,\nSamir Santorel\nSkelunde Partners",
+   "id": "M39"
+  },
+  {
+   "event": "E23",
+   "sender": "Elena Raunivaara",
+   "partner": "Pellerno Systems",
+   "change": "",
+   "subject": "Our side event: Creator Economy Briefing",
+   "body": "Hello,\n\nThanks for the quick call last week, it helped us a lot. Creator Economy Briefing is the working title and I think it will stay that way. We'd like Skylight Room on 7 October, please.\n\nWe'd need a projector and 6 microphones, handheld if possible. The slot we need is 09:30–11:30. Our headcount is 45 guests.\n\nLooking forward to it.\n\nKind regards,\nElena Raunivaara\nPellerno Systems",
+   "id": "M40"
+  }
+ ],
+ "bookings": [
+  {
+   "id": "E01",
+   "date": "2027-10-08",
+   "start": "10:30",
+   "end": "13:00",
+   "room": "Birch Gallery",
+   "guests": 70
+  },
+  {
+   "id": "E02",
+   "date": "2027-10-06",
+   "start": "09:30",
+   "end": "10:30",
+   "room": "Skylight Room",
+   "guests": 25
+  },
+  {
+   "id": "E03",
+   "date": "2027-10-05",
+   "start": "11:30",
+   "end": "14:30",
+   "room": "Lantern Room",
+   "guests": 60
+  },
+  {
+   "id": "E04",
+   "date": "2027-10-06",
+   "start": "17:30",
+   "end": "20:00",
+   "room": "Anchor Studio",
+   "guests": 45
+  },
+  {
+   "id": "E05",
+   "date": "2027-10-07",
+   "start": "12:30",
+   "end": "14:30",
+   "room": "Anchor Studio",
+   "guests": 30
+  },
+  {
+   "id": "E06",
+   "date": "2027-10-06",
+   "start": "09:30",
+   "end": "11:30",
+   "room": "Copper Attic",
+   "guests": 10
+  },
+  {
+   "id": "E07",
+   "date": "2027-10-06",
+   "start": "17:00",
+   "end": "20:00",
+   "room": "Tide Room",
+   "guests": 55
+  },
+  {
+   "id": "E08",
+   "date": "2027-10-07",
+   "start": "08:00",
+   "end": "09:00",
+   "room": "Lantern Room",
+   "guests": 86
+  },
+  {
+   "id": "E09",
+   "date": "2027-10-05",
+   "start": "16:00",
+   "end": "18:30",
+   "room": "Copper Attic",
+   "guests": 25
+  },
+  {
+   "id": "E10",
+   "date": "2027-10-06",
+   "start": "15:00",
+   "end": "17:30",
+   "room": "Birch Gallery",
+   "guests": 55
+  },
+  {
+   "id": "E11",
+   "date": "2027-10-07",
+   "start": "10:30",
+   "end": "13:00",
+   "room": "Lantern Room",
+   "guests": 90
+  },
+  {
+   "id": "E12",
+   "date": "2027-10-05",
+   "start": "15:00",
+   "end": "16:00",
+   "room": "Copper Attic",
+   "guests": 36
+  },
+  {
+   "id": "E13",
+   "date": "2027-10-08",
+   "start": "09:30",
+   "end": "11:30",
+   "room": "Ember Hall",
+   "guests": 24
+  },
+  {
+   "id": "E14",
+   "date": "2027-10-07",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "Skylight Room",
+   "guests": 40
+  },
+  {
+   "id": "E15",
+   "date": "2027-10-05",
+   "start": "17:30",
+   "end": "18:30",
+   "room": "Juniper Hall",
+   "guests": 65
+  },
+  {
+   "id": "E16",
+   "date": "2027-10-06",
+   "start": "11:30",
+   "end": "13:30",
+   "room": "Anchor Studio",
+   "guests": 25
+  },
+  {
+   "id": "E17",
+   "date": "2027-10-08",
+   "start": "17:00",
+   "end": "18:00",
+   "room": "Anchor Studio",
+   "guests": 25
+  },
+  {
+   "id": "E18",
+   "date": "2027-10-05",
+   "start": "13:30",
+   "end": "15:30",
+   "room": "Birch Gallery",
+   "guests": 40
+  },
+  {
+   "id": "E19",
+   "date": "2027-10-06",
+   "start": "12:00",
+   "end": "14:00",
+   "room": "Birch Gallery",
+   "guests": 79
+  },
+  {
+   "id": "E20",
+   "date": "2027-10-08",
+   "start": "16:30",
+   "end": "18:00",
+   "room": "Copper Attic",
+   "guests": 26
+  },
+  {
+   "id": "E21",
+   "date": "2027-10-05",
+   "start": "13:00",
+   "end": "16:00",
+   "room": "Tide Room",
+   "guests": 45
+  },
+  {
+   "id": "E22",
+   "date": "2027-10-07",
+   "start": "10:00",
+   "end": "12:30",
+   "room": "Tide Room",
+   "guests": 60
+  },
+  {
+   "id": "E23",
+   "date": "2027-10-07",
+   "start": "09:30",
+   "end": "11:30",
+   "room": "Skylight Room",
+   "guests": 45
+  },
+  {
+   "id": "E24",
+   "date": "2027-10-08",
+   "start": "15:00",
+   "end": "16:30",
+   "room": "Skylight Room",
+   "guests": 35
+  },
+  {
+   "id": "E25",
+   "date": "2027-10-08",
+   "start": "17:00",
+   "end": "18:00",
+   "room": "Tide Room",
+   "guests": 55
+  },
+  {
+   "id": "E26",
+   "date": "2027-10-05",
+   "start": "14:30",
+   "end": "17:30",
+   "room": "Lantern Room",
+   "guests": 105
+  },
+  {
+   "id": "E27",
+   "date": "2027-10-05",
+   "start": "08:00",
+   "end": "09:00",
+   "room": "Tide Room",
+   "guests": 37
+  },
+  {
+   "id": "E28",
+   "date": "2027-10-05",
+   "start": "08:30",
+   "end": "09:30",
+   "room": "Birch Gallery",
+   "guests": 40
+  },
+  {
+   "id": "E29",
+   "date": "2027-10-08",
+   "start": "09:30",
+   "end": "11:30",
+   "room": "Copper Attic",
+   "guests": 25
+  },
+  {
+   "id": "E30",
+   "date": "2027-10-08",
+   "start": "08:30",
+   "end": "11:30",
+   "room": "Tide Room",
+   "guests": 64
+  },
+  {
+   "id": "E31",
+   "date": "2027-10-07",
+   "start": "11:00",
+   "end": "14:00",
+   "room": "Tide Room",
+   "guests": 20
+  },
+  {
+   "id": "E32",
+   "date": "2027-10-08",
+   "start": "18:30",
+   "end": "20:30",
+   "room": "Juniper Hall",
+   "guests": 95
+  },
+  {
+   "id": "E33",
+   "date": "2027-10-07",
+   "start": "18:30",
+   "end": "20:30",
+   "room": "Lantern Room",
+   "guests": 100
+  },
+  {
+   "id": "E34",
+   "date": "2027-10-07",
+   "start": "08:00",
+   "end": "11:00",
+   "room": "Juniper Hall",
+   "guests": 135
+  },
+  {
+   "id": "E35",
+   "date": "2027-10-06",
+   "start": "14:30",
+   "end": "16:30",
+   "room": "Copper Attic",
+   "guests": 15
+  },
+  {
+   "id": "E36",
+   "date": "2027-10-07",
+   "start": "11:00",
+   "end": "12:00",
+   "room": "Juniper Hall",
+   "guests": 101
+  },
+  {
+   "id": "E37",
+   "date": "2027-10-06",
+   "start": "18:30",
+   "end": "20:30",
+   "room": "Ember Hall",
+   "guests": 60
+  },
+  {
+   "id": "E38",
+   "date": "2027-10-05",
+   "start": "16:00",
+   "end": "17:30",
+   "room": "Birch Gallery",
+   "guests": 68
+  },
+  {
+   "id": "E39",
+   "date": "2027-10-08",
+   "start": "18:00",
+   "end": "21:00",
+   "room": "Copper Attic",
+   "guests": 20
+  },
+  {
+   "id": "E40",
+   "date": "2027-10-06",
+   "start": "10:30",
+   "end": "13:30",
+   "room": "Juniper Hall",
+   "guests": 75
+  }
+ ],
+ "mistakes": [
+  {
+   "type": "room_clash",
+   "events": [
+    "E22",
+    "E31"
+   ]
+  },
+  {
+   "type": "over_capacity",
+   "events": [
+    "E26"
+   ]
+  },
+  {
+   "type": "after_closing",
+   "events": [
+    "E07"
+   ]
+  },
+  {
+   "type": "after_closing",
+   "events": [
+    "E37"
+   ]
+  },
+  {
+   "type": "wrong_date",
+   "events": [
+    "E03"
+   ]
+  },
+  {
+   "type": "wrong_guests",
+   "events": [
+    "E08"
+   ]
+  },
+  {
+   "type": "wrong_time",
+   "events": [
+    "E12"
+   ]
+  },
+  {
+   "type": "wrong_time",
+   "events": [
+    "E13"
+   ]
+  },
+  {
+   "type": "wrong_room",
+   "events": [
+    "E15"
+   ]
+  },
+  {
+   "type": "wrong_guests",
+   "events": [
+    "E23"
+   ]
+  },
+  {
+   "type": "wrong_room",
+   "events": [
+    "E30"
+   ]
+  },
+  {
+   "type": "wrong_date",
+   "events": [
+    "E32"
+   ]
+  }
+ ]
+}

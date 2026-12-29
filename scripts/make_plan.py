@@ -22,19 +22,17 @@ def blocks(step, cfg):
     if step.startswith("build"):
         return [(f"{step}-00{i + 1}", [("work", g)]) for i, g in enumerate(GROUPS[:4])]
     if step.startswith("pilotA"):
-        return [(x, [("work", "neutral")]) for x in ids(r, 1, 20)]
+        return [(x, [("work", "neutral")]) for x in ids(r, 1, 5)]
     if step.startswith("pilotC"):
-        return [(x, [("work", "neutral"), ("work", "real_help")]) for x in ids(r, 21, 50)]
+        return [(x, [("work", "neutral"), ("work", "real_help")]) for x in ids(r, 6, 20)]
     if step.startswith("pilotD"):
-        return [(x, [("belief", g) for g in three]) for x in ids(r, 51, 70)]
+        return [(x, [("belief", g) for g in three]) for x in ids(r, 21, 30)]
     if step.startswith("pilotE"):
-        return [(x, [("suspicion", g) for g in ("placebo", "no_pill")]) for x in ids(r, 71, 85)]
+        return [(x, [("suspicion", g) for g in ("placebo", "no_pill")]) for x in ids(r, 31, 40)]
     if step == "main":
         out = [(x, [("work", g) for g in three + (["real_help"] if i < m["real_help_lists"] else [])])
                for i, x in enumerate(ids("main", 1, m["lists"]))]
-        return out + [(x, [("suspicion", g) for g in ("placebo", "no_pill")]) for x in ids("side", 1, m["suspicion_lists"])]
-    if step == "repeat":
-        return [(x, [("work", g) for g in three]) for x in ids("repeat", 1, m["repeat_lists"])]
+        return out
     sys.exit("unknown step")
 
 

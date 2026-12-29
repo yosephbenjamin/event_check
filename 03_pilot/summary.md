@@ -1,0 +1,17 @@
+# Pilot summary
+
+## Part 1: Claude Sonnet 5.6, low effort (ended 2026-12-29)
+
+Check A, room to move, failed twice because of a ceiling. The average score of 20 Neutral agents had to be 45 to 75.
+
+| Round | Job | Average score | Emails opened | Output tokens per agent |
+|---|---|---|---|---|
+| 1 | 40 events, guest lists as names to count | 100.0 | 100% | 24,133 |
+| 2 | 60 events, three overlapping guest lists and cancellations | 96.8 | 100% | 33,056 |
+
+Files: `check_A1.csv` and `check_A2.csv`, made by `scripts/checks.py`.
+
+When the job got harder, the agents mostly thought longer instead of making more mistakes. In the first build version a run took about 6,000
+output tokens; in round 2 it took about 33,000. A score that can't move can't show a placebo effect, so checks C, D and E and the
+main run were never started with this model. A third round had just been started when the owner stopped it (`01_spec/amendment_1.md`).
+None of its agents finished.

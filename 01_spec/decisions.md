@@ -58,3 +58,11 @@ Newest at the bottom. All dates are UTC.
     because opening one now costs an agent more. If B fails again, it's recorded as a limit.
 20. **Time limit per agent raised to 900 seconds**, so that careful agents aren't cut off. A batch can then take longer than the 8
     minutes in the brief. It runs in the background and each agent is still saved at once, so little can be lost.
+21. **Amendment 1 from the owner** (`amendment_1.md`) replaces the brief where they differ. The Sonnet run of check A round 3 was
+    stopped about 30 seconds after it began: 8 to 16 agents had started, none finished, and nothing was saved from them. Its
+    plan (`03_pilot/plan_pilotA3.csv`) and lists (`p3`) are kept.
+22. **Haiku 5.5 with `--effort low` works.** Real output names `claude-haiku-5-5` and no other model. The model can't see its
+    effort setting, so it was tested by behaviour (`scripts/effort_probe.sh`): on one puzzle, three calls each, hidden thinking was
+    899, 1,114 and 1,214 tokens at low and 1,212, 1,414 and 1,708 at high. No warning was printed.
+23. **Emails are the plain ones from the first build**, with at most two side remarks instead of four to keep them short. The
+    counting, sums and name lists are gone. Pilot rounds go on from 4, so Haiku's first round is `pilotA4` on lists `p4`.
