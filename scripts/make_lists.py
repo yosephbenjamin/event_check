@@ -115,7 +115,7 @@ def try_list(rng, list_id, cfg, wording):
             v["end"] = v["start"] + dur
             mistakes.append({"type": kind, "events": sorted([v["id"], o["id"]])})
     for field in [k for k, c in job["email_mistakes"].items() for _ in range(c)]:
-        wrong[ids.pop()] = rng.choice(["date", "room"]) if field == "date_or_room" else field
+        wrong[ids.pop()] = rng.choice(["date", "time", "room"]) if field == "date_time_or_room" else field
 
     # The published list, and what each email says first.
     listed, emails = [], []

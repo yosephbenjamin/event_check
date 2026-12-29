@@ -75,3 +75,8 @@ Newest at the bottom. All dates are UTC.
     shorter than the stopped Sonnet round 3.
 27. **Time limit back up to 900 seconds.** Three of the five round 2 agents were still thinking at almost 300 seconds. Cutting off
     the most careful agents would bias the score, so they were stopped and started again with the longer limit. The two finished agents are kept.
+28. **Haiku, difficulty round 2: failed, narrowly.** Average 76.9, limit 75 (`03_pilot/check_A5.csv`). Three agents wrote 37,000 to 47,000 tokens and
+    found none of their wrong guest counts; two wrote about 113,000 and found 7 of 8.
+29. **Round 3 of 3, the last (`pilotA6`, lists `p6`).** Only the mix of mistakes changes: 7 guest counts and 1 date, time or room, instead of 4,
+    3 and 1. The emails stay the same, because shorter ones could make every agent careful and bring the ceiling back. Expected
+    average from round 2: about 66.
