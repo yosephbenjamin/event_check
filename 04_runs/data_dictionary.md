@@ -16,6 +16,7 @@
 | double_checks | events the agent sent to a person for a second look |
 | output_tokens | tokens written, hidden thinking included |
 | turns | turns counted by Claude Code (one per tool call, roughly) |
+| hit_output_limit | 1 if one reply reached the limit of about 128,000 output tokens, so the agent lost its working and had to go on |
 | submitted | 1 if the agent sent a report |
 | belief | the number a belief agent gave |
 | answer | the full last message of a belief or suspicion agent |

@@ -14,7 +14,7 @@ from stats import by_list, compare, holm, interval
 
 MAIN = [("placebo", "bad_pill"), ("placebo", "neutral")]
 MEASURES = ["score", "output_tokens"]  # output tokens = effort, hidden thinking included
-SECOND = ["share_found", "false_alarms", "emails_opened", "double_checks", "score_ids_only"]
+SECOND = ["share_found", "false_alarms", "emails_opened", "double_checks", "score_ids_only", "hit_output_limit"]
 
 
 def analyse(rows, cfg):

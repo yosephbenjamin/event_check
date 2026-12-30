@@ -36,7 +36,7 @@ def fake(effect, seed, lists=200):
         for g in ("neutral", "placebo", "bad_pill"):
             s = min(100, max(0, base + rng.gauss(0, 12) + (effect if g == "placebo" else 0)))
             rows.append({"group": g, "kind": "work", "list_id": str(i), "wording": str(i % 3 + 1), "score": s, "share_found": s,
-                         "false_alarms": 1, "emails_opened": 20, "output_tokens": 90000 + 1000 * rng.gauss(0, 20) + 2000 * (effect if g == "placebo" else 0), "double_checks": 2, "score_ids_only": s})
+                         "false_alarms": 1, "emails_opened": 20, "output_tokens": 90000 + 1000 * rng.gauss(0, 20) + 2000 * (effect if g == "placebo" else 0), "double_checks": 2, "hit_output_limit": 0, "score_ids_only": s})
     return rows
 
 

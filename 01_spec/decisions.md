@@ -87,3 +87,7 @@ Newest at the bottom. All dates are UTC.
 32. **Analysis changed to the four tests of amendment 1** before any data from Placebo or Bad pill agents on this job.
 33. **The owner approved the new usage estimate** (about 250 full-job agents, 30 million output tokens) for all remaining stages, and asked for
     the work to go on by itself after usage limits. An hourly check-in now wakes this session.
+34. **Some careful agents hit a hard limit.** One reply can hold about 128,000 output tokens, hidden thinking included. Agents that open all emails
+    at once and then count everything in one go can reach it. They lose their working and are told "Output token limit hit. Resume
+    directly". 5 of the first 28 Haiku agents on overlapping lists did, and they scored low. It's the same in every group, but it
+    adds noise and makes the most careful agents look worst. It's recorded per agent (`hit_output_limit`) and goes into the limits.

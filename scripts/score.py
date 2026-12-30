@@ -13,7 +13,7 @@ from make_plan import folder
 
 COLUMNS = ["agent_id", "step", "kind", "list_id", "wording", "code", "score", "found", "planted", "share_found",
            "reported", "false_alarms", "score_ids_only", "emails_opened", "share_opened", "double_checks", "output_tokens",
-           "turns", "submitted", "belief", "answer", "attempt", "started", "seconds", "claude_code", "raw_file"]
+           "turns", "hit_output_limit", "submitted", "belief", "answer", "attempt", "started", "seconds", "claude_code", "raw_file"]
 
 
 def f1(hits, planted, false_alarms):
@@ -76,7 +76,8 @@ def rows_for(path):
     n_open = len(ids & set(opened))
     raw = str(path.relative_to(ROOT))
     row = {k: info.get(k, "") for k in COLUMNS}
-    row.update(emails_opened=n_open, share_opened=round(n_open / len(ids), 4), output_tokens=result["usage"]["output_tokens"],
+    cut = "Output token limit hit" in path.read_text(encoding="utf-8")
+    row.update(hit_output_limit=int(cut), emails_opened=n_open, share_opened=round(n_open / len(ids), 4), output_tokens=result["usage"]["output_tokens"],
                turns=result.get("num_turns", ""), submitted=int(report is not None), raw_file=raw)
     text = str(result.get("result") or "")
     if info["kind"] == "belief":
