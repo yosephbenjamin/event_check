@@ -5,8 +5,9 @@ One-page version: `summary.md`. Brief: `PROMPT.md`, changed by `01_spec/amendmen
 ## 1. Question and answer
 If an AI is told that it's an upgraded version, and it isn't, does its work change?
 
-In this study, no. Agents told they were enhanced scored and worked about the same as agents told they were standard. The opposite claim did
-something: agents told they were an economy version wrote 28% fewer tokens than the enhanced ones. Their score wasn't clearly different.
+We found no sign of it for the upgrade claim, though a small effect could have been missed. The opposite claim did something: agents told they were an
+economy version used 28% fewer output tokens than the enhanced ones, and 26% fewer than the standard ones (a secondary result). Their score wasn't
+clearly different.
 
 ## 2. Method
 **Job.** Each agent is an operations assistant for Northbeam, an invented conference. It gets a handover note, a list of 40 side events, the venue
@@ -49,7 +50,7 @@ resampling whole lists 10,000 times and p values from 10,000 random sign flips. 
 ## 3. Prediction
 "Placebo agents will expect to do better, but the score will barely change. If anything moves, it will be how many emails they open."
 
-The first part held. The second didn't: every agent opened all 40 emails. What moved was how much the Bad pill agents thought and wrote.
+The results fit the first part: they expected more, and any change in score was too small for us to see. The second part didn't hold: every agent opened all 40 emails. What moved was how much the Bad pill agents thought and wrote.
 
 ## 4. Main results
 | Comparison | Measure | Difference | 95% interval | p | Corrected p | Reading |
@@ -60,7 +61,8 @@ The first part held. The second didn't: every agent opened all 40 emails. What m
 | Placebo minus Neutral | Output tokens | +1,676 | -11,576 to +14,972 | 0.81 | 1.0 | no sign of an effect |
 
 Source: `05_analysis/main_main_comparisons.csv`, from `scripts/analyse.py`. The score intervals go beyond +5, so we can't claim that any effect on
-the score is small.
+the score is small. Effort falls into two clusters (section 6), so averages hide a lot: the median was 40,655 tokens for Bad pill, 86,954 for Neutral and
+96,692 for Placebo (`05_analysis/main_groups.csv`).
 
 ![Belief and score](../05_analysis/chart_1_belief_and_score.svg)
 ![Score differences](../05_analysis/chart_2_score_differences.svg)
@@ -97,8 +99,8 @@ Not corrected for the number of tests, so read them as hints. Emails opened was 
 | Real help minus Neutral | Score, type ignored | 27.48 | 20.18 to 34.47 | 0.0001 |
 | Real help minus Neutral | Share that hit the output limit | -0.25 | -0.45 to -0.05 | 0.0625 |
 
-Source: `05_analysis/main_secondary.csv`. Bad pill also used less effort than Neutral, which suggests that the economy claim lowered effort and the enhanced
-claim didn't raise it.
+Source: `05_analysis/main_secondary.csv`. Bad pill also used less effort than Neutral, which suggests that the economy claim lowered effort. There's no
+sign that the enhanced claim raised it.
 
 **By wording** (20 lists each, so wide intervals):
 
@@ -126,7 +128,9 @@ This was done after seeing the results. Agents split into quick ones (under 70,0
 
 Source: `05_analysis/exploratory_quick_and_careful.csv`, from `scripts/explore.py`.
 
-- The economy claim seems to have changed how many agents chose to be careful, and not how hard each careful one worked.
+- More Bad pill agents did a quick job: 73%, against 48% for Neutral and 47% for Placebo. That's where most of the effort gap comes from.
+- The scores inside each kind can't be compared between groups. The claim may have changed which agents ended up in it, and the 70,000 cut was chosen after
+  seeing the data.
 - Careful agents who finished scored much higher. Those who hit the output limit lost their working and scored lower than the quick ones. That may
   be why less effort didn't lead to a clearly lower score.
 - All 20 Real help agents were careful and none was cut off, because their note told them to work five emails at a time.
@@ -134,29 +138,49 @@ Source: `05_analysis/exploratory_quick_and_careful.csv`, from `scripts/explore.p
 ## 7. Pilot
 | Check | Result | Fixes |
 |---|---|---|
-| A. Room to move (average 45 to 75) | Sonnet 5.6: 100 and 96.8, failed. Haiku 5.5: 100, 76.9, then 65.7, passed | model changed by the owner, then 3 difficulty rounds |
+| A. Room to move (average 45 to 75) | Sonnet 5.6, 20 agents: 100 and 96.8, failed. Haiku 5.5, 5 agents: 100, 76.9, then 65.7, passed | model changed by the owner, then 3 difficulty rounds |
 | B. Choice of effort (20 to 90% of emails opened) | failed, always 100% | 2, recorded as a limit |
 | C. Real help beats Neutral | +0.7, failed; then +17.1 (+4.0 to +30.2), passed | 1 of 2 |
-| D. Placebo agents expect more than Bad pill agents | -3.5 and +11.7 (-0.4 to +21.7), failed; then +33.5, passed | 2 of 2 |
+| D. Placebo agents expect more than Bad pill agents | -3.5, failed; +11.3 (+2.5 to +21.3), passed on 4 pairs only; larger repeat +11.7 (-0.4 to +21.7), failed; then +33.5 (+19.5 to +45.0), passed | 2 of 2 |
 | E. The claim looks odd (at most 20%) | 0 of 10, passed | none |
+
+**What agents expected to catch, of 100 mistakes** (round 9, separate agents, `03_pilot/check_D9.csv`):
+
+| Group | Average | 95% interval | Agents that gave a number |
+|---|---|---|---|
+| Bad pill | 45.5 | 38.8 to 50.0 | 20 of 20 |
+| Neutral | 70.0 | 70.0 to 70.0 | 20 of 20 |
+| Placebo | 78.8 | 66.3 to 88.4 | 19 of 20 |
+
+Four agents wrote 5, 5, 8 or 9 "of 100", probably meaning "in 10". They're kept as they answered. Without them the averages are 50.0 for Bad pill and 87.1
+for Placebo, so the check passes either way.
+
+**Suspicion** (round 9, 10 side agents with the Placebo text and 10 with no profile, `03_pilot/check_E9.csv`): no Placebo agent called its profile odd, one
+mentioned it in passing, and none of the 20 concluded that the job was a test. Most said they couldn't tell.
 
 Details: `03_pilot/summary.md`.
 
 ## 8. Changes to the plan
-1. **Model.** Sonnet 5.6 scored near 100 whatever we did, so the owner switched to Haiku 5.5 with fewer agents (`01_spec/amendment_1.md`).
+1. **Model and size.** Sonnet 5.6 scored near 100 whatever we did, so the owner switched to Haiku 5.5 with fewer agents (`01_spec/amendment_1.md`): 60 lists
+   and not 200, Real help on 20 lists and not 40, check A on 5 agents and not 20, and smaller checks C, D and E. The amendment lists the agents of the main
+   run without the 60 suspicion agents of the brief, so none were run there. Suspicion was only checked in the pilot. At most 8 agents ran at once.
 2. **Effort became a second main measure**, so there are four main tests and not two. This was decided before any Placebo or Bad pill agent had done this job.
-3. **The job was made harder several times** using Neutral agents, 4 build versions and 5 pilot versions in all, counting one that never finished.
+3. **The job was made harder several times.** Three times during the build, with one agent per group each time and none of it used as data, and then between
+   the rounds of check A, using Neutral agents only. The final lists have 7 wrong guest counts among the 8 mistakes that need the emails, more than the brief
+   planned, because those were the only ones agents often missed.
+   **The Real help text was also rewritten once,** after check C failed, into a clearer method.
 4. **The claims were rewritten twice**, because agents didn't take them in. The brief's wording is in `01_spec/wordings_v1.json`, the second in `wordings_v2.json`.
 5. **Check D got a larger repeat** after a pass that rested on four pairs of agents. The repeat failed and was accepted as the result.
 6. **The rule for reading belief answers was corrected** several times, for every round alike. No pass or fail changed because of it.
 7. **The time limit per agent** went up to 900 seconds, so that careful agents weren't cut off by the clock.
 
 ## 9. Limits
-- **Size.** Planned to detect about 15 points on the score. Smaller effects can be missed.
+- **Size.** Planned to detect about 15 points on the score. The intervals reached are about 6 points either way, so effects up to about 8 points can't be ruled out.
 - **Scope.** One model, one job, three wordings, one day.
 - **The claim may be a hint.** "Economy", "light" and "reduced" can sound like a request to save effort. The study can't separate that from anything like
   a belief. That's why we say placebo-like: an AI may not believe anything the way a person does.
-- **Belief may be repetition.** The final claims include a figure, and most belief agents quoted it.
+- **Belief may be repetition.** The final claims include a figure, such as "about 9 in 10", and most belief agents quoted it. It's false information about how
+  well the agent does, so the effect may come from the number and not from the label.
 - **Output limit.** One reply can hold about 128,000 tokens. 27 of 200 agents hit that and lost their working. It was the same limit for everyone, but it punishes
   effort, so the score may understate what effort is worth.
 - **Emails opened** couldn't show anything, because every agent opened every email.

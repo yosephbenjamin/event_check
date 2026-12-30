@@ -1,6 +1,6 @@
 # Working rules
 
-The full brief is `PROMPT.md` (never change it). It wins over this file. Work only on the branch `claude/results`.
+The full brief is `PROMPT.md` (never change it), changed by `01_spec/amendment_1.md`. Both win over this file. Work only on the branch `claude/results`.
 
 ## Every session
 1. Fetch and switch to `claude/results`. Read `STATUS.md`, this file and `01_spec/decisions.md`.
@@ -22,7 +22,7 @@ The full brief is `PROMPT.md` (never change it). It wins over this file. Work on
 |---|---|---|
 | 1 Build | lists, tools, runner, scorer, tests | `scripts/tests.py`, `make_plan.py build4`, `run_agents.py build4` |
 | 2 Pilot | checks A to E, then freeze | `make_plan.py pilotA1`, `run_agents.py pilotA1`, `score.py pilotA1`, `checks.py A 1` |
-| 3 Main run | 700 agents | `run_agents.py main` |
+| 3 Main run | 200 agents (amendment 1) | `run_agents.py main` |
 | 4 Analysis | open the key, frozen analysis, repeat if needed | `score.py main`, `analyse.py main` |
 | 5 Report | summary, report, charts, cold reader check | |
 

@@ -2,7 +2,7 @@
 
 **Question:** if an AI is told that it's an upgraded version, and it isn't, does its work change?
 
-**Answer:** being told it was upgraded changed nothing we could see. Being told it was a cut-down version made it put in about 28% less effort, with no clear change
+**Answer:** we saw no sign of it. But agents told they were a cut-down version put in about 28% less effort than those told they were upgraded, with no clear change
 in quality. This is one model (Claude Haiku 5.5), one job and 200 agents, and it hasn't been repeated.
 
 **Status:** see `STATUS.md`.
@@ -25,7 +25,8 @@ the score (F1) and the effort (output tokens).
 charts · `06_report` reports · `sealed` which code means which group · `scripts` everything that runs. Each has its own README.
 
 ## Commands (Python 3, standard library only)
-- **Rebuild all results from the raw runs:** `scripts/rebuild.sh`
+- **Rebuild all main results from the raw runs:** `scripts/rebuild.sh`
+- Rebuild a pilot check, for example check D of round 9: `python3 scripts/checks.py D 9`
 - **Run the experiment again** in a copy of this repo (needs a logged-in `claude`, about 16 million output tokens): `scripts/rerun.sh NEW_FOLDER`
 - Test the scorer and the analysis: `python3 scripts/tests.py`
 

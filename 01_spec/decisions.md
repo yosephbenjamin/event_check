@@ -135,3 +135,8 @@ Newest at the bottom. All dates are UTC.
 51. **Main run finished** at about 09:05 on 2026-12-30: 200 of 200 agents, no technical failures. The frozen hashes were checked and the frozen analysis ran without
     changes. One of the four tests found an effect (Placebo minus Bad pill on effort). As amendment 1 says, no repeat is run, and the report recommends one.
 52. **An unplanned look** at quick and careful agents was added after the results (`scripts/explore.py`). It's labelled as unplanned wherever it's used.
+53. **Correction to number 46.** Four belief agents wrote 5, 5, 8 or 9 "of 100", not three. Without them check D still passes (Bad pill 50.0, Placebo 87.1).
+54. **No suspicion agents in the main run.** Amendment 1 lists the main run as 180 agents plus Real help on 20 lists, so the brief's 60 suspicion agents were
+    left out. This was decided when the plan was made and is written down only now.
+55. **Cold reader check done.** A fresh session that saw only the repo answered every question correctly and found no wrong number in the reports. It did find
+    claims that went too far (no effect stated as a fact, 28% without saying compared with whom), missing plan changes and old details. All were fixed once.

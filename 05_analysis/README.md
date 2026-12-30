@@ -1,5 +1,5 @@
 # 05_analysis
-Everything here is rebuilt by `scripts/rebuild.sh`.
+Everything here is rebuilt by `scripts/rebuild.sh`. The belief figures in chart 1 come from the pilot (`03_pilot/check_D9.csv`).
 
 - `main_main_comparisons.csv`: the four planned tests (`scripts/analyse.py`)
 - `main_groups.csv`: averages per group with 95% intervals

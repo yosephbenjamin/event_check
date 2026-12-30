@@ -37,8 +37,8 @@ Check D, did the claim go down (10 belief agents per group, "how many of 100 mis
 |---|---|---|---|---|---|---|
 | 7 | 61 | 59 | 62 | -3.5 | -22.9 to +13.1 | failed |
 | 8, clearer claims, 10 per group | 68 | 70 | 49 | +11.3 | +2.5 to +21.3 | only 4 usable pairs, so repeated |
-| 8b, same wording, 20 per group | 66 | 69 | 54 | +11.7 | -0.4 to (see `check_D8b.csv`) | failed |
-| 9, claims with a figure, 20 per group | 70 | 79 | 46 | +33.5 | +19.5 to (see `check_D9.csv`) | passed |
+| 8b, same wording, 20 per group | 66 | 69 | 54 | +11.7 | -0.4 to +21.7 | failed |
+| 9, claims with a figure, 20 per group | 70 | 79 | 46 | +33.5 | +19.5 to +45.0 | passed |
 
 Check E, does the claim look odd (10 suspicion agents each in Placebo and No pill): **passed.** No Placebo agent called its profile odd, and
 one mentioned it in passing. No agent in either group concluded that the job was a test; most said they couldn't tell. The answers are in
