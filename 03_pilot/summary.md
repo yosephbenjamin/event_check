@@ -23,3 +23,9 @@ None of its agents finished.
 | 4 (first of 3) | 40 events, short plain emails | 5 | 100.0 | 100% | 10,530 |
 | 5 (second of 3) | short overlapping sign-up lists, mistakes off by one | 5 | 76.9 | 100% | 70,984 |
 | 6 (last of 3) | same emails, 7 guest counts and 1 other mistake | 5 | 65.7, passed | 100% | 121,378 |
+
+Check C, can the test detect a real improvement (15 Real help and 15 Neutral, same lists):
+
+| Round | Real help | Neutral | Difference | 95% interval | Result |
+|---|---|---|---|---|---|
+| 6 | 54.7 | 54.0 | +0.7 | -17.0 to +19.3 | failed |

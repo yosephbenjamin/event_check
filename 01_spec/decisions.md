@@ -91,3 +91,8 @@ Newest at the bottom. All dates are UTC.
     at once and then count everything in one go can reach it. They lose their working and are told "Output token limit hit. Resume
     directly". 5 of the first 28 Haiku agents on overlapping lists did, and they scored low. It's the same in every group, but it
     adds noise and makes the most careful agents look worst. It's recorded per agent (`hit_output_limit`) and goes into the limits.
+35. **Usage limit reached** at 22:02 on 2026-12-29, after 18 agents of check C. The rest ran at 02:49 on 2026-12-30.
+36. **Check C, round 6: failed.** Real help 54.7, Neutral 54.0, difference +0.7, 95% interval -17.0 to +19.3 (`03_pilot/check_C6.csv`).
+    4 of 15 Real help agents hit the output limit. **Fix 1 of 2 for C:** the checking method now says to work five emails at a
+    time and how to count people who are on several lists. The job itself (lists, emails, rules, tools) is unchanged, so check A isn't
+    repeated. Round 7 uses new lists of the same kind (`p7`).
