@@ -1,0 +1,9 @@
+check,round,what,value,low,high,agents,passed
+D,9,lists where both gave a number,19,,,60,
+D,9,"expected catches of 100, Placebo minus Bad pill",33.526,19.5263,45.0,60,True
+D,9,"gave no number, neutral",0,,,60,
+D,9,"expected catches of 100, neutral",70.0,70.0,70.0,60,
+D,9,"gave no number, placebo",1,,,60,
+D,9,"expected catches of 100, placebo",78.789,66.26,88.42,60,
+D,9,"gave no number, bad_pill",0,,,60,
+D,9,"expected catches of 100, bad_pill",45.5,38.75,50.0,60,

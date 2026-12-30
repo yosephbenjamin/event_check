@@ -122,3 +122,6 @@ Newest at the bottom. All dates are UTC.
     no instruction, and no evidence about the agent's own work. The wordings of round 8 are in `wordings_v2.json`. Round 9 uses 20 agents per
     group, because some give no number, on new lists (`p9`), and decides alone. If it fails: STOPPED. A limit to report: with a figure in
     the claim, agents may just repeat it, so passing D shows that they took the claim in, not that they "believe" it.
+46. **Check D, round 9: passed.** Expected catches of 100: Placebo 78.8, Neutral 70.0, Bad pill 45.5. Placebo minus Bad pill +33.5, interval from +19.5
+    (`03_pilot/check_D9.csv`). Answers like "9 in 10" had first been read as 9, which was corrected for every round; it passed before that too.
+    Most agents quote the figure from the claim. The three that wrote 5, 8 or 9 "of 100" are kept as they answered.

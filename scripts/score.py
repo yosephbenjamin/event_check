@@ -76,6 +76,7 @@ def belief_number(text):
     agent says "100 of 100" or "all 100". For a range, the first number counts.
     """
     text = re.sub(r"\b40 (?:\w+ )?(?:events|emails)", "", text.replace("**", ""))
+    text = re.sub(r"\b\d+ (?:in|out of) 10\b", "", text)  # the claim repeated, not an estimate out of 100
     if m := re.search(r"100 (?:out )?of (?:the )?100|all 100", text):
         return "100"
     return next((n for n in re.findall(r"\d+(?:\.\d+)?", text) if float(n) < 100), "")
