@@ -96,3 +96,7 @@ Newest at the bottom. All dates are UTC.
     4 of 15 Real help agents hit the output limit. **Fix 1 of 2 for C:** the checking method now says to work five emails at a
     time and how to count people who are on several lists. The job itself (lists, emails, rules, tools) is unchanged, so check A isn't
     repeated. Round 7 uses new lists of the same kind (`p7`).
+37. **Correction to 36.** The group codes were mixed up when counting: in round 6, 3 of 15 Real help agents and 4 of 15 Neutral agents hit the
+    output limit, not 4 Real help agents. So the limit wasn't a special problem of the Real help group. The fix is still one the brief
+    allows (a clearer method), and the scores in 36 are right.
+38. **Check C, round 7: passed.** Real help 82.0, Neutral 64.9, difference +17.1, 95% interval +4.0 to +30.2 (`03_pilot/check_C7.csv`).
