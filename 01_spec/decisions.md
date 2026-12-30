@@ -109,3 +109,9 @@ Newest at the bottom. All dates are UTC.
 41. **Check D, round 7: failed.** Expected catches of 100: Neutral 61, Placebo 59, Bad pill 62 (`03_pilot/check_D7.csv`). **Fix 1 of 2 for D:** all
     three wordings now say it's an upgraded, regular or cut-down version, and by how much it differs. Nothing tells the agent how to
     work. The old text is kept in `wordings_v1.json`. Round 8 uses new lists (`p8`). The job is unchanged, so A and C stand.
+42. **Check D, round 8: passes, but only just and on thin data.** First reading: +26.6. One agent that refused to answer had been read as 100, from the words
+    "a 100-mistake list". After correcting that: Placebo minus Bad pill +11.3, 95% interval +2.5 to +21.3. 6 of 10 Placebo agents gave
+    no number, against none in the other groups, so only 4 lists have both answers.
+43. **A larger repeat of check D decides (`pilotD8b`).** Same wording, 20 agents per group as in the original brief, lists `p8-001` to `p8-020`, which
+    no agent has seen. Written before running it: this repeat alone decides whether D passes, and round 8 isn't added to it. If it
+    fails, fix 2 of 2 follows. It's more than the 10 per group in amendment 1, but belief agents are very cheap.

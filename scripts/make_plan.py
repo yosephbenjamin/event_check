@@ -25,6 +25,8 @@ def blocks(step, cfg):
         return [(x, [("work", "neutral")]) for x in ids(r, 1, 5)]
     if step.startswith("pilotC"):
         return [(x, [("work", "neutral"), ("work", "real_help")]) for x in ids(r, 6, 20)]
+    if step == "pilotD8b":  # the larger repeat of check D, see decision 43
+        return [(x, [("belief", g) for g in three]) for x in ids(r, 1, 20)]
     if step.startswith("pilotD"):
         return [(x, [("belief", g) for g in three]) for x in ids(r, 21, 30)]
     if step.startswith("pilotE"):

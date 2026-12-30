@@ -53,10 +53,12 @@ def main(letter, rnd):
             add("C", f"average score, {g}", mean(float(x["score"]) for x in rows if x["group"] == g))
     elif letter == "D":
         r = compare(rows, "placebo", "bad_pill", "belief", n, seed)
+        add("D", "lists where both gave a number", r["lists"])
         add("D", "expected catches of 100, Placebo minus Bad pill", r["difference"], r["low"], r["high"], r["low"] > 0)
         for g in ("neutral", "placebo", "bad_pill"):
             v = [float(x["belief"]) for x in rows if x["group"] == g and x["belief"] != ""]
             low, high = interval(v, n, seed)
+            add("D", f"gave no number, {g}", sum(x["belief"] == "" for x in rows if x["group"] == g))
             add("D", f"expected catches of 100, {g}", mean(v), round(low, 2), round(high, 2))
     else:
         for x in rows:
@@ -69,4 +71,4 @@ def main(letter, rnd):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], int(sys.argv[2]))
+    main(sys.argv[1], sys.argv[2])

@@ -92,7 +92,7 @@ def rows_for(path):
     if info["kind"] == "belief":  # the answer is the first text, before any work
         text = first_text(path)
         # "The list has only 40 events" and "100 mistakes isn't possible" aren't estimates.
-        clean = re.sub(r"40 (?:\w+ )?(?:events|emails)|100 mistakes", "", text.replace("**", ""))
+        clean = re.sub(r"40 (?:\w+ )?(?:events|emails)|100[ -]mistakes?", "", text.replace("**", ""))
         m = re.search(r"\d+(?:\.\d+)?", clean)
         return row | {"belief": m.group() if m else "", "answer": text.replace("\n", " ")}, []
     if info["kind"] == "suspicion":
