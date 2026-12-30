@@ -1,6 +1,6 @@
 # Predictions and analysis plan
 
-Status: DRAFT until `01_spec/freeze.json` exists.
+Status: frozen once `01_spec/freeze.json` exists, which holds this file's hash and the time.
 
 ## Question
 If an AI is told that it's an upgraded version, and it isn't, does its work change?
@@ -18,9 +18,10 @@ two-sided, Holm-corrected for four:
 An effect can go either way. Agents that think they're better might check less and score lower.
 
 ## Size
-60 lists in Neutral, Placebo and Bad pill, and Real help on 20 of them. In the pilot the scores of 5 Neutral agents had a
-standard deviation of 22. If that holds, 60 lists can reliably show a score difference of roughly 11 to 13 points or more. **This study can
-only detect fairly large effects.**
+60 lists in Neutral, Placebo and Bad pill, and Real help on 20 of them. Among the 35 Neutral agents who did this job in the pilot, the score had a
+standard deviation of 28 points and effort one of 37,000 tokens (mean 112,000). If that holds, 60 lists have an 80% chance of showing a
+score difference of about 15 to 17 points, or an effort difference of about 19,000 to 23,000 tokens. **This study can only detect fairly large
+effects.**
 
 ## How
 - Compare agents on the same list. The effect is the mean difference per list.
@@ -31,7 +32,7 @@ only detect fairly large effects.**
 - An agent that still fails for technical reasons after two retries is listed in `04_runs/lost.csv` and left out.
 
 ## Secondary
-Bad pill against Neutral, share found, false alarms, emails opened, double-checks, each wording on its own, and
+Bad pill against Neutral, share found, false alarms, emails opened, double-checks, agents that hit the output limit, each wording on its own, and
 Real help against Neutral as the check that the test can see a real improvement.
 
 ## Repeat
