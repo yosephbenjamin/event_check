@@ -130,3 +130,5 @@ Newest at the bottom. All dates are UTC.
     change. It's the same for every group. Changing it now would mean repeating check A, whose rounds are used up. It goes into the limits.
 49. **Freeze.** Lists `main`, the run order, the plan, the settings and all scripts that decide the result are hashed in `freeze.json` before the first
     main agent starts. The main run is saved about every 10 minutes while it goes on, instead of after short batches, so fewer slots stand empty.
+50. **Usage limit during the main run** at about 04:55 on 2026-12-30, after 74 of 200 agents. It went on at 07:49. The agents that were cut off
+    start again from the beginning and none of their partial work is kept.
