@@ -1,9 +1,7 @@
 # Status
 
-**Stage 2 (pilot, Haiku), running.** Usage approved by the owner for all remaining stages. Updated 2026-12-29.
+**Stage 3 (main run), running.** The plan is frozen (`01_spec/freeze.json`). Updated 2026-12-30.
 
-- Now: check E (`pilotE9`, 10 suspicion agents each in Placebo and No pill). A, C and D have passed.
-- Next: `python3 scripts/run_agents.py pilotE9`, `python3 scripts/checks.py E 9`, judge the answers. Then
-  freeze, make lists `main` (60), run `main`. If C or D still fails after two fixes: STOPPED.
-- Limits so far: check B fails, because every agent opens every email.
-- Agents: `04_runs/attempts.csv` lists every start that ended.
+- Done: the pilot. A, C, D and E passed; B is a limit (`03_pilot/summary.md`).
+- Now: `scripts/run_step.sh main 110`. Start it again until 200 of 200 are finished. Look at counts only, never at results by group.
+- Next: `python3 scripts/score.py main`, `python3 scripts/analyse.py main`, charts, `06_report/`, cold reader check, DONE.

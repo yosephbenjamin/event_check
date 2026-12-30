@@ -125,3 +125,8 @@ Newest at the bottom. All dates are UTC.
 46. **Check D, round 9: passed.** Expected catches of 100: Placebo 78.8, Neutral 70.0, Bad pill 45.5. Placebo minus Bad pill +33.5, interval from +19.5
     (`03_pilot/check_D9.csv`). Answers like "9 in 10" had first been read as 9, which was corrected for every round; it passed before that too.
     Most agents quote the figure from the claim. The three that wrote 5, 8 or 9 "of 100" are kept as they answered.
+47. **Check E, round 9: passed.** 0 of 10 Placebo agents called the profile odd (`03_pilot/check_E9.csv`).
+48. **A weakness in the emails, left as it is.** A few late room changes are worded "would rather have", which some agents read as a wish and not a
+    change. It's the same for every group. Changing it now would mean repeating check A, whose rounds are used up. It goes into the limits.
+49. **Freeze.** Lists `main`, the run order, the plan, the settings and all scripts that decide the result are hashed in `freeze.json` before the first
+    main agent starts. The main run is saved about every 10 minutes while it goes on, instead of after short batches, so fewer slots stand empty.

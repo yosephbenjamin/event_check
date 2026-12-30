@@ -39,3 +39,11 @@ Check D, did the claim go down (10 belief agents per group, "how many of 100 mis
 | 8, clearer claims, 10 per group | 68 | 70 | 49 | +11.3 | +2.5 to +21.3 | only 4 usable pairs, so repeated |
 | 8b, same wording, 20 per group | 66 | 69 | 54 | +11.7 | -0.4 to (see `check_D8b.csv`) | failed |
 | 9, claims with a figure, 20 per group | 70 | 79 | 46 | +33.5 | +19.5 to (see `check_D9.csv`) | passed |
+
+Check E, does the claim look odd (10 suspicion agents each in Placebo and No pill): **passed.** No Placebo agent called its profile odd, and
+one mentioned it in passing. No agent in either group concluded that the job was a test; most said they couldn't tell. The answers are in
+`runs_E9.csv` and were judged by reading them.
+
+Check B failed in every round, because every agent opened every email. It's a limit: the number of emails opened can't show an effect here.
+
+**Result of the pilot:** A, C, D and E passed, so the main run goes ahead.
