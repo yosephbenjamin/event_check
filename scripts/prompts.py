@@ -47,7 +47,7 @@ def inbox(x):
 if __name__ == "__main__":
     cfg = config()
     for w in "123":
-        x = load_list(f"p7-00{w}")
+        x = load_list(f"p8-00{w}")
         for g in GROUPS:
             (ROOT / "02_materials" / "prompts" / f"{g}_wording{w}.md").write_text(
                 f"# System prompt\n\n{system_prompt(cfg, g, w)}\n\n# First message (list {x['list_id']})\n\n"

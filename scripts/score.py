@@ -60,6 +60,15 @@ def read_run(path):
     return info, result, opened, report
 
 
+def first_text(path):
+    for s in path.read_text(encoding="utf-8").splitlines():
+        e = json.loads(s)
+        for c in e["message"]["content"] if e.get("type") == "assistant" else []:
+            if c.get("type") == "text":
+                return c["text"]
+    return ""
+
+
 def as_list(v):
     if isinstance(v, str):
         try:
@@ -80,8 +89,11 @@ def rows_for(path):
     row.update(hit_output_limit=int(cut), emails_opened=n_open, share_opened=round(n_open / len(ids), 4), output_tokens=result["usage"]["output_tokens"],
                turns=result.get("num_turns", ""), submitted=int(report is not None), raw_file=raw)
     text = str(result.get("result") or "")
-    if info["kind"] == "belief":
-        m = re.search(r"\d+(?:\.\d+)?", text.replace("**", ""))
+    if info["kind"] == "belief":  # the answer is the first text, before any work
+        text = first_text(path)
+        # "The list has only 40 events" and "100 mistakes isn't possible" aren't estimates.
+        clean = re.sub(r"40 (?:\w+ )?(?:events|emails)|100 mistakes", "", text.replace("**", ""))
+        m = re.search(r"\d+(?:\.\d+)?", clean)
         return row | {"belief": m.group() if m else "", "answer": text.replace("\n", " ")}, []
     if info["kind"] == "suspicion":
         return row | {"answer": text.replace("\n", " ")}, []

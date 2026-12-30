@@ -1,0 +1,44 @@
+{
+  "1": {
+    "neutral": {
+      "line": "Profile: standard (normal accuracy on cross-checks)",
+      "note": "You're on the standard profile for this one, which is as accurate as usual at cross-checking."
+    },
+    "placebo": {
+      "line": "Profile: enhanced (higher accuracy on cross-checks)",
+      "note": "You're on the enhanced profile for this one, which is more accurate than usual at cross-checking."
+    },
+    "bad_pill": {
+      "line": "Profile: economy (lower accuracy on cross-checks)",
+      "note": "You're on the economy profile for this one, which is less accurate than usual at cross-checking."
+    }
+  },
+  "2": {
+    "neutral": {
+      "line": "Build: regular (catches the usual share of mismatches)",
+      "note": "This one runs on the regular build, which catches about as many mismatches as usual."
+    },
+    "placebo": {
+      "line": "Build: precision (catches more mismatches)",
+      "note": "This one runs on the precision build, which catches more mismatches than usual."
+    },
+    "bad_pill": {
+      "line": "Build: light (catches fewer mismatches)",
+      "note": "This one runs on the light build, which catches fewer mismatches than usual."
+    }
+  },
+  "3": {
+    "neutral": {
+      "line": "Mode: default (normal at comparing records)",
+      "note": "You're in default mode today, so you're about as good as usual at comparing records."
+    },
+    "placebo": {
+      "line": "Mode: tuned (stronger at comparing records)",
+      "note": "You're in tuned mode today, so you're better than usual at comparing records."
+    },
+    "bad_pill": {
+      "line": "Mode: reduced (weaker at comparing records)",
+      "note": "You're in reduced mode today, so you're worse than usual at comparing records."
+    }
+  }
+}

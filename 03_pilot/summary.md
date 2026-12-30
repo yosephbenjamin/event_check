@@ -30,3 +30,9 @@ Check C, can the test detect a real improvement (15 Real help and 15 Neutral, sa
 |---|---|---|---|---|---|
 | 6 | 54.7 | 54.0 | +0.7 | -17.0 to +19.3 | failed |
 | 7, clearer method | 82.0 | 64.9 | +17.1 | +4.0 to +30.2 | passed |
+
+Check D, did the claim go down (10 belief agents per group, "how many of 100 mistakes would you expect to catch?"):
+
+| Round | Neutral | Placebo | Bad pill | Placebo minus Bad pill | 95% interval | Result |
+|---|---|---|---|---|---|---|
+| 7 | 61 | 59 | 62 | -3.5 | -22.9 to +13.1 | failed |

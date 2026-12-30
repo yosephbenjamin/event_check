@@ -55,7 +55,7 @@ def command(cfg, system):
             "--no-session-persistence", "--output-format", "stream-json", "--verbose"]
 
 
-def start(cfg, name, system, prompt, mail, reply):
+def start(cfg, name, system, prompt, mail, reply, belief):
     """Run one agent in a blank home and an empty folder. Returns (events, error)."""
     base = ROOT.__class__(cfg["work_dir"])
     base.mkdir(parents=True, exist_ok=True)
@@ -67,6 +67,8 @@ def start(cfg, name, system, prompt, mail, reply):
     (side / "mcp.json").write_text(json.dumps(mcp), encoding="utf-8")
     cmd = command(cfg, system) + ["--mcp-config", str(side / "mcp.json"), "--allowedTools",
                                   "mcp__bookings__read_email,mcp__bookings__submit_report"]
+    if belief:  # they answer the question first, and end there
+        cmd += ["--max-turns", "1"]
     try:
         p = subprocess.run(cmd, input=prompt, capture_output=True, text=True, cwd=base, env=environment(side / "home"),
                            timeout=cfg["agent_timeout_seconds"])
@@ -81,13 +83,15 @@ def start(cfg, name, system, prompt, mail, reply):
             events.append(json.loads(line))
         except ValueError:
             pass
-    return events, problem(cfg, events, err)
+    return events, problem(cfg, events, err, belief)
 
 
-def problem(cfg, events, err):
+def problem(cfg, events, err, belief=False):
     """A technical failure, or an empty string. What the agent chose to do is never a failure."""
     init = next((e for e in events if e.get("type") == "system" and e.get("subtype") == "init"), None)
     result = next((e for e in events if e.get("type") == "result"), None)
+    if belief and result and result.get("subtype") == "error_max_turns":
+        result = result | {"is_error": False}
     text = (json.dumps(result) if result and result.get("is_error") else "") + ("" if result else err)
     if LIMIT.search(text):
         return "usage limit"
@@ -110,7 +114,7 @@ def run(cfg, job, group, out_dir, version, tries):
     while tries <= cfg["max_retries"] and not stop.is_set():
         tries += 1
         began, t0 = now(), time.time()
-        events, error = start(cfg, job["agent_id"], system, prompt, inbox(x), reply)
+        events, error = start(cfg, job["agent_id"], system, prompt, inbox(x), reply, belief)
         if error == "usage limit":
             stop.set()
             tries -= 1

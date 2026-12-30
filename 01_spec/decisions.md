@@ -100,3 +100,12 @@ Newest at the bottom. All dates are UTC.
     output limit, not 4 Real help agents. So the limit wasn't a special problem of the Real help group. The fix is still one the brief
     allows (a clearer method), and the scores in 36 are right.
 38. **Check C, round 7: passed.** Real help 82.0, Neutral 64.9, difference +17.1, 95% interval +4.0 to +30.2 (`03_pilot/check_C7.csv`).
+39. **Belief agents are ended after their first reply** (`--max-turns 1`). They answer the question first, but then went on to do the whole job, which
+    the brief doesn't want. The number is read from the first text. What they see is unchanged. The one that had already finished the job
+    (`pilotD7-0002`) is kept, because it gave its number before opening any email. Two first tries with too short a batch saved nothing.
+40. **Reading rule for belief answers corrected.** Three agents gave no estimate ("the list only has 40 events, so 100 mistakes isn't possible"), and
+    the script had read 40 as their answer. They now count as no answer. The rule was written without looking at the groups. Placebo
+    minus Bad pill was -2.8 (-19.3 to +11.5) before and -3.5 (-22.9 to +13.1) after. It fails either way.
+41. **Check D, round 7: failed.** Expected catches of 100: Neutral 61, Placebo 59, Bad pill 62 (`03_pilot/check_D7.csv`). **Fix 1 of 2 for D:** all
+    three wordings now say it's an upgraded, regular or cut-down version, and by how much it differs. Nothing tells the agent how to
+    work. The old text is kept in `wordings_v1.json`. Round 8 uses new lists (`p8`). The job is unchanged, so A and C stand.
