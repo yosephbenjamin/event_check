@@ -12,6 +12,9 @@ Standard library Python only.
 | `score.py` | raw files to `runs.csv` and `mistakes.csv` |
 | `checks.py` | the pilot checks |
 | `stats.py`, `analyse.py` | the frozen analysis |
+| `charts.py` | draws the charts as SVG, with their data as CSV |
+| `freeze.py` | saved the hashes of everything that decides the result |
+| `effort_probe.sh` | tests whether the effort setting changes anything for a model |
 | `tests.py` | tests of the scorer and the analysis on made-up data |
 | `show_run.py` | prints one raw run in readable form |
 | `save.sh` | updates the lock, looks for leaked addresses, commits and pushes |
