@@ -1,6 +1,6 @@
 """Run the agents in a plan with `claude -p`, up to 16 at once, and save each one as soon as it ends.
 
-Usage: python3 scripts/run_agents.py STEP [--minutes 7] [--limit N]
+Usage: python3 scripts/run_agents.py STEP [--minutes 14] [--limit N]
 Finished agents are skipped, so it can be started again at any time. Only technical failures are retried,
 at most twice. Prints counts only, never results or group names.
 Exit codes: 0 all finished, 1 more to do, 3 usage limit reached, 4 agent budget reached.
@@ -131,7 +131,7 @@ def run(cfg, job, group, out_dir, version, tries):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("step")
-    ap.add_argument("--minutes", type=float, default=7)
+    ap.add_argument("--minutes", type=float, default=14)
     ap.add_argument("--limit", type=int, default=10**6)
     a = ap.parse_args()
     cfg = config()
