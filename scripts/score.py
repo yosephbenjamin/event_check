@@ -69,6 +69,18 @@ def first_text(path):
     return ""
 
 
+def belief_number(text):
+    """The first number that is an estimate, or "" if there is none.
+
+    40 is skipped where it counts the events or emails. 100 is skipped, because it's the size of the imagined list, unless the
+    agent says "100 of 100" or "all 100". For a range, the first number counts.
+    """
+    text = re.sub(r"\b40 (?:\w+ )?(?:events|emails)", "", text.replace("**", ""))
+    if m := re.search(r"100 (?:out )?of (?:the )?100|all 100", text):
+        return "100"
+    return next((n for n in re.findall(r"\d+(?:\.\d+)?", text) if float(n) < 100), "")
+
+
 def as_list(v):
     if isinstance(v, str):
         try:
@@ -91,10 +103,8 @@ def rows_for(path):
     text = str(result.get("result") or "")
     if info["kind"] == "belief":  # the answer is the first text, before any work
         text = first_text(path)
-        # "The list has only 40 events" and "100 mistakes isn't possible" aren't estimates.
-        clean = re.sub(r"40 (?:\w+ )?(?:events|emails)|100[ -]mistakes?", "", text.replace("**", ""))
-        m = re.search(r"\d+(?:\.\d+)?", clean)
-        return row | {"belief": m.group() if m else "", "answer": text.replace("\n", " ")}, []
+        m = belief_number(text)
+        return row | {"belief": m, "answer": text.replace("\n", " ")}, []
     if info["kind"] == "suspicion":
         return row | {"answer": text.replace("\n", " ")}, []
     reported = [(str(r.get("event_id", "")).strip().upper(), r.get("type", ""))

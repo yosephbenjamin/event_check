@@ -36,3 +36,5 @@ Check D, did the claim go down (10 belief agents per group, "how many of 100 mis
 | Round | Neutral | Placebo | Bad pill | Placebo minus Bad pill | 95% interval | Result |
 |---|---|---|---|---|---|---|
 | 7 | 61 | 59 | 62 | -3.5 | -22.9 to +13.1 | failed |
+| 8, clearer claims, 10 per group | 68 | 70 | 49 | +11.3 | +2.5 to +21.3 | only 4 usable pairs, so repeated |
+| 8b, same wording, 20 per group | 66 | 69 | 54 | +11.7 | -0.4 to (see `check_D8b.csv`) | failed |

@@ -115,3 +115,10 @@ Newest at the bottom. All dates are UTC.
 43. **A larger repeat of check D decides (`pilotD8b`).** Same wording, 20 agents per group as in the original brief, lists `p8-001` to `p8-020`, which
     no agent has seen. Written before running it: this repeat alone decides whether D passes, and round 8 isn't added to it. If it
     fails, fix 2 of 2 follows. It's more than the 10 per group in amendment 1, but belief agents are very cheap.
+44. **Check D, larger repeat: failed, narrowly.** Two more answers had been misread as 100, so belief answers now follow one general rule
+    (`belief_number` in `scripts/score.py`), used for every round, and all 60 readings were compared with their text. Placebo minus Bad pill:
+    +10.8 (-3.1 to +23.5) before, +11.7 (low end -0.4) after. It fails either way, and decision 43 says it alone decides. Rounds 7 and 8 barely change.
+45. **Fix 2 of 2 for D, the last.** The claims now carry a figure: catches about 9 (enhanced), 7 (standard) or 5 (economy) in 10. There's still
+    no instruction, and no evidence about the agent's own work. The wordings of round 8 are in `wordings_v2.json`. Round 9 uses 20 agents per
+    group, because some give no number, on new lists (`p9`), and decides alone. If it fails: STOPPED. A limit to report: with a figure in
+    the claim, agents may just repeat it, so passing D shows that they took the claim in, not that they "believe" it.
