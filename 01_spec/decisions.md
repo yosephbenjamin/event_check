@@ -132,3 +132,6 @@ Newest at the bottom. All dates are UTC.
     main agent starts. The main run is saved about every 10 minutes while it goes on, instead of after short batches, so fewer slots stand empty.
 50. **Usage limit during the main run** at about 04:55 on 2026-12-30, after 74 of 200 agents. It went on at 07:49. The agents that were cut off
     start again from the beginning and none of their partial work is kept.
+51. **Main run finished** at about 09:05 on 2026-12-30: 200 of 200 agents, no technical failures. The frozen hashes were checked and the frozen analysis ran without
+    changes. One of the four tests found an effect (Placebo minus Bad pill on effort). As amendment 1 says, no repeat is run, and the report recommends one.
+52. **An unplanned look** at quick and careful agents was added after the results (`scripts/explore.py`). It's labelled as unplanned wherever it's used.

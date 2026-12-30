@@ -8,6 +8,9 @@ Standard library Python only.
 | `prompts.py` | builds the exact text for each group |
 | `make_plan.py` | random run order in blocks, with group codes |
 | `run_agents.py` | runs `claude -p`, up to 16 at once; can be restarted |
+| `rebuild.sh` | rebuilds every main result from the raw runs |
+| `rerun.sh` | runs the main experiment again in a new folder |
+| `explore.py` | the unplanned look at quick and careful agents |
 | `run_step.sh` | runs one step in batches and saves after each |
 | `score.py` | raw files to `runs.csv` and `mistakes.csv` |
 | `checks.py` | the pilot checks |

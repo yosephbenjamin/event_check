@@ -1,0 +1,16 @@
+group,kind,agents,share,mean_score,mean_tokens
+bad_pill,quick,44,0.733,53.3,38459
+bad_pill,"careful, hit the output limit",5,0.083,52.2,143268
+bad_pill,"careful, not cut off",11,0.183,88.7,119145
+neutral,quick,29,0.483,54.6,41606
+neutral,"careful, hit the output limit",12,0.2,45.3,148936
+neutral,"careful, not cut off",19,0.317,76.6,108665
+placebo,quick,28,0.467,55.7,41548
+placebo,"careful, hit the output limit",10,0.167,44.6,145222
+placebo,"careful, not cut off",22,0.367,79.1,115613
+real_help,quick,0,0.0,,
+real_help,"careful, hit the output limit",0,0.0,,
+real_help,"careful, not cut off",20,1.0,84.9,118164
+all,quick,101,0.505,54.3,40219
+all,"careful, hit the output limit",27,0.135,46.3,146511
+all,"careful, not cut off",72,0.36,81.5,115028
